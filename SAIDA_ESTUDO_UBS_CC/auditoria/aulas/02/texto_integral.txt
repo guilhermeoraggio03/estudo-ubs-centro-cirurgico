@@ -1,0 +1,225 @@
+
+===== PAGINA 1 =====
+ENGENHARIA BIOMÉDICA  •  AULA 1
+EN3336
+INSTALAÇÕES
+HOSPITALARES
+Aula 1 — Introdução
+Curso: Engenharia Biomédica
+Prof. Tiago Ribeiro de Oliveira
+3º Quadrimestre — 2026
+01
+
+===== PAGINA 2 =====
+SISTEMA REGULATÓRIO
+EN3336  •  INSTALAÇÕES HOSPITALARES
+02
+Vigilância Sanitária de
+Serviços de Saúde
+Coordenação nacional, execução descentralizada e gestão de riscos.
+Coordena ações nacionais executadas por estados, municípios e Distrito Federal.
+Estabelece normas, fiscaliza, controla e avalia riscos e eventos adversos.
+Abrange hospitais, clínicas de hemodiálise, postos de atendimento e outros 
+serviços.
+ANVISA
+normas
+fiscalização
+riscos
+
+===== PAGINA 3 =====
+AGÊNCIA REGULADORA
+EN3336  •  INSTALAÇÕES HOSPITALARES
+03
+Resolução
+Um instrumento administrativo de cumprimento obrigatório.
+Documento aprovado por órgãos 
+governamentais que estabelece características 
+obrigatórias para produtos e processos.
+PODE INCLUIR
+Terminologia
+Símbolos
+Embalagens
+Marcação
+Etiquetagem
+
+===== PAGINA 4 =====
+INSTRUMENTO REGULATÓRIO
+EN3336  •  INSTALAÇÕES HOSPITALARES
+04
+RDC
+Resolução da
+Diretoria Colegiada
+Ato normativo deliberado pela Diretoria Colegiada da Anvisa. Traduz requisitos sanitários 
+em critérios aplicáveis e verificáveis para os serviços de saúde.
+
+===== PAGINA 5 =====
+PROJETOS FÍSICOS
+EN3336  •  INSTALAÇÕES HOSPITALARES
+05
+RDC 50
+Regulamento técnico para planejamento, programação, elaboração e avaliação de projetos físicos de EAS.
+01
+Novas construções
+02
+Ampliações
+03
+Reformas
+REGRA DE PREVALÊNCIA
+Aplicar ABNT e códigos 
+federais, estaduais e 
+municipais — sempre 
+observando a norma mais 
+exigente.
+
+===== PAGINA 6 =====
+RDC 50
+EN3336  •  INSTALAÇÕES HOSPITALARES
+06
+Objetivos da regulamentação
+Cinco resultados esperados para edifícios de saúde mais seguros e eficientes.
+1
+Segurança do paciente
+2
+Eficiência e qualidade dos serviços
+3
+Redução de custos em projetos 
+arquitetônicos
+4
+Condições humanizadas de 
+tratamento
+5
+Uso eficiente de energia e água
+
+===== PAGINA 7 =====
+ANÁLISE CRÍTICA
+EN3336  •  INSTALAÇÕES HOSPITALARES
+07
+PARA DISCUSSÃO
+O que caracteriza uma
+construção hospitalar ideal?
+A RDC 50 é suficiente para garantir um projeto adequado?
+
+===== PAGINA 8 =====
+CONSULTA TÉCNICA
+EN3336  •  INSTALAÇÕES HOSPITALARES
+08
+RDC 50 — Legenda técnica
+Siglas utilizadas para representar sistemas e instalações hospitalares.
+NOTA  •  É obrigatória a apresentação do “lay-out” para equipamentos específicos.
+LEGENDA:
+HF = Água fria
+HQ = Água quente
+FV = Vapor
+FG = Gás combustível
+FO = Oxigênio (6)
+FN = Óxido nitroso
+FV C = Vácuo clínico (6)
+FV L = Vácuo de limpeza
+FA M = Ar comprimido 
+medicinal (6)
+FA I = Ar comprimido 
+industrial
+AC = Ar condicionado (1)
+CD = Coleta e afastamento de 
+efluentes diferenciados (2)
+EE = Elétrica de emergência 
+(3)
+ED = Elétrica diferenciada (4)
+E = Exaustão (5)
+ADE = A depender dos 
+equipamentos utilizados. 
+Nesse caso é obrigatória a 
+apresentação do "lay-out" da 
+sala com o
+equipamento.
+
+===== PAGINA 9 =====
+EXEMPLO 1  •  AMBIENTE
+EN3336  •  INSTALAÇÕES HOSPITALARES
+09
+Impacto da luz do sol
+no ambiente hospitalar
+A luz natural contribui para orientação temporal, conforto visual e percepção de acolhimento. O projeto 
+deve controlar ofuscamento e ganho térmico sem eliminar seus benefícios.
+LUZ + CONFORTO + CONTROLE
+
+===== PAGINA 10 =====
+EXEMPLO 2  •  AMBIENTE
+EN3336  •  INSTALAÇÕES HOSPITALARES
+10
+Ventilação natural
+Uma estratégia de projeto — não um efeito incidental.
+Quando tecnicamente aplicável, a ventilação 
+natural influencia conforto térmico, renovação do 
+ar e sensação de bem-estar. Sua adoção exige 
+análise de fluxos, qualidade do ar externo, controle 
+de infecção e condições climáticas.
+CONSIDERAR DESDE O PARTIDO ARQUITETÔNICO
+
+===== PAGINA 11 =====
+EXEMPLO 3  •  EVOLUÇÃO
+EN3336  •  INSTALAÇÕES HOSPITALARES
+11
+Estruturas flexíveis
+Hospitais precisam absorver mudanças tecnológicas sem interromper sua missão.
+1998
+Primeiro módulo da ISS
+Naquele período, Windows NT 4.0 e Windows 95 eram referências 
+tecnológicas. A comparação evidencia a velocidade da obsolescência 
+— e a necessidade de modulação, acesso às instalações e capacidade 
+de adaptação.
+
+===== PAGINA 12 =====
+EXEMPLO DE PROJETO  •  1/3
+EN3336  •  INSTALAÇÕES HOSPITALARES
+12
+Ler o projeto
+como um sistema
+O ponto de partida é compreender relações entre fluxos, setores e infraestrutura — antes de avaliar 
+soluções isoladas.
+01  PROGRAMA
+Mapear usuários, processos assistenciais e 
+requisitos de cada ambiente.
+
+===== PAGINA 13 =====
+EXEMPLO DE PROJETO  •  2/3
+EN3336  •  INSTALAÇÕES HOSPITALARES
+13
+Coordenação técnica
+Áreas, instalações e normas precisam convergir em uma única lógica de projeto.
+Setorização e acessos
+Fluxos limpos e contaminados
+Redes elétricas, hidráulicas e gases
+Compatibilização com normas aplicáveis
+
+===== PAGINA 14 =====
+EXEMPLO DE PROJETO  •  3/3
+EN3336  •  INSTALAÇÕES HOSPITALARES
+14
+Critérios para
+fechar o projeto
+A solução final deve ser segura, operável, adaptável e verificável.
+SEGURANÇA
+DESEMPENHO
+MANUTENIBILIDADE
+FLEXIBILIDADE
+Referenciar a RDC 50 e 
+normas complementares, 
+adotando sempre o requisito 
+mais exigente.
+
+===== PAGINA 15 =====
+EXEMPLO DE PROJETO  •  3/3
+EN3336  •  INSTALAÇÕES HOSPITALARES
+14
+Critérios para
+fechar o projeto
+A solução final deve ser segura, operável, adaptável e verificável.
+SEGURANÇA
+DESEMPENHO
+MANUTENIBILIDADE
+FLEXIBILIDADE
+Referenciar a RDC 50 e 
+normas complementares, 
+adotando sempre o requisito 
+mais exigente.

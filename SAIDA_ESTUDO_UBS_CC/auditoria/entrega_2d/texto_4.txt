@@ -1,0 +1,78 @@
+ESTUDO PRELIMINAR  |  APS + CIRURGIA AMBULATORIAL
+P03  |  Bloco cirúrgico e CME  |  A1 1:50
+H-A1 • Abertura proposta conforme modelo; ferragens a validar • Estudo preliminar
+P03_CC_CME  |  11/2026
+C01
+Recepção e espera cirúrgica
+34,96 m²
+C02
+Avaliação pré-anestésica
+23,0 m²
+C03
+Sanitário acessível
+pacientes
+11,96 m²
+C04
+Registros e coordenação
+11,96 m²
+CP
+Circulação de admissão
+44,16 m²
+C05
+Troca e preparo do paciente
+15,2 m²
+C07
+Sanitário equipe
+barreira
+4,84 m²
+CX
+Transversal restrita
+15,2 m²
+CR
+Circulação restrita
+50,88 m²
+C08
+Apoio anestesia e equipamentos
+22,04 m²
+C09
+Escovação e antessala
+12,76 m²
+C10
+Sala cirúrgica 01
+34,8 m²
+C11
+RPA e posto de enfermagem
+47,12 m²
+C12
+Utilidades e expurgo CC
+20,88 m²
+C13
+DML bloco cirúrgico
+11,6 m²
+C14
+Sala técnica e reservas
+15,08 m²
+CS
+Circulação
+contaminados contidos
+42,4 m²
+M01
+CME armazenamento e distribuição
+21,28 m²
+M02
+CME preparo e esterilização
+19,76 m²
+M03
+CME recepção e limpeza
+19,76 m²
+PB
+5,80 m
+6,00 m
+2,40 m
+2,00 m
+C06  VESTIÁRIO  8,64 m²
+C10  SALA CIRÚRGICA: 5,80 × 6,00 m = 34,80 m²
+C11  RPA: 47,12 m²  |  CR: 2,40 m  |  CS: 2,00 m
+M01/M02/M03: esterilizado / preparo / recepção e limpeza.
+D62: pass-box intertravado, somente volumes; D45 e D61: saída de emergência.
+C06 barreira de equipe; C09 escovação. Verificar controle e equipamentos de barreira.

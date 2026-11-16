@@ -1,0 +1,248 @@
+{
+  "coordenadas": "metros JSON base, translação +5 X +7 Y no modelo",
+  "metodo": "Shapely: projeções dentro do ambiente, interseções de mobiliário, círculo conservador no raio da porta de giro, faixa de aproximação de 0,60 m em porta de correr, faixa de 1,20 m centrada nos fluxos. Não valida ergonomia ou acessibilidade. Os casos com conflito não são alterados.",
+  "consultorios": [
+    {
+      "ambiente": "U05",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0.6,
+      "deslocamento_x": 0,
+      "movidos": [
+        {
+          "codigo": "U05-D",
+          "x": 2.8,
+          "y": 6.3
+        },
+        {
+          "codigo": "U05-S0",
+          "x": 2.9,
+          "y": 7.2
+        },
+        {
+          "codigo": "U05-S1",
+          "x": 3.6,
+          "y": 7.2
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "U05-M02",
+        "ambiente": "U05",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 3.1,
+        "y": 5.7,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "+Y",
+        "fonte": "Hipótese funcional; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "U06",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0.6,
+      "deslocamento_x": 0,
+      "movidos": [
+        {
+          "codigo": "U06-D",
+          "x": 2.8,
+          "y": 9.9
+        },
+        {
+          "codigo": "U06-S0",
+          "x": 2.9,
+          "y": 10.799999999999999
+        },
+        {
+          "codigo": "U06-S1",
+          "x": 3.6,
+          "y": 10.799999999999999
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "U06-M02",
+        "ambiente": "U06",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 3.1,
+        "y": 9.3,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "+Y",
+        "fonte": "Hipótese funcional; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "U09",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0.6,
+      "deslocamento_x": 0,
+      "movidos": [
+        {
+          "codigo": "U09-D",
+          "x": 2.8,
+          "y": 16.3
+        },
+        {
+          "codigo": "U09-S0",
+          "x": 2.9,
+          "y": 17.200000000000003
+        },
+        {
+          "codigo": "U09-S1",
+          "x": 3.6,
+          "y": 17.200000000000003
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "U09-M02",
+        "ambiente": "U09",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 3.1,
+        "y": 15.7,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "+Y",
+        "fonte": "Hipótese funcional; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "U12",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0,
+      "deslocamento_x": 0,
+      "alternativa": "Cadeira lateral voltada para a mesa; três móveis legados mantidos",
+      "movidos": [
+        {
+          "codigo": "U12-D",
+          "x": 8.65,
+          "y": 5.7
+        },
+        {
+          "codigo": "U12-S0",
+          "x": 8.75,
+          "y": 6.6000000000000005
+        },
+        {
+          "codigo": "U12-S1",
+          "x": 9.4,
+          "y": 6.6000000000000005
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "U12-M02",
+        "ambiente": "U12",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 10.15,
+        "y": 5.8500000000000005,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "-X",
+        "fonte": "Hipótese funcional lateral; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "U14",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0.3,
+      "deslocamento_x": 0,
+      "movidos": [
+        {
+          "codigo": "U14-D",
+          "x": 8.65,
+          "y": 13.000000000000002
+        },
+        {
+          "codigo": "U14-S0",
+          "x": 8.75,
+          "y": 13.9
+        },
+        {
+          "codigo": "U14-S1",
+          "x": 9.4,
+          "y": 13.9
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "U14-M02",
+        "ambiente": "U14",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 8.95,
+        "y": 12.45,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "+Y",
+        "fonte": "Hipótese funcional; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "C02",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "deslocamento_y": 0.3,
+      "deslocamento_x": 0,
+      "movidos": [
+        {
+          "codigo": "C02-D",
+          "x": 24.35,
+          "y": 0.8
+        },
+        {
+          "codigo": "C02-S0",
+          "x": 24.45,
+          "y": 1.7
+        },
+        {
+          "codigo": "C02-S1",
+          "x": 25.099999999999998,
+          "y": 1.7
+        }
+      ],
+      "cadeira_profissional": {
+        "id": "C02-M02",
+        "ambiente": "C02",
+        "nome": "Cadeira profissional do consultório",
+        "tipo": "chair",
+        "x": 24.65,
+        "y": 0.25,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "+Y",
+        "fonte": "Hipótese funcional; ergonomia e fluxos a validar com equipe."
+      }
+    },
+    {
+      "ambiente": "C01",
+      "aprovado_geometria": true,
+      "motivos": [],
+      "movidos": [],
+      "cadeira_profissional": {
+        "id": "C01-M01",
+        "ambiente": "C01",
+        "nome": "Cadeira de atendimento da recepção cirúrgica",
+        "tipo": "chair",
+        "x": 22.35,
+        "y": 1.35,
+        "w": 0.45,
+        "h": 0.45,
+        "altura": 0.85,
+        "olhar": "-Y",
+        "fonte": "Hipótese funcional de atendimento; ergonomia e operação a validar."
+      }
+    }
+  ]
+}

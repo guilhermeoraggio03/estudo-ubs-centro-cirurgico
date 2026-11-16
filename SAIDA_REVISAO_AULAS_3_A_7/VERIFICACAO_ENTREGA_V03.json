@@ -1,0 +1,63 @@
+{
+  "reabertura": {
+    "reaberto": true,
+    "versao": "17.2.2555",
+    "caminho": "C:\\Users\\Guilherme Oraggio\\Downloads\\🏥 Instalações Hospitalares-20261112T012135Z-1-001\\SAIDA_REVISAO_AULAS_3_A_7\\modelo\\UNIDADE_SAUDE_HA1_REVISAO_V03_2017.skp",
+    "bytes": 15242965,
+    "contagens": {
+      "Ambiente": 46,
+      "Equipamento": 118,
+      "Porta": 56,
+      "Janela": 19,
+      "Infraestrutura": 84
+    },
+    "cenas": [
+      "01_Planta_geral",
+      "02_Setorizacao",
+      "03_Fluxos",
+      "04_Bloco_cirurgico",
+      "05_Infra_reservas",
+      "06_Volumetria_sem_cobertura",
+      "07_Cirurgia_RPA_CME_ampliada",
+      "08_3D_EXTERIOR_GERAL",
+      "09_3D_FACHADAS_ACESSOS",
+      "10_3D_SERVICO_CME_TECNICAS",
+      "11_3D_INTERIOR_SEM_COBERTURA",
+      "12_3D_CIRURGIA_RPA_CME",
+      "13_3D_CIRURGIA_CORTE_110",
+      "14_3D_RPA_CORTE_110",
+      "15_3D_CME_CORTE_110",
+      "V03_ARQUITETURA_PRIVACIDADE_RPA",
+      "V03_INFRA_CONCEITUAL_FORRO"
+    ],
+    "areas_inalteradas": true,
+    "rotas_legendas_revisadas": true
+  },
+  "sha256_skp": "67849ba223be7cb1d59f4d91beb558058dc15df87cfaff6649100f95c8659686",
+  "v02_preservada_sha256": "8d812d9d1a415d107069a126a64533645087b38c587d274d312a2cc6dabfd58d",
+  "planilhas": [
+    {
+      "arquivo": "ANALISE_CUSTOS_E_PERCURSOS.xlsx",
+      "abas": [
+        "Resumo",
+        "Geometria",
+        "Percursos",
+        "Demanda",
+        "CCV",
+        "Fontes"
+      ],
+      "erros": []
+    },
+    {
+      "arquivo": "INVENTARIO_ELETRICO_PRELIMINAR.xlsx",
+      "abas": [
+        "Rastreio equipamentos",
+        "Pontos existentes",
+        "Decisões e fontes"
+      ],
+      "erros": []
+    }
+  ],
+  "pdf_paginas": 3,
+  "capturas_inspecionadas": 2
+}

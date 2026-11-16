@@ -1,0 +1,180 @@
+ESTUDO PRELIMINAR  |  APS + CIRURGIA AMBULATORIAL
+P01  |  Implantação hipotética, planta e organização funcional  |  A1 1:100
+H-A1 • Abertura proposta conforme modelo; ferragens a validar • Estudo preliminar
+P01_IMPLANTACAO  |  11/2026
+JARDIM
+EXPANSÃO 48 m²
+BAIA
+SERVIÇO NORTE
+U01
+Espera e recepção APS
+17,38 m²
+U02
+Vestíbulo de
+acesso APS
+6,24 m²
+U03
+Sanitário
+público
+6,63 m²
+U04
+Sanitário
+público
+6,63 m²
+U05
+Consultório indiferenciado
+18,02 m²
+U06
+Consultório ginecológico
+19,08 m²
+U07
+Sanitário
+ginecologia
+5,76 m²
+U08
+Utilidades APS
+6,48 m²
+U09
+Consultório
+multiprofissional Lilás
+18,02 m²
+U10
+Consultório odontológico
+21,2 m²
+U11
+Atividades coletivas
+15,9 m²
+U12
+Acolhimento e escuta
+18,02 m²
+U13
+Vacinação e rede de frio
+16,96 m²
+U14
+Curativos e procedimentos
+APS
+18,02 m²
+U15
+Medicação e coleta
+19,08 m²
+U16
+Administração e equipe
+18,02 m²
+U17
+Vestiário e sanitário equipe
+APS
+13,78 m²
+U18
+Copa de funcionários
+13,78 m²
+U19
+Farmácia e dispensação
+26,5 m²
+U20
+DML APS
+5,76 m²
+U21
+Almoxarifado
+APS
+6,48 m²
+UC
+Circulação
+APS
+56,16 m²
+C01
+Recepção e espera cirúrgica
+34,96 m²
+C02
+Avaliação pré-anestésica
+23,0 m²
+C03
+Sanitário
+acessível
+11,96 m²
+C04
+Registros e
+coordenação
+11,96 m²
+CP
+Circulação de admissão
+44,16 m²
+C05
+Troca e preparo do
+paciente
+15,2 m²
+C07
+Sanitário
+equipe
+4,84 m²
+CX
+Transversal restrita
+15,2 m²
+CR
+Circulação
+restrita
+50,88 m²
+C08
+Apoio anestesia e equipamentos
+22,04 m²
+C09
+Escovação e antessala
+12,76 m²
+C10
+Sala cirúrgica 01
+34,8 m²
+C11
+RPA e posto de enfermagem
+47,12 m²
+C12
+Utilidades e expurgo CC
+20,88 m²
+C13
+DML bloco cirúrgico
+11,6 m²
+C14
+Sala técnica e reservas
+15,08 m²
+CS
+Circulação
+contaminad
+42,4 m²
+M01
+CME armazenamento e distribuição
+21,28 m²
+M02
+CME preparo e esterilização
+19,76 m²
+M03
+CME recepção e limpeza
+19,76 m²
+T01
+Compressor
+e vácuo odo
+7,04 m²
+T02
+Abrigo resíduos
+segregados
+12,0 m²
+T03
+Reserva
+central gases
+10,0 m²
+PB
+N ↑  (hipótese)
+45,00 m  •  terreno hipotético
+45,00 m
+C06 • Vestiário barreira • 8,64 m²
+13,80 m APS
+18,80 m CC
+29,00 m
+LEGENDA
+APS / atendimento
+Cirurgia / restrito
+CME / processamento
+Serviços e apoios
+Pavilhões 945,40 m²
+Edificada com apoios 969,72 m²
+Cobertura estimada 1.100,08 m²
+Terreno hipotético 2.025 m²
+Vãos principais: 1,20 a 1,60 m
+Conferir manobras e acessibilidade

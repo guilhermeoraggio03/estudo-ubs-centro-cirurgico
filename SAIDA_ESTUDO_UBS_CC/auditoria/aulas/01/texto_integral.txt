@@ -1,0 +1,191 @@
+
+===== PAGINA 1 =====
+UFABC  ·  ENGENHARIA BIOMÉDICA
+EN3336 —
+INSTALAÇÕES
+HOSPITALARES
+Prof. Tiago Ribeiro de Oliveira
+Curso: Engenharia Biomédica  |  3º Quadrimestre — 2026
+tiago.ribeiro@ufabc.edu.br
+
+===== PAGINA 2 =====
+EN3336  /  01
+Definição das Instalações Prediais
+01
+INSTALAÇÕES ELÉTRICAS
+Entrada e medição · Subestação · 
+Distribuição em baixa tensão · 
+Iluminação · Força · Emergência · SPDA 
+e aterramento · Telefonia e dados · 
+Detecção e alarme de incêndio · 
+Segurança patrimonial
+02
+INSTALAÇÕES 
+HIDRÁULICAS
+Água fria e quente · Esgoto sanitário · 
+Águas pluviais · Combate a incêndio · 
+Gases medicinais · Vácuo clínico · Ar 
+comprimido medicinal
+03
+AR CONDICIONADO
+Sistemas de conforto térmico · 
+Ventilação e exaustão · Filtragem e 
+renovação do ar · Pressurização · 
+Sistemas hospitalares para áreas 
+críticas
+
+===== PAGINA 3 =====
+EN3336  /  02
+Ementa do Curso
+RDC 50
+ESZB031-17  INSTALAÇÕES HOSPITALARES  ·  TPEI 4-0-0-4
+RECOMENDAÇÃO
+Equipamentos Médico-Hospitalares; Biossegurança
+OBJETIVO
+Projetar infraestrutura de EAS 
+segundo RDC 50 e normas.
+EMENTA
+Projeto físico de estabelecimentos assistenciais de saúde
+Instalações elétricas, hidráulicas, gases e climatização
+Segurança, biossegurança e controle de infecção
+Compatibilização técnica, operação e manutenção
+
+===== PAGINA 4 =====
+EN3336  /  03
+Objetivo do Curso
+PLANTA BAIXA · CENTRO CIRÚRGICO
+Leitura do projeto físico, fluxos, áreas críticas e interfaces de infraestrutura.
+
+===== PAGINA 5 =====
+EN3336  /  04
+Objetivo do Curso
+Recepção
+Administrativo
+Procedimentos
+Circulação
+Radiografia
+RM / US
+Recuperação
+Apoio
+LEIAUTE · UNIDADE DE IMAGENOLOGIA
+Fonte: Grupo de estudos em arquitetura e engenharia hospitalar, UFBA, baseado em Silva e Lima (2005)
+
+===== PAGINA 6 =====
+EN3336  /  05
+Objetivo do Curso
+DIVIDIR.
+IDENTIFICAR.
+PROTEGER.
+A divisão e a identificação dos 
+circuitos garantem seletividade, 
+continuidade e manutenção 
+segura em ambientes 
+hospitalares.
+
+===== PAGINA 7 =====
+EN3336  /  06
+Objetivo do Curso
+HIDRÁULICA
+×
+ELÉTRICA
+Avaliar interferências antes da obra reduz retrabalho e protege a integridade dos sistemas.
+
+===== PAGINA 8 =====
+EN3336  /  07
+Objetivo do Curso
+SISTEMAS DE CLIMATIZAÇÃO
+Ar limpo é 
+infraestrutura 
+crítica.
+Controle de temperatura, umidade, 
+renovação, filtragem, diferenciais 
+de pressão e direção do fluxo de ar 
+em áreas críticas.
+
+===== PAGINA 9 =====
+
+===== PAGINA 10 =====
+EN3336  /  09
+Conteúdo Programático — 2026
+01
+BASE  ·  3 SEMANAS
+Infraestrutura e Projeto Físico
+02
+BASE  ·  4 SEMANAS
+Instalações Elétricas Hospitalares
+03
+AVANÇADO  ·  1 SEMANA
+Instalações Radiológicas
+04
+AVANÇADO  ·  1 SEMANA
+Biossegurança em Instalações 
+Laboratoriais
+05
+ESPECÍFICO  ·  1 SEMANA
+Gases Medicinais
+06
+ESPECÍFICO  ·  1 SEMANA
+Ventilação e Climatização
+
+===== PAGINA 11 =====
+EN3336  /  10
+Enfoque do Curso
+Centros Cirúrgicos
+Reforma de Centro Cirúrgico — grupomidia 
+(2012)
+Unidades de Radiologia
+AMIGO Project — ncigt (2014)
+Salas de Radioterapia
+Radioterapia — modulo2imagenes (2012)
+Laboratório de Ensaios 
+Clínicos
+Laboratório Hermes Pardini — otempo 
+(2013)
+
+===== PAGINA 12 =====
+EN3336  /  11
+Avaliação de Desempenho
+A avaliação combina processo, 
+presença e síntese projetual.
+01  Avaliação Individual Final
+02  Frequência mínima de 75%
+03  Projeto Final em grupo
+MF = 0,3·AF + 0,7·PF
+AT · atividades     PF · projeto final
+
+===== PAGINA 13 =====
+EN3336  /  12
+Conceitos
+A
+> 85%
+desempenho excepcional
+B
+65%–85%
+bom desempenho
+C
+50%–65%
+desempenho adequado
+D
+40%–50%
+desempenho mínimo
+F
+< 40%
+reprovado
+O
+—
+reprovado por falta
+
+===== PAGINA 14 =====
+EN3336  /  13
+FormIt Web
+Modelagem arquitetônica conceitual no navegador — volumes, implantação e estudos espaciais para projetos hospitalares.
+FERRAMENTA DE MODELAGEM 3D
+
+===== PAGINA 15 =====
+EN3336  /  14
+SketchUp
+MODELAGEM 3D
+http://www.sketchup.com/3Dfor/architecture
+PLANEJAMENTO DE LEIAUTE
+http://www.homestyler.com/designer
+Recursos para modelagem tridimensional e desenvolvimento de leiautes em projetos hospitalares.

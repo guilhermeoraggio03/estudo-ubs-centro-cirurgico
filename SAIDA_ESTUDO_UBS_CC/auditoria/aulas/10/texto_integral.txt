@@ -1,0 +1,417 @@
+
+===== PAGINA 1 =====
+Segurança elétrica
+em ambientes de saúde
+Classificação dos locais médicos
+e continuidade de energia
+ABNT NBR 5410 e ABNT NBR 13534
+
+===== PAGINA 2 =====
+Objetivos e percurso da aula
+Classificação clínica: justificar o grupo do local e a criticidade de cada carga.
+Proteção: distinguir instalação, equipamento e resposta à falha de isolamento.
+Continuidade: relacionar transferência, potência e autonomia das fontes.
+Aplicação: resolver casos e discutir limites das decisões de engenharia.
+2
+
+===== PAGINA 3 =====
+Referências e limites de aplicação
+3
+Brasil
+ABNT NBR 5410 e NBR 13534
+Anvisa RDC 50/2002 e alterações
+NR-10, redação aplicável à data
+Complementares
+IEC 60364-7-710:2021
+Série ABNT NBR IEC 60601 e IEC 
+62353
+IET e documentação técnica Bender
+Fontes completas nas notas. Acesso em 07/10/2026. Consultar as normas integrais antes de aplicar requisitos em 
+projeto.
+
+===== PAGINA 4 =====
+Base normativa da classificação
+ABNT NBR 5410
+Estabelece os requisitos gerais das 
+instalações elétricas de baixa tensão.
+É a base para proteção e seleção dos 
+componentes da instalação.
+ABNT NBR 13534
+Traz requisitos específicos para 
+estabelecimentos assistenciais de 
+saúde.
+Complementa, modifica ou substitui 
+requisitos da NBR 5410 nos locais 
+médicos.
+A classificação considera o uso clínico previsto e orienta as medidas de segurança elétrica.
+
+===== PAGINA 5 =====
+ENGENHARIA BIOMÉDICA & SEGURANÇA ELÉTRICA
+NBR 13534 Suplementa a NBR 5410 para Proteger Contra Microchoques 
+e Falhas em Áreas Críticas
+NORMA GERAL
+ABNT NBR 5410: Base Geral de Instalações
+• Requisitos gerais de instalações de baixa tensão.
+• Proteção contra choques elétricos e efeitos térmicos.
+• Aplica-se em conjunto com os requisitos específicos.
+NORMA HOSPITALAR
+ABNT NBR 13534: Específica para Saúde
+• Complementa os requisitos gerais da NBR 5410.
+• Trata dos riscos associados ao uso clínico.
+• Orienta proteção e alimentação de segurança.
+RISCO CLÍNICO CRÍTICO
+Microchoque e procedimentos invasivos
+• Conexões condutivas ao coração aumentam o risco.
+• Pequenas correntes podem causar efeitos graves.
+• Proteção depende do equipamento e da instalação.
+OPERACIONALIDADE
+Continuidade nos circuitos IT médicos
+• A primeira falha de isolamento gera alarme.
+• A proteção contra curto-circuito permanece necessária.
+• Equipe habilitada deve localizar e corrigir a falha.
+
+===== PAGINA 6 =====
+Instalação e equipamento: escopos distintos
+Instalação elétrica
+NBR 5410 e NBR 13534
+Circuitos, proteção, 
+equipotencialização e alimentação de 
+segurança do local.
+Equipamento eletromédico
+Série IEC 60601
+Segurança básica e desempenho 
+essencial do equipamento e dos 
+sistemas.
+Um equipamento conforme não demonstra, sozinho, a conformidade da instalação.
+
+===== PAGINA 7 =====
+ENGENHARIA BIOMÉDICA & SEGURANÇA ELÉTRICA
+Conformidade elétrica, cadastro e gestão exigem evidências distintas
+01
+Cadastro e documentação do estabelecimento
+O gestor local orienta o cadastro no CNES. A avaliação elétrica deve documentar o uso clínico previsto, os requisitos aplicáveis e as 
+condições reais da infraestrutura.
+02
+Avaliação das não conformidades
+Registrar achados, avaliar o risco assistencial e definir responsáveis e prazos. Conclusões sobre licenciamento, habilitação ou sanções 
+exigem a legislação e a análise da autoridade competente.
+03
+Plano de manutenção e verificação
+Prever testes de supervisão de isolamento, fontes e proteção conforme projeto, normas e fabricante. Diferenciar continuidade do PE, 
+equipotencialização e resistência de aterramento.
+
+===== PAGINA 8 =====
+Classificação dos recintos para fins médicos
+
+===== PAGINA 9 =====
+Critérios para o enquadramento
+Uso previsto: identificar procedimentos, partes aplicadas e o efeito de uma 
+interrupção no atendimento.
+Avaliação conjunta: a equipe clínica e os responsáveis técnicos documentam a 
+classificação e suas premissas.
+Grupo e classe são critérios distintos: o grupo trata do uso clínico. A classe indica o 
+tempo de restabelecimento da alimentação de segurança.
+
+===== PAGINA 10 =====
+ENGENHARIA BIOMÉDICA & SEGURANÇA ELÉTRICA
+Classificação dos Recintos Médicos em Grupos 0, 1 e 2 Define a 
+Proteção e Topologia Elétrica
+GRUPO 0
+Risco Mínimo / Sem Partes Aplicadas
+Locais sem uso de partes aplicadas no paciente.
+Exemplo condicionado ao uso:
+Consulta sem equipamento com parte aplicada.
+Requisitos:
+• Aplicar requisitos gerais pertinentes.
+• Confirmar enquadramento com a equipe clínica.
+GRUPO 1
+Partes aplicadas, exceto usos do Grupo 2
+Locais com partes aplicadas que não se 
+enquadram no Grupo 2.
+Exemplos condicionados ao uso:
+Exames ou tratamentos sem a criticidade do 
+Grupo 2.
+Requisitos:
+• Selecionar proteção por circuito.
+• Prever equipotencialização aplicável.
+• Definir alimentação de segurança por função.
+GRUPO 2
+Risco Crítico / Suporte Vital
+Procedimentos intracardíacos, cirúrgicos e 
+tratamentos vitais em que a interrupção pode pôr 
+a vida em risco.
+Exemplos condicionados ao uso:
+Cirurgia, terapia intensiva e hemodinâmica.
+Requisitos:
+• IT médico nos circuitos previstos pela norma.
+• Alarme na primeira falha de isolamento.
+• Classe de alimentação definida por função.
+
+===== PAGINA 11 =====
+Alimentação normal e de emergência
+Uma das configurações possíveis. Não representa um projeto executivo.
+11
+
+===== PAGINA 12 =====
+MÓDULO 4 — FONTES DE EMERGÊNCIA
+Classes de Alimentação de Segurança por Tempo de Comutação
+Classe t ≤ 0,5 s
+Interrupção até 0,5 s
+• Requer alimentação automática dentro do 
+limite aplicável.
+• Cargas e funções seguem a norma e o 
+projeto.
+• A seleção da UPS depende da 
+interrupção tolerável e da autonomia.
+Classe t ≤ 15 s
+Interrupção até 15 s
+• Uma fonte automática pode atender às 
+cargas previstas.
+• Verificar detecção, partida, estabilização 
+e transferência.
+• Não pressupor atendimento a toda a 
+carga hospitalar.
+Classe t > 15 s
+Interrupção superior a 15 s
+• Aplicável às funções que admitem esse 
+tempo.
+• Confirmar os requisitos específicos de 
+cada serviço.
+• Autonomia e capacidade exigem 
+avaliação separada.
+
+===== PAGINA 13 =====
+MÓDULO 4 — MATRIZ DE INTEGRAÇÃO
+Síntese Prática: Recinto Médico vs. Esquema Elétrico vs. Tecnologia
+Ambiente Hospitalar
+Grupo (NBR 
+13534)
+Esquema Elétrico
+Classe de Energia
+Equipamentos Eletromédicos Típicos
+Consultório Clínico Geral
+Grupo 0
+TN-S / TT Convencional
+Conforme função e norma 
+aplicável
+Computadores, Otoscópio, Negatoscópio.
+Enfermaria / Odontologia
+Grupo 1
+Proteções e esquema 
+conforme uso e circuito
+Conforme função e norma 
+aplicável
+Eletrocardiógrafo, Bomba de Infusão, Cadeira 
+Odonto.
+UTI Adulto / Neonatal
+Grupo 2
+Proteções e esquema 
+conforme uso e circuito
+Conforme função e norma 
+aplicável
+Monitores Multiparamétricos, Ventiladores, 
+Bombas.
+Centro Cirúrgico / Salas
+Grupo 2
+Proteções e esquema 
+conforme uso e circuito
+Conforme função e norma 
+aplicável
+Foco Cirúrgico, Aparelho de Anestesia, Bisturi 
+Elétrico.
+
+===== PAGINA 14 =====
+Classificação dos locais
+
+===== PAGINA 15 =====
+Classificação dos locais (continuação)
+
+===== PAGINA 16 =====
+Caso 1: o uso previsto muda o enquadramento
+16
+Cenário didático
+Decisão a justificar
+A. Consulta sem partes aplicadas
+Qual grupo corresponde à premissa?
+B. Exame com parte aplicada 
+externa
+Há risco à vida se a alimentação falhar?
+C. Procedimento intracardíaco
+Como a intervenção altera a classificação?
+Mudança de B para C na mesma 
+sala
+Quais documentos e sistemas reavaliar?
+Registro da decisão
+Uso, grupo, cargas críticas e responsáveis
+Atividade em duplas. Classificar pelo procedimento, não apenas pelo nome da sala.
+
+===== PAGINA 17 =====
+Proteções com funções diferentes
+Elemento
+Função principal
+Disjuntor
+Interromper sobrecorrente e curto-circuito
+DR
+Detectar desequilíbrio entre correntes
+DPS
+Limitar sobretensões transitórias
+PE e equipotencialização
+Participar da proteção contra choque
+54–57 min
+17
+
+===== PAGINA 18 =====
+Sistema IT médico: primeira e segunda falhas
+Primeira falha à terra
+O supervisor detecta redução do 
+isolamento e sinaliza o alarme.
+Nos circuitos previstos, a alimentação 
+pode continuar enquanto a equipe 
+localiza a falha.
+Segunda falha
+Outra falha simultânea pode criar um 
+percurso de corrente perigoso.
+A proteção coordenada deve atuar 
+quando necessário.
+Continuidade na primeira falha de isolamento não elimina a proteção contra curto-circuito.
+
+===== PAGINA 19 =====
+Equipotencialização no ambiente do paciente
+Objetivo: reduzir diferenças de potencial entre partes condutoras acessíveis 
+relevantes.
+PE e ligações equipotenciais: manter continuidade, identificação e conexões 
+previstas no projeto.
+Verificação: avaliar os percursos de proteção e registrar resultados conforme o 
+método aplicável.
+
+===== PAGINA 20 =====
+Fontes para continuidade
+Recurso
+Papel e limite
+Rede normal
+Fonte habitual, sujeita a interrupção
+Gerador
+Fonte alternativa com partida e transferência
+UPS / nobreak
+Sustenta cargas por autonomia limitada
+Bateria do equipamento
+Suporte local conforme condição e especificação
+66–69 min
+20
+
+===== PAGINA 21 =====
+Tempo de transferência e autonomia
+Transferência
+Quanto tempo a carga tolera sem 
+alimentação?
+A resposta depende do uso clínico e da 
+classe aplicável à função.
+Autonomia
+Por quanto tempo a fonte sustenta a 
+carga?
+Depende da carga real, das baterias e 
+das condições de operação.
+Uma transferência rápida não garante autonomia suficiente.
+
+===== PAGINA 22 =====
+Criticidade depende do uso clínico
+Pergunta central: qual o efeito de uma interrupção nesta função?
+O procedimento, o paciente e os equipamentos orientam os requisitos.
+O nome da sala, sozinho, não determina a classificação elétrica.
+73–76 min
+22
+
+===== PAGINA 23 =====
+Interface da engenharia biomédica
+Equipamento: tensão, frequência, carga e manual.
+Uso clínico: criticidade e interrupção admissível.
+Infraestrutura: circuito identificado, proteção e fontes disponíveis.
+Operação: manutenção, registros e plano de resposta a falhas.
+23
+
+===== PAGINA 24 =====
+Ensaios e liberação do equipamento
+24
+Etapa
+Evidência a registrar
+Identificação e inspeção visual
+Modelo, acessórios, cabos e danos aparentes
+Seleção dos ensaios
+Classe do equipamento, manual e método aplicável
+Medições de segurança
+Resultados e limites do ensaio escolhido
+Verificação funcional
+Funções e alarmes pertinentes ao uso
+Liberação e rastreabilidade
+Conclusão, responsável, data e instrumento
+IEC 62353 apoia ensaios recorrentes e após reparo. Não equivale a uma certificação de projeto.
+
+===== PAGINA 25 =====
+Inventário de cargas antes do cálculo
+25
+Dado
+Por que importa
+Tensão, frequência e fases
+Compatibilidade da alimentação
+W, VA e fator de potência
+Potência ativa, aparente e corrente
+Partida e regime transitório
+Resposta da fonte e das proteções
+Criticidade e interrupção tolerável
+Priorização e alimentação de segurança
+Autonomia e expansão previstas
+Baterias, reserva e revisão do projeto
+Usar dados do fabricante e medições pertinentes. Quantidade de tomadas não define a demanda.
+
+===== PAGINA 26 =====
+Exercício: potência de uma carga crítica
+26
+Dado hipotético
+Valor para o exercício
+Potência ativa simultânea P
+1.800 W
+Fator de potência global FP
+0,90
+Tensão monofásica eficaz V
+220 V
+Reserva de capacidade assumida
+25% sobre a carga calculada
+Tarefa
+Calcular S, I e a capacidade com reserva
+Exemplo didático. Valores não representam um leito real nem um requisito normativo.
+
+===== PAGINA 27 =====
+Resposta: potência e corrente em regime
+Carga calculada
+S = 1.800 / 0,90 = 2.000 VA
+I = 2.000 / 220 ≈ 9,1 A
+Com reserva de 25%
+Capacidade aparente: 2,5 kVA
+Capacidade ativa: 2,25 kW
+Ainda faltam autonomia, transitórios e compatibilidade para selecionar uma UPS.
+
+===== PAGINA 28 =====
+Caso 2: alarme durante um procedimento
+Cenário hipotético: o DSI sinaliza perda de isolamento e o equipamento continua 
+operando.
+Decisão inicial: como comunicar o evento e preservar o atendimento com segurança?
+Investigação: quais registros ajudam a localizar o circuito e a origem da falha?
+Encerramento: que evidências permitem concluir a intervenção e liberar o sistema?
+28
+
+===== PAGINA 29 =====
+Síntese: quatro decisões de engenharia
+O uso clínico fundamenta o grupo do local e a criticidade das cargas.
+Proteção contra choque e continuidade exigem medidas complementares.
+Transferência, potência e autonomia são requisitos diferentes.
+Ensaios e registros sustentam a liberação e a resposta a falhas.
+29
+
+===== PAGINA 30 =====
+Referências para o contexto brasileiro
+ABNT NBR 5410: instalações elétricas de baixa tensão.
+ABNT NBR 13534: requisitos para locais médicos.
+NR-10: segurança em instalações e serviços em eletricidade.
+Consultar as edições e o texto vigente aplicáveis ao projeto.
+107–109 min
+30

@@ -1,0 +1,147 @@
+{
+  "modelo_sha256": "8d812d9d1a415d107069a126a64533645087b38c587d274d312a2cc6dabfd58d",
+  "modelo_bytes": 14990490,
+  "original_preservado_sha256": "ae9471e96122f9862b34b70bbcbee148685ff918f0dcad9e8b3323e73e77c2f4",
+  "fontes_originais_hash_conferido": 30,
+  "reabertura_nativa": true,
+  "contagens": {
+    "Ambiente": 46,
+    "Porta": 56,
+    "Janela": 19,
+    "Equipamento": 118,
+    "Infraestrutura": 84
+  },
+  "cenas": 15,
+  "portas_travessas_inferiores": 0,
+  "peitoris_corrigidos": 6,
+  "pdfs": [
+    {
+      "arquivo": "auditoria\\fontes_e_decisoes\\SINTESE_E_MEMORIAL.pdf",
+      "paginas": 4,
+      "bytes": 81936
+    },
+    {
+      "arquivo": "pranchas\\CADERNO_PRANCHAS.pdf",
+      "paginas": 5,
+      "bytes": 304880
+    },
+    {
+      "arquivo": "pranchas\\P01_IMPLANTACAO.pdf",
+      "paginas": 1,
+      "bytes": 70588
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS.pdf",
+      "paginas": 2,
+      "bytes": 132291
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_A.pdf",
+      "paginas": 1,
+      "bytes": 67029
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_B.pdf",
+      "paginas": 1,
+      "bytes": 66647
+    },
+    {
+      "arquivo": "pranchas\\P03_CC_CME.pdf",
+      "paginas": 1,
+      "bytes": 59440
+    },
+    {
+      "arquivo": "pranchas\\P04_PARTIDOS_ADJACENCIAS.pdf",
+      "paginas": 1,
+      "bytes": 45208
+    },
+    {
+      "arquivo": "PRANCHAS_3D.pdf",
+      "paginas": 4,
+      "bytes": 8728306
+    }
+  ],
+  "vistas": [
+    {
+      "arquivo": "08_3D_EXTERIOR_GERAL.png",
+      "dimensoes": [
+        1616,
+        893
+      ],
+      "sha256": "b8af20f1beeccd53c690ece15db84dc9aec788a3d3dd792dc4805c7728989f1e"
+    },
+    {
+      "arquivo": "09_3D_FACHADAS_ACESSOS.png",
+      "dimensoes": [
+        1616,
+        893
+      ],
+      "sha256": "326f019ac656e46e0c0add1de2a6ac7e0848aa806b3cdd8ac3f19e9ab606db22"
+    },
+    {
+      "arquivo": "10_3D_SERVICO_CME_TECNICAS.png",
+      "dimensoes": [
+        1616,
+        893
+      ],
+      "sha256": "94f515bb8fa9430de103299e7ec324ff9c475c5356c31ce4d074ffe560b20ba7"
+    },
+    {
+      "arquivo": "11_3D_INTERIOR_SEM_COBERTURA.png",
+      "dimensoes": [
+        1616,
+        893
+      ],
+      "sha256": "122d6b50d4eabe3bf9f9a9a22b966a2660fcee601b987da2f4bdfe00ba431194"
+    },
+    {
+      "arquivo": "12_3D_CIRURGIA_RPA_CME.png",
+      "dimensoes": [
+        1616,
+        929
+      ],
+      "sha256": "c0dbce95a1a4542c961a915a84047181cca72448482116acae1e82a802e02b02"
+    },
+    {
+      "arquivo": "13_3D_CIRURGIA_CORTE_110.png",
+      "dimensoes": [
+        1616,
+        929
+      ],
+      "sha256": "91e0739d6742150940d8876909255b6e37e59520999e2fb952f0aee0d7e60c97"
+    },
+    {
+      "arquivo": "14_3D_RPA_CORTE_110.png",
+      "dimensoes": [
+        1616,
+        929
+      ],
+      "sha256": "a8021dfe4b282f79cbda4fd9ed9ffa6ae9b8a7c861543c46b10a9e20fdec6e71"
+    },
+    {
+      "arquivo": "15_3D_CME_CORTE_110.png",
+      "dimensoes": [
+        1616,
+        929
+      ],
+      "sha256": "fb946e2ef6b93d219803180100fd76572cb34e0e93d140a6fbaaba08f25e9bf4"
+    }
+  ],
+  "excel_abas": [
+    "Programa",
+    "Areas",
+    "Portas",
+    "Equipamentos",
+    "Adjacencias",
+    "Infra",
+    "Pendencias",
+    "Fontes"
+  ],
+  "excel_formulas": 51,
+  "excel_erros": 0,
+  "dxf_erros": 0,
+  "area_poligonos_m2": 871.22,
+  "bruta_edificada_sem_marquisas_m2": 969.72,
+  "cobertura_projecao_m2": 1100.08,
+  "limite": "Estudo preliminar; inspeção visual não prova conformidade, operação clínica, estrutura ou instalações. Exportador2017 em lote instável; vistas3D são capturas reais sem retoque de geometria."
+}

@@ -1,0 +1,483 @@
+
+===== PAGINA 1 =====
+EN3336 - INSTALAÇÕES HOSPITALARES
+(Curso: Engenharia Biomédica)
+Prof. Tiago Ribeiro de Oliveira
+Aula 9 — Sistema IT-Médico
+3o Quad.- 2026
+EN3336  •  Engenharia Biomédica
+01
+
+===== PAGINA 2 =====
+ENERGIA HOSPITALAR
+06
+Sistema elétrico nos hospitais
+NORMA ESPECÍFICA PARA SAÚDE
+ABNT NBR 13534
+Complementa a ABNT NBR 5410 para instalações elétricas em estabelecimentos 
+assistenciais de saúde.
+QUATRO REQUISITOS PARA UMA OPERAÇÃO SEGURA
+01
+Continuidade
+Redundância nas fontes de fornecimento de energia elétrica.
+02
+Energia de segurança
+Grupos motores geradores e UPS (Uninterruptible Power Supply).
+03
+Qualidade e proteção
+Isolamento e supervisão das redes para requisitos especiais de 
+energia.
+04
+Infraestrutura 
+adequada
+Transformadores isoladores e luminárias protegidas.
+
+===== PAGINA 3 =====
+SEGURANÇA ELÉTRICA
+22
+Requisitos técnicos para instalações elétricas em sala cirúrgica
+SEPARAÇÃO ELÉTRICA
+A corrente de fuga não 
+pode alcançar quem 
+está na sala.
+A separação elétrica protege o 
+paciente, médicos e enfermeiros 
+contra choques causados por 
+correntes que possam surgir nas 
+carcaças dos equipamentos 
+hospitalares.
+Proteção contínua para o paciente e 
+para toda a equipe assistencial.
+
+===== PAGINA 4 =====
+CENÁRIO DE ABERTURA
+Durante um procedimento invasivo, um 
+condutor ativo toca a carcaça de um 
+equipamento.
+O que deve acontecer nos próximos 5 
+segundos?
+Interromper imediatamente toda a alimentação?
+Manter a energia e avisar a equipe técnica?
+Esperar o procedimento terminar sem sinalizar?
+REDE
+TN / TT
+EQUIPAMENTO
+CRÍTICO
+FALTA À
+CARCAÇA
+CONFLITO
+desligar protege
+contra o choque
+manter energia protege
+o procedimento
+O sistema IT médico foi criado para resolver esse conflito sob monitoramento contínuo.
+SEGURANÇA ELÉTRICA
+02
+Uma cirurgia não pode escolher entre energia e segurança
+
+===== PAGINA 5 =====
+CONCEITO DE FUNCIONAMENTO
+03
+O primeiro defeito é sinalizado sem interromper a energia
+O sistema IT médico distribui energia em áreas críticas de saúde para 
+manter o atendimento quando uma fuga à terra coloca o paciente em risco.
+A resposta ao primeiro defeito acontece em três movimentos:
+01
+A falha ocorre
+Um condutor energizado 
+toca a carcaça. Sem retorno 
+direto pela terra, a corrente 
+de falta permanece muito 
+baixa — na ordem de 
+miliamperes.
+02
+A energia permanece
+No primeiro defeito de 
+isolamento, o disjuntor ou o 
+DR não dispara. O 
+procedimento continua 
+energizado.
+03
+O alarme orienta a ação
+O monitor de isolamento 
+detecta a queda e aciona 
+sinais visual e sonoro para 
+manutenção preventiva, 
+sem interromper o 
+atendimento.
+Continuidade assistencial + defeito identificado para correção segura.
+
+===== PAGINA 6 =====
+layout
+Neutro Isolado da Terra
+Rede secundária sem conexão direta com o eletrodo de 
+aterramento.
+Massas Aterradas (PE)
+Carcaças metálicas equipotencializadas no condutor de 
+proteção.
+Sem Desarme no 1º Defeito
+Falhas de isolação acionam alarmes sem cortar a energia da sala.
+CONCEITO DE FUNCIONAMENTO
+17
+Definição do sistema IT médico
+
+===== PAGINA 7 =====
+17–24 min
+TN-S / TT
+Retorno de falta definido
+FONTE
+ATERRADA
+CARGA
+PE / TERRA
+1ª falta → corrente elevada → proteção atua
+IT MÉDICO
+Retorno direto interrompido
+SECUNDÁRIO
+ISOLADO
+CARGA
+PE / TERRA
+sem ligação intencional
+1ª falta → corrente limitada → alarme
+Referências: ABNT NBR 13534:2008; IEC 60364-7-710:2021.
+SISTEMA IT MÉDICO
+14
+TN/TT desliga; IT médico tolera uma falta monitorada
+
+===== PAGINA 8 =====
+DOIS MECANISMOS DE CHOQUE
+1
+CONTATO EXTERNO
+Pele e impedância corporal limitam a 
+corrente.
+2
+CAMINHO INVASIVO
+Cateteres e eletrodos podem reduzir 
+barreiras naturais.
+3
+TECIDO CARDÍACO
+Correntes muito pequenas, se aplicadas 
+ao coração, ganham relevância clínica.
+MACROCHOQUE
+Corrente atravessa o corpo por contato 
+com partes energizadas.
+MICROCHOQUE
+Caminho condutivo direto ou próximo ao 
+miocárdio reduz drasticamente a margem 
+de segurança.
+Engenharia de barreiras
+isolação  +  PE  +  equipotencialização  +  
+monitoramento
+Conceitos de risco: ABNT NBR 13534; série ABNT NBR IEC 60601 para equipamentos eletromédicos.
+SEGURANÇA ELÉTRICA
+03
+O paciente torna pequenas correntes clinicamente relevantes
+
+===== PAGINA 9 =====
+microchoque
+SEGURANÇA ELÉTRICA
+04
+Macrochoque
+Microchoque
+
+===== PAGINA 10 =====
+Corrente elétrica aplicada através da superfície intacta da pele.
+Limiar: ~50 mA
+Corrente direta no miocárdio via cateteres ou eletrodos cardíacos.
+Limiar: 10 µA
+Macrochoque
+Risco de fibrilação ventricular por contato externo.
+Microchoque
+Suficiente para induzir fatalidade imediata.
+FISIOPATOLOGIA DO CHOQUE ELÉTRICO
+05
+Sensibilidade Fisiológica do Paciente
+
+===== PAGINA 11 =====
+ENERGIA HOSPITALAR
+07
+Classificação dos recintos para fins médicos
+
+===== PAGINA 12 =====
+Transient voltage recovery following application of full load on a brushless generator.
+ENERGIA HOSPITALAR
+08
+Transiente de tensão
+
+===== PAGINA 13 =====
+*A norma ABNT NBR13534 classifica os ambientes em classe de restabelecimento de energia 
+ENERGIA HOSPITALAR
+09
+Classes de restabelecimento de energia
+
+===== PAGINA 14 =====
+Bisturis Elétricos e Focos
+Elimina desligamentos durante procedimentos cirúrgicos invasivos.
+Ventiladores e Bombas de Infusão
+Manutenção ininterrupta do suporte de vida respiratório e hemodinâmico.
+Hemodinâmica e Cateterismo
+Barreira física e elétrica contra microchoques miocárdicos.
+APLICAÇÃO PRÁTICA
+12
+Continuidade dos cuidados críticos
+
+===== PAGINA 15 =====
+GRUPO 0
+Sem Partes Aplicadas
+Salas de consulta e leitos comuns de internação.
+Esquema: TN-S ou TT padrão
+GRUPO 1
+Partes Aplicadas Externas
+Salas de exames, fisioterapia e ultrassonografia.
+Esquema: TN-S com DR de 30mA
+GRUPO 2
+Suporte Vital e Cirurgia
+UTIs, centros cirúrgicos e hemodinâmica.
+Exigência: Sistema IT Médico
+NORMATIZAÇÃO ABNT NBR 13534
+13
+Classificação dos locais médicos
+
+===== PAGINA 16 =====
+SISTEMA IT MÉDICO
+15
+Regras gerais do sistema IT médico
+DIMENSIONAMENTO
+8–10 kVA POR SALA
+• 1 sistema IT médico por 
+recinto do Grupo 2.
+• Em cirurgia: 1 sistema por 
+sala.
+• Transformadores 
+monofásicos de até 10 kVA.
+• Disjuntores bipolares em 
+127 V ou 220 V.
+CAPACIDADE EM UTI
+4–6 LEITOS POR SISTEMA
+• Dimensionar um sistema IT 
+médico para cada conjunto de 
+quatro a seis leitos.
+• Referência de cálculo: 1,5 
+kVA por leito.
+INSTALAÇÃO E ALARME
+LOCALIZAÇÃO CRÍTICA
+• Transformadores em piso 
+técnico adequado.
+• Quadros próximos à sala 
+cirúrgica e à UTI.
+• Anunciadores perto da 
+enfermagem e do ambiente 
+alimentado.
+• Não instalar DRs.
+DIMENSIONAMENTO
+8–10 kVA POR SALA
+• 1 sistema IT médico por 
+recinto do Grupo 2.
+• Em cirurgia: 1 sistema por 
+sala.
+• Transformadores 
+monofásicos de até 10 kVA.
+• Disjuntores bipolares em 
+127 V ou 220 V.
+CAPACIDADE EM UTI
+4–6 LEITOS POR SISTEMA
+• Dimensionar um sistema IT 
+médico para cada conjunto de 
+quatro a seis leitos.
+• Referência de cálculo: 1,5 
+kVA por leito.
+INSTALAÇÃO E ALARME
+LOCALIZAÇÃO CRÍTICA
+• Transformadores em piso 
+técnico adequado.
+• Quadros próximos à sala 
+cirúrgica e à UTI.
+• Anunciadores perto da 
+enfermagem e do ambiente 
+alimentado.
+• Não instalar DRs.
+
+===== PAGINA 17 =====
+SISTEMA IT MÉDICO
+21
+Sistema IT médico em sala cirúrgica
+
+===== PAGINA 18 =====
+01
+Inspeção Visual
+Verificação diária do status de operação 
+do DSI.
+02
+Teste Mensal
+Acionamento do botão de ensaio de falta 
+do painel.
+03
+Ensaio Anual
+Medição com megômetro da isolação e 
+transformadores.
+04
+Prontuário NR-10
+Emissão de laudos técnicos e ART de 
+conformidade.
+GESTÃO DE INFRAESTRUTURA
+16
+Papel do engenheiro biomédico
+
+===== PAGINA 19 =====
+Transformador Isolador
+Separação galvânica e blindagem 
+eletrostática aterrada.
+Supervisor DSI / DMI
+Medição contínua em tempo real da 
+resistência de isolamento.
+Anunciador de Alarme
+Painel com avisos ópticos e acústicos 
+para a equipe médica.
+Barramento BEL
+Interligação de equipotencialização 
+no entorno do leito.
+ARQUITETURA DE SISTEMA
+18
+Componentes fundamentais do IT médico
+
+===== PAGINA 20 =====
+SISTEMA IT MÉDICO
+19
+IT médico
+Dispositivo Supervisor de Isolamento (DSI) 
+
+===== PAGINA 21 =====
+IEC 61558-2-15
+Norma de construção obrigatória para transformadores hospitalares.
+Potência Nominal: 0,5 kVA a 10 kVA monofásico.
+Tensão Secundária: Máximo 230 V CA entre fases.
+Corrente de Fuga: Inferior a 0,5 mA em vazio.
+Blindagem Eletrostática: Entre enrolamentos primário e secundário.
+ESPECIFICAÇÃO NORMATIVA
+20
+Transformador de isolação médico
+
+===== PAGINA 22 =====
+SEGURANÇA ELÉTRICA
+26
+Aterramento e equipotencialização
+
+===== PAGINA 23 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+28
+Aterramento e equipotencialização
+
+===== PAGINA 24 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+27
+Aterramento e equipotencialização
+
+===== PAGINA 25 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+29
+Tipos de sistemas de aterramento
+
+===== PAGINA 26 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+30
+Tipos de sistemas de aterramento
+
+===== PAGINA 27 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+31
+Barramento de equipotencialização principal
+
+===== PAGINA 28 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+36
+Transformadores de isolação
+
+===== PAGINA 29 =====
+❖O Dispositivo Supervisor de Isolamento exigido pela NBR 5410 monitora permanentemente a 
+resistência de isolamento e indica a primeira falta à massa ou a terra em sistemas não 
+aterrados (Esquema IT).
+SISTEMA IT MÉDICO
+37
+Dispositivo supervisor de isolamento (DSI)
+
+===== PAGINA 30 =====
+SISTEMA IT MÉDICO
+38
+Dispositivo supervisor de isolamento (DSI)
+
+===== PAGINA 31 =====
+• Lâmpada sinalizadora VERDE (indica operação normal);
+• Lâmpada sinalizadora AMARELA (indica que a resistência de isolamento atingiu o valor mínimo 
+ajustado); neste caso, não deve ser possível conectar ou desconectar essa lâmpada;
+• Alarme audível para indicar quando a resistência de isolamento atingiu o valor mínimo ajustado. 
+(O sinal pode ser silenciado temporariamente, mas o seu cancelamento só deverá ser possível 
+após a remoção da falha).
+SISTEMA IT MÉDICO
+39
+Anunciador de alarme e teste
+
+===== PAGINA 32 =====
+• Segurança operacional
+SISTEMA IT MÉDICO
+40
+IT médico
+
+===== PAGINA 33 =====
+• Maior proteção à incêndios
+SISTEMA IT MÉDICO
+41
+IT médico
+
+===== PAGINA 34 =====
+• Melhor prevenção de acidentes
+SISTEMA IT MÉDICO
+42
+IT médico
+
+===== PAGINA 35 =====
+Terminal Neutro: Da concessionária deve ter potencial igual a
+zero volt. Porém, devido ao desbalanceamento nas fases do transformador de distribuição, é 
+comum esse terminal tender a assumir potenciais diferentes de zero.
+Massa: Partes metálicas não energizadas
+Terra: Massa condutora de solo que envolve o eletrodo de aterramento;
+Eletrodo de aterramento: elemento condutor metálico ou conjunto de elementos condutores 
+interligados, em contato direto com a terra de modo a garantir ligação com o solo;
+ 
+Condutor de ligação: condutor empregado para conectar o objeto a ser aterrado ao eletrodo de 
+aterramento ou para efetuar a ligação de dois ou mais eletrodos;
+SEGURANÇA ELÉTRICA
+23
+Definições
+
+===== PAGINA 36 =====
+Eletrodos de aterramento isolados: eletrodos de aterramento suficientemente distantes uns 
+dos outros para que a corrente máxima susceptível de ser escoada por um deles não 
+modifique sensivelmente o potencial do outro;
+Eletrodos de aterramento interligados: eletrodos de aterramento que possuam ligação 
+(intencional ou não) e que
+interagem eletricamente;
+Sistema de aterramento: sistema formado por um ou mais
+eletrodos de aterramento, isolados ou não, visando atender
+necessidades funcionais ou de proteção
+SEGURANÇA ELÉTRICA
+24
+Definições
+
+===== PAGINA 37 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+32
+Esquema de aterramento — TN
+
+===== PAGINA 38 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+33
+Esquema de aterramento — TN-C-S
+
+===== PAGINA 39 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+34
+Esquema de aterramento — TT
+
+===== PAGINA 40 =====
+ATERRAMENTO E EQUIPOTENCIALIZAÇÃO
+35
+Esquema de aterramento — IT

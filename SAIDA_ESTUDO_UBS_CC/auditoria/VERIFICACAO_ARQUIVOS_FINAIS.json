@@ -1,0 +1,183 @@
+{
+  "skp_reaberto": true,
+  "reaberto_apos_ajustes": true,
+  "sketchup": "17.2.2555",
+  "ambientes": 46,
+  "objetos_equipamentos_reservas": 118,
+  "portas_aberturas": 56,
+  "pontos_infra": 84,
+  "areas_nativas_reconciliadas": true,
+  "arestas_nulas": [],
+  "pdfs": [
+    {
+      "arquivo": "SINTESE_E_MEMORIAL.pdf",
+      "paginas": 4,
+      "bytes": 81936
+    },
+    {
+      "arquivo": "pranchas\\CADERNO_PRANCHAS.pdf",
+      "paginas": 5,
+      "bytes": 304913
+    },
+    {
+      "arquivo": "pranchas\\P01_IMPLANTACAO.pdf",
+      "paginas": 1,
+      "bytes": 70597
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS.pdf",
+      "paginas": 2,
+      "bytes": 132307
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_A.pdf",
+      "paginas": 1,
+      "bytes": 67038
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_B.pdf",
+      "paginas": 1,
+      "bytes": 66654
+    },
+    {
+      "arquivo": "pranchas\\P03_CC_CME.pdf",
+      "paginas": 1,
+      "bytes": 59445
+    },
+    {
+      "arquivo": "pranchas\\P04_PARTIDOS_ADJACENCIAS.pdf",
+      "paginas": 1,
+      "bytes": 45211
+    }
+  ],
+  "imagens_verificadas": [
+    {
+      "arquivo": "pranchas\\DETALHE_PORTAS.png",
+      "dimensoes": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P01_IMPLANTACAO.png",
+      "dimensoes": [
+        2384,
+        1684
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P01_IMPLANTACAO_mini.png",
+      "dimensoes": [
+        596,
+        421
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_A.png",
+      "dimensoes": [
+        2384,
+        1684
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_A_mini.png",
+      "dimensoes": [
+        596,
+        421
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_B.png",
+      "dimensoes": [
+        2384,
+        1684
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P02_FLUXOS_B_mini.png",
+      "dimensoes": [
+        596,
+        421
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P03_CC_CME.png",
+      "dimensoes": [
+        1684,
+        2384
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P03_CC_CME_mini.png",
+      "dimensoes": [
+        421,
+        596
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P04_PARTIDOS_ADJACENCIAS.png",
+      "dimensoes": [
+        2384,
+        1684
+      ]
+    },
+    {
+      "arquivo": "pranchas\\P04_PARTIDOS_ADJACENCIAS_mini.png",
+      "dimensoes": [
+        596,
+        421
+      ]
+    },
+    {
+      "arquivo": "modelo\\evidencias\\01_TELA_PLANTA_GERAL.png",
+      "dimensoes": [
+        1906,
+        1073
+      ]
+    },
+    {
+      "arquivo": "modelo\\evidencias\\02_TELA_BLOCO_CIRURGICO_AMPLIADO.png",
+      "dimensoes": [
+        1906,
+        1073
+      ]
+    },
+    {
+      "arquivo": "modelo\\evidencias\\03_TELA_VOLUMETRIA.png",
+      "dimensoes": [
+        1906,
+        1073
+      ]
+    },
+    {
+      "arquivo": "modelo\\evidencias\\04_TELA_FLUXOS.png",
+      "dimensoes": [
+        1906,
+        1073
+      ]
+    },
+    {
+      "arquivo": "modelo\\evidencias\\05_TELA_INFRA_RESERVAS.png",
+      "dimensoes": [
+        1906,
+        1073
+      ]
+    }
+  ],
+  "abas_excel": [
+    "Programa",
+    "Areas",
+    "Portas",
+    "Equipamentos",
+    "Adjacencias",
+    "Infra",
+    "Pendencias",
+    "Fontes"
+  ],
+  "formulas_excel_cacheadas_sem_erro": 51,
+  "svg_xml_validos": 5,
+  "dxf_erros_estruturais": 0,
+  "originais_preservados": "29 ZIP + RBZ adicional; SHA-256 conferidos",
+  "skp_bytes": 10449739,
+  "skp_sha256": "ae9471e96122f9862b34b70bbcbee148685ff918f0dcad9e8b3323e73e77c2f4"
+}

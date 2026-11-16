@@ -1,0 +1,33 @@
+ESTUDO PRELIMINAR  |  APS + CIRURGIA AMBULATORIAL
+P02B  |  Materiais, resíduos e manutenção  |  diagrama sobre planta, sem escala operacional
+H-A1 • Abertura proposta conforme modelo; ferragens a validar • Estudo preliminar
+P02_FLUXOS_B  |  11/2026
+JARDIM
+EXPANSÃO 48 m²
+BAIA
+SERVIÇO NORTE
+PB
+F05
+F06
+F07
+F09
+F10
+F11
+F13
+F14
+FLUXOS REPRESENTADOS
+F05  Esterilizado CME para cirurgia
+F06  Contaminado contido para CME
+F07  Resíduos em carro fechado
+F09  CME sujo para limpo por equipamentos barreira
+F10  Instrumental APS contaminado contido
+F11  Esterilizado CME para APS; ponto controlado no jardim
+F13  Manutenção periférica
+F14  Resíduos APS em carro fechado; janela operacional
+X1 e X2: pontos externos de controle,
+localização e operação a validar.
+Material contaminado e resíduos:
+carros fechados; janela operacional.
+Não comprova segregação real.
+X1
+X2

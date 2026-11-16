@@ -1,0 +1,1823 @@
+
+=== PÁGINA 1 ===
+GSPublisherVersion 6.0.99.95
+DIREITOS AUTORAIS RESERVADOR CONFORME LEGISLAÇÃO NACIONAL E INTERNACIONAL
+FOLHA A0
+118,90 x 84,10
+PROPRIETÁRIO
+MINISTÉRIO DA SAÚDE
+ESCALA
+INDICADA
+UNIDADE
+METROS
+DATA
+04/09/2024
+DESCRIÇÃO DA ETAPA
+PROJETO EXECUTIVO
+TÍTULO DO PROJETO
+UNIDADE BÁSICA DE SAÚDE - PORTE 1
+SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE
+REVISÃO
+ R01
+Secretaria de Atenção Primária à Saúde
+Esplanada dos Ministérios Bloco G Edifício Sede - Ministério da Saúde
+CEP 70. 058-900 - Brasília- DF
+TÍTULO DA PRANCHA
+PLANTA TÉCNICA
+ENDEREÇO
+00.394.544/0108-14
+CNPJ
+NOME: PRANCHA - ARQUIVO
+MS_UBS1_PE_AQ 03.12_R01
+BOX
+BOX
+JC250a-A
+JC250a-A
+JC250a-A
+PAD160
+PA90b-A
+PAD120a-A
+PAD120a-A
+PAD120a-A
+PAD120a-A
+PA90c
+PA90a
+PAD120a-A
+PA90a
+PC80a
+PC90a
+PA90a
+PA90a
+JC250a-A
+PA80a
+PA80a
+PA80a
+PA80a
+JC120-A
+JC220b-A
+JC250b-A
+JC250a-A
+PAD200a-A
+JC250a-A
+JC250a-A
+JC220a-A
+JM220-A
+JM220-A
+PAD150b-A
+PA90a
+PA80a-Guichê
+PA90a
+JC220a-A
+PA90a
+PA90a
+PA90a
+C1
+PA80a
+PC90a
+PA120a
+PAD160
+PA80a
+PAD110a-A
+PAD150a-A
+PA90b-A
+C2
+JC250a-A
+JC250a-A
+JM80-A
+PC80a
+PC80a
+PC80b
+PC80a
+PA80a
+JC220b-A
+PAD110a-A
+C3
+PORTÃO
+PAD110a-A
+JM220-A
+PA80a
+PA80a
+G120
+PA90c
+JM80-A
+PA90c
+PF2
+PF2
+PF1
+PAD120a
+Gel. Termo.
+AC
+E
+-
+AC
+AC
+AC
+AC
+AC
+AC
+E
+E
+E
+AC
+AC
+AC
+AC
+AC
+AC
+AC
+AC
+AC
+AC
+Gel. Termo.
+Geladeira
+E
+AC
+F1
+F2
+F3
+F4
+0,13
+1,50
+0,22
+0,75
+0,80
+0,60
+13,45
+4,25
+0,60
+0,13
+1,00
+1,17
+0,20
+0,11
+1,00
+2,85
+0,20
+0,09
+0,40
+0,80
+0,60
+1,20
+0,50
+0,34
+2,20
+0,25
+0,05
+2,20
+0,05
+1,40
+2,50
+0,90
+0,40
+2,50
+0,45
+0,40
+2,50
+0,40
+0,64
+2,50
+0,86
+4,60
+0,05
+1,05
+0,90
+0,36
+1,15
+2,49
+2,25
+1,00
+0,05
+0,06
+1,00
+2,29
+1,50
+1,70
+0,10
+0,63
+1,15
+1,22
+2,30
+1,00
+0,05
+0,90
+2,20
+0,90
+5,00
+0,20
+1,50
+0,20
+1,74
+3,70
+1,50
+0,10
+11,38
+0,15
+2,00
+0,15
+21,12
+0,20
+0,30
+0,06
+1,30
+0,74
+0,30
+2,30
+0,20
+2,50
+0,10
+2,00
+0,20
+0,20
+2,50
+0,20
+0,20
+7,90
+0,20
+2,10
+0,60
+5,95
+9,00
+2,89
+2,40
+3,00
+3,00
+3,00
+3,00
+1,50
+0,10
+4,60
+0,20
+0,20
+0,30
+0,31
+4,10
+0,58
+0,15
+1,20
+0,16
+0,20
+3,21
+1,20
+0,20
+1,43
+0,75
+7,13
+0,10
+7,37
+10,25
+1,55
+0,15
+1,85
+0,20
+0,24
+1,60
+0,15
+0,16
+0,15
+0,15
+2,00
+0,15
+2,30
+2,00
+7,90
+1,70
+2,20
+1,50
+4,50
+0,20
+0,20
+0,10
+1,30
+0,80
+0,10
+2,10
+0,10
+4,40
+7,80
+0,10
+7,40
+0,10
+5,15
+0,82
+0,13
+0,03
+0,20
+1,21
+1,21
+0,20
+0,15
+0,15
+0,15
+0,15
+0,13
+0,13
+0,13
+0,13
+0,13
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,13
+0,13
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,15
+0,13
+0,13
+0,13
+0,10
+0,10
+1,20
+0,70
+4,90
+2,50
+BE01
+DC01
+VS01
+T.M.02
+LV01
+BA40
+BA80
+T.PD.01
+EXP
+T.M.02
+LV01
+LV01
+T.M.02
+LV
+T.Q.
+CH.01
+VS01
+LV01
+T.M.02
+T.PD.03
+LV01
+T.M.02
+DC01
+VS01
+CH.01
+Equipo Odontologia
+T.PD.03
+DC01
+T.PD.03
+Hig.
+pés
+PROJEÇÃO MARQUISE
+PROJEÇÃO
+MARQUISE
+PROJEÇÃO MARQUISE
+Aplicação de
+Medicamentos
+A: 9,90 m2
+Área Verde - Horta
+A: 21,60 m2
+Previsão Casa de
+bomba
+A: 3,70 m2
+Circulação 02
+A: 11,10 m2
+Circulação 04
+A: 15,36 m2
+Circulação 03
+A: 7,72 m2
+Circulação 01
+A: 13,86 m2
+Circulação 05
+A: 11,06 m2
+Circulação 06
+A: 7,44 m2
+Farmácia -
+Dispensação
+externa
+A: 5,25 m2
+1
+1
+1
+IS
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+IS
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+2
+1
+1
+2
+1
+1
+2
+1
+1
+2
+1
+1
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+R3
+R3
+IS
+IS
+IS
+IS
+R3
+IS
+AR+V E.H.
+AR
+1
+1
+1
+1
+2
+1
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+1
+1
+1
+1
+2
+1
+1
+1
+1
+A
+A
+B
+B
+C
+C
+D
+D
+JC250a-A
+JM220-A
+JM220-A
+PAD150b-A
+PA120b-A
+JC120-A
+JC120-A
+PA90b-A
+G120
+JM80-A
+JF150-A
+0,40
+0,40
+0,80
+0,40
+0,50
+0,40
+0,45
+0,40
+0,50
+0,40
+0,50
+1,05
+0,27
+0,85
+0,40
+0,75
+0,40
+0,27
+0,50
+0,85
+2,00
+0,55
+0,95
+0,50
+0,50
+0,35
+0,50
+0,40
+1,20
+0,90
+0,60 0,25
+0,90
+0,72
+1,00
+0,55
+0,61
+0,44
+0,40
+0,40
+0,30
+0,37
+0,55
+0,40
+0,40
+0,45
+0,30
+0,50
+0,90
+0,40
+3,15
+6,00
+3,15
+0,75
+1,45
+1,30
+1,05
+1,31
+0,20
+0,20
+0,20
+1,80
+0,70 0,20
+9,35
+0,35
+6,20
+0,20
+7,30
+0,20
+0,20
+2,30
+0,20
+3,80
+0,20
+3,40
+0,20
+0,25
+2,50
+0,55
+2,80
+0,10
+0,20
+4,60
+0,20
+4,00
+0,20
+1,50
+0,20
+3,35
+0,20
+0,20
+3,30
+0,10
+1,00
+1,00
+0,10
+0,20
+3,35
+0,20
+4,80
+0,20
+0,20
+2,30
+0,10
+2,80
+0,10
+1,60
+0,10
+1,60
+0,20
+0,20
+3,45
+0,10
+0,20
+7,80
+0,10
+2,10
+0,10
+4,40
+0,10
+1,50
+0,20
+2,45
+0,20
+1,50
+0,10
+1,85
+0,10
+2,25
+0,10
+1,20
+0,10
+2,95
+1,20
+0,10
+3,30
+3,65
+4,60
+2,00
+2,50
+0,10
+2,10
+4,00
+0,20
+2,80
+0,10
+1,50
+0,10
+3,00
+0,20
+1,00
+1,00
+0,30
+0,10
+2,50
+0,20
+0,10
+2,50
+2,00
+2,50
+0,70 0,10
+2,00
+0,10
+0,20
+0,80
+0,20
+0,10
+2,00
+0,10
+1,30
+0,10
+0,10
+0,10
+0,10
+3,00
+0,20
+0,10
+1,50
+2,25
+0,10
+0,10
+1,85
+0,10
+3,00
+0,20
+29,30
+2,50
+2,65
+0,20
+10,15
+7,60
+3,55
+12,85
+7,90
+12,85
+4,00
+10,10
+7,70
+12,94
+0,60
+2,50
+16,10
+4,00
+2,85
+0,70
+1,80
+1,80
+1,30
+0,10
+1,30
+0,20
+0,05
+1,30
+0,10
+1,30
+0,05
+0,06
+1,30
+0,74
+0,45
+2,50
+0,45
+0,70
+2,50
+0,60
+2,40
+0,20
+2,70
+1,00
+6,20
+0,30
+0,10
+2,10
+0,10
+2,95
+1,00
+0,10
+6,20
+0,20
+0,05
+1,35
+1,00
+0,05
+2,40
+0,20
+1,50
+0,10
+2,65
+0,10
+1,50
+0,10
+1,70
+1,40
+0,10
+0,10
+1,70
+0,10
+0,20
+1,81
+0,67
+0,60
+1,05
+0,05
+0,05
+1,05
+0,60
+0,05
+0,90
+1,55
+0,35
+1,05
+0,10
+0,10
+2,90
+0,45
+1,00
+0,05
+1,18
+0,10
+0,10
+1,37
+0,05 0,90
+0,55
+4,60
+0,85
+0,90
+0,10
+0,48
+0,90
+0,02
+0,85
+0,90
+0,10
+2,00
+1,20
+0,10
+1,50
+1,60
+0,10
+1,40
+0,10
+1,40
+0,10
+0,05
+1,00
+0,55
+0,17
+1,20
+0,03
+0,45
+0,90
+0,05
+0,40
+1,85
+0,90
+0,05
+0,15
+0,90
+0,66
+0,55
+1,00
+0,05
+0,40
+2,75
+0,20
+0,10
+0,90
+0,10
+1,36
+0,90
+0,04
+0,20
+2,10
+0,20
+2,70
+0,40
+0,10
+0,05
+2,20
+0,05
+0,10
+0,10
+1,00
+2,50
+0,50
+0,20
+2,20
+0,10
+1,60
+0,10
+2,20
+0,55
+0,05
+2,20
+0,52
+0,40
+1,60
+0,25
+0,15
+2,20
+0,18
+0,75
+1,30
+0,25
+1,80
+0,90
+3,25
+2,10
+0,60
+0,20
+4,65
+0,20
+2,30
+0,20
+0,14
+1,20
+0,15
+0,20
+2,20
+0,05
+0,15
+1,20
+0,15
+0,10
+0,13
+1,00
+1,00
+0,87
+0,20
+3,30
+0,10
+4,00
+0,10
+1,70
+0,10
+3,35
+0,20
+0,20
+2,50
+1,30
+0,45
+0,80
+0,45
+0,25
+2,50
+0,60
+0,45
+0,90
+0,05
+1,70
+0,10
+3,35
+0,20
+0,66
+2,50
+0,55
+0,15
+1,05
+0,30
+0,03 0,90
+0,02
+0,10
+BPC.80d
+BPC.160d
+BPC.180e
+BPC.120e
+BPC.160
+BPC.220e
+BPC.150de-
+Escovário
+BPC.180-Escovário
+BIC.260d
+BI.330de
+BPC.180d
+T.M.02
+T.M.02
+T.M.02
+LV01
+T.M.02
+VS01
+BA80
+BE01
+DC01
+BA40
+LV01
+T.M.02
+VS02
+VS01
+LV.02
+T.M.02
+BA40
+BA80
+LV01
+T.M.02
+LV01
+T.M.02
+T.M.03
+T.M.02
+T.M.01
+T.M.02
+LV01
+T.M.02
+LV01
+VS01
+BE01 DC01
+BA40
+T.M.02
+LV01
+BA80
+T.M.02
+LV01
+T.M.02
+T.M.02
+T.M.01
+T.M.01
+T.M.02
+T.M.01
+T.PD.02
+DC01
+T.M.01
+T.M.01
+T.M.02
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+E.H.
+Reservatório
+de Água
+Acesso de pedestre
+para campanhas de
+vacinação
+Sala de Práticas
+Coletivas
+A: 24,83 m2
+Recepção
+A: 11,35 m2
+Sala de
+atendimento
+individuaizado/
+Acolhimento
+A: 9,50 m2
+Sala de
+Vacinação
+A: 10,00 m2
+Sala de
+Medicação,
+Reidratação e
+Coleta de
+Exames
+A: 12,00 m2
+Compressor
+A: 1,01 m2
+Praticas Coletivas
+Externas
+A: 20,61 m2
+Sala de Recepção e
+Limpeza (suja)
+A: 6,90 m2
+Sala de Preparo e
+Esterilização (Limpa)
+A: 6,10 m2
+Consultório
+Odontológico
+A: 9,67 m2
+Consultório
+Indiferenciado
+A: 9,24 m2
+Consultório
+Diferenciado
+(Ginecologia)
+Acessível
+A: 11,20 m2
+Sanit. PCD
+Cons.
+Diferenciado
+A: 3,40 m2
+Farmácia -
+Armazenamento
+A: 11,01 m2
+Sanitário PCD
+Fem.
+A: 3,40 m2
+Banh. Func.
+Fem.
+A: 4,40 m2
+Sala de Gestão
+Administrativa
+A: 7,93 m2
+Copa
+A: 7,69 m2
+Área Verde para
+Descompressão Equipe
+A: 29,75 m2
+DML
+A: 3,14 m2
+Sala de
+Integração
+das
+Equipes
+A: 16,11 m2
+Embarque de
+Ambulância p/
+transferência
+A: 31,60 m2
+Resíduos
+Contaminado
+(Grupos A e E)
+A: 3,01 m2
+Guarda e Dist.
+de Mat. Est.
+A: 3,16 m2
+Sanitário PCD
+Masc.
+A: 3,40 m2
+Farmácia -
+dispensação
+interna
+A: 2,80 m2
+Banh. Func.
+Masc.
+A: 3,60 m2
+Área Reservada para manobra
+de veículos
+A: 178,49 m2
+Sanit. PCD
+Coleta
+A: 3,40 m2
+Central de Gases
+A: 1,30 m2
+Consultório e Multi/
+Sala Lilás
+A: 9,38 m2
+Educação em
+Saúde Bucal
+(Escovário)
+A: 6,89 m2
+Sanit. Infantil/
+Fraldário
+A: 3,00 m2
+Espera
+A: 33,04 m2
+Sala de
+Amamentação
+A: 6,00 m2
+Sala de
+Curativo
+A: 10,05 m2
+Paramentação
+A: 2,22 m2
+Resíduos
+Comum
+(Grupo D)
+A: 3,77 m2
+Área Verde para atividades ao
+ar livre
+A: 22,60 m2
+Almoxarifado
+A: 4,40 m2
+Bomba
+vácuo
+A: 1,01 m2
+AC
+AR CONDICIONADO
+EXAUSTÃO
+AR COMPRIMIDO MEDICINAL
+LEGENDA INSTALAÇÕES
+INDICAÇÃO EIXO HIDROSSANITÁRIO
+E.H
+EIXO HIDROSSANOTÁRIO DE ÁGUA FRIA
+E.H
+EIXO HIDROSSANITÁRIO DE ÁGUA QUENTE
+Régua de Gases com 1 ponto de Oxigênio + 1 Ponto de Ar comprimido + 2 tomadas
+127V + 2 tomadas 220V (atender projeto complementar de gases medicinais e
+instalações elétricas)
+CHAMADA DE ENFERMAGEM
+Ar comprimido e Bomba a vácuo
+Ar comprimido
+FAM
+R3
+IS
+E
+AR+V
+AR
+QUADRO DE PORTAS
+ID.
+PA80a
+PA80a-Guichê
+PA90a
+PA90b-A
+PA90c
+PA120a
+PA120b-A
+PAD110a-A
+PAD120a
+PAD120a-A
+PAD150a-A
+PAD150b-A
+PAD160
+PAD200a-A
+PC80a
+PC80b
+PC90a
+PF1
+PF2
+PORTÃO
+QNT.
+9
+1
+9
+3
+3
+1
+1
+3
+1
+5
+1
+2
+2
+1
+4
+1
+2
+1
+2
+1
+DIMENSÃO DA
+FOLHA (m)
+0,82×2,11
+0,82×2,11
+0,92×2,11
+0,92×2,11
+0,92×2,11
+1,22×2,11
+1,22×2,11
+1,12×2,11
+1,22×2,11
+1,22×2,11
+1,52×2,11
+1,52×2,56
+1,62×2,11
+2,00×2,10
+0,95×2,10
+0,95×2,10
+1,05×2,10
+1,44×1,77
+0,94×1,27
+4,00×2,45
+DESCRIÇÃO
+Porta de madeira, 1 folha abertura de giro, com acabamento em
+pintura branca
+Porta de madeira, 1 folha abertura de giro, com acabamento em
+pintura branca
+Porta de madeira, 1 folha abertura de giro, com acabamento em
+pintura branca
+Porta de giro, alumínio anodizado tipo lambril, cor branca
+Porta de madeira, 1 folha abertura de giro, com acabamento em
+pintura branca
+Porta de madeira com vidro, 1 folha abertura de giro, com
+acabamento em pintura branca
+Porta de alumínio anodizado  1 folhas, abertura de giro, com
+acabamento em pintura branca
+Porta de alumínio anodizado, com veneziana, 2 folhas, abertura de
+giro, com acabamento em pintura branca
+Porta de madeira anodizado com vidro, 2 folhas, abertura de giro,
+com acabamento em pintura branca
+Porta de alumínio anodizado com vidro, 2 folhas, abertura de giro,
+com acabamento em pintura branca
+Porta corta fogo, 2 folhas, abertura de giro, com acabamento em
+pintura branca
+Porta de alumínio com vidro, 2 folhas, abertura de giro, com
+acabamento em pintura branca
+Porta de madeira, 2 folhas, abertura de giro, com acabamento em
+pintura branca.
+Porta de alumínio anodizado com vidro, tipo lambril, 2 folhas,
+abertura de giro, com acabamento em pintura branca. Barra anti-
+pânico
+Porta de madeira, 1 folha, com abertura de correr, acabamento em
+pintura branca
+Porta de madeira, 1 folha, com abertura de correr, acabamento em
+pintura branca
+Porta de madeira, 1 folha, com abertura de correr, acabamento em
+pintura branca
+Porta de alumínio com tela de giro, 2 folhas, acabamento em pintura
+branca
+Porta de alumínio com tela de giro, 2 folhas, acabamento em pintura
+branca
+Portão em alumínio
+PUXADOR / MAÇANETA
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Maçaneta do tipo alavanca
+de alta resistência
+Puxador vertical
+Puxador vertical
+Puxador vertical
+Não se aplica
+Não se aplica
+Maçaneta do tipo alavanca
+de alta resistência
+FECHADURA / TRINCO
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Fechadura tipo roseta, em aço carbono
+Não se aplica
+Fechadura tipo trinco livre/ocupado colorido verde/
+vermelho, em aço carbono
+Fechadura auxiliar tipo bico de papagaio com dupla trava
+e lingueta conjugada de embutir, acabamento inox polido
+Fechadura auxiliar tipo bico de papagaio com dupla trava
+e lingueta conjugada de embutir, acabamento inox polido
+Não se aplica
+Não se aplica
+Fechadura tipo roseta, em aço carbono
+MOLA
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Mola hidráulica aérea
+com sistema de
+braço deslizante
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+ACESSÓRIOS
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Barra de apoio horizontal em aço
+inox, 40cm de comprimento
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Barra de apoio horizontal em aço
+inox, 40cm de comprimento
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+DOBRADIÇA
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Dobradiças linha
+reforçada, com anel
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Dobradiças linha
+reforçada, com anel
+PAREDE
+Drywall
+Drywall
+Drywall
+Alvenaria
+Drywall
+Drywall
+Alvenaria
+Alvenaria
+Drywall
+Alvenaria
+Alvenaria
+Alvenaria
+Drywall
+Alvenaria
+Drywall
+Drywall
+Drywall
+Alvenaria
+Alvenaria
+Alvenaria
+Quadro de Janelas Simples
+ID.
+C1
+C2
+C3
+G120
+JC120-A
+JC220a-A
+JC220b-A
+JC250a-A
+JC250b-A
+JF150-A
+JM80-A
+JM220-A
+QNT.
+1
+1
+1
+2
+3
+2
+2
+10
+1
+1
+3
+5
+DIMENSÃO (m)
+8,30×3,50
+13,45×4,00
+9,35×4,17
+1,20×0,90
+1,20×0,60
+2,20×0,60
+2,20×0,90
+2,50×0,60
+2,50×0,90
+1,50×0,60
+0,80×0,60
+2,20×2,20
+ALTURA
+PEITORIL
+0,13
+0,65
+0,13
+1,20
+1,50
+1,50
+1,20
+1,50
+1,20
+1,50
+1,50
+0,40
+DESCRIÇÃO
+Cobogó
+Cobogó
+Cobogó
+Janela de correr com estrtutura de alumínio anodizado branco, com vidro, com peitoril em granito
+sienna branco com largura de 50cm
+Janela de alumínio anodizado branco, abertura tipo de correr, 2 folhas.
+Janela de alumínio anodizado branco, abertura tipo de correr, 4 folhas.
+Janela de alumínio anodizado branco, abertura tipo de correr, 4 folhas.
+Janela de alumínio anodizado branco, abertura tipo de correr, 4 folhas.
+Janela de alumínio anodizado branco, abertura tipo de correr, 4 folhas.
+Janela de alumínio anodizado branco, visor fixo, 01 folha
+Janela de alumínio anodizado branco, abertura tipo maxim-ar, 1 folha
+Janela de alumínio anodizado branco, abertura tipo maxim-ar
+FECHO
+Não se aplica
+Não se aplica
+Não se aplica
+Fecho concha de embutir, em aço acetinado, 2 peças
+Fecho concha de embutir, em aço acetinado, 2 peças
+Fecho concha de embutir, em aço acetinado, 2 peças
+Fecho concha de embutir, em aço acetinado, 2 peças
+Fecho concha de embutir, em aço acetinado, 2 peças
+Fecho concha de embutir, em aço acetinado, 2 peças
+Não se aplica
+Fecho tipo alavanca
+Fecho tipo alavanca
+DOBRADIÇA
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Não se aplica
+Braço articulado
+Braço articulado
+PAREDE
+Alvenaria
+Alvenaria
+Alvenaria
+Drywall
+Alvenaria
+Alvenaria
+Alvenaria
+Alvenaria
+Alvenaria
+Alvenaria
+Alvenaria
+Alvenaria
+XX
+XXX
+LEGENDA - ACABAMENTOS
+PAREDE
+1. Pintura acrílica, resistente à umidade. RGB 216,211,202 ou similar
+2. Revestimento cerâmico 60x60cm, até o forro, na cor branca, acabamento
+polido ou acetinado
+3. Pintura acrílica, resistente a umidade. RGB 209,208,202 ou similar
+4.Pintura azul acrílica, resistente a umidade. RGB 99,133,142 ou similar
+TETO
+1. Pintura acrílica sobre forro de gesso acartonado rejuntado, resistente à
+umidade, cor branca.
+2. Pintura acrílica sobre laje, resistente à umidade.
+OBSERVAÇÕES
+1. A Pintura deverá ser aplicada sobre parede regularizada de maneira a atingir
+perfeito cobrimento da superfície na cor indicada em projeto
+2. Para as áreas molhadas considerar impermeabilização de piso e paredes
+(até teto)
+PISO
+Nível cota acabada
+JX
+1. Piso em granilite polido bege.
+2. Piso em granilite polido azul.
+3. Piso em vinílico em manta condutiva.
+NOTAS
+1. Medidas de Cotas Acabadas
+2. Todas as medidas do projeto devem ser aferidas in loco para a execução da
+obra.
+3. Para maiores detalhes e informações sobre pontos de gases verificar projeto
+da disciplina específica
+4. Todos os materiais de acabamento especificados no projeto são referências
+sugeridas, podendo ser substituídos por itens similares, desde que preservado
+o atendimento às normas técnicas.
+5. Todas as torneiras dispensam o contato com mãos para o fechamento.
+6. Todos os ralos serão escamoteáveis, com fecho hídrico.
+7. Todos os trilhos de portas de correr são superiores. Não sendo permitido
+trilho no chão.
+8. Todos os ambientes que não possuem ventilação natural deverá contemplar
+sistema de exaustão e renovação de ar artificial previstos no projeto de
+climatização desenvolvido por profissional habilitado.
+PX
+Indicação e nomenclatura - Janelas
+Indicação e nomenclatura - Portas
+Eixo Hidráulico - Água Fria
+CONVENÇÕES ADOTADAS
+Indicação de eixo das alvenarias à construir
+E.H. - Eixo Hidráulico com água quente -
+prever ponto de elétrica 220V
+Alvenaria acabada
+Projeções
+Nome da indicação do corte
+E.H.
+Parede em Drywall, com Placa
+Resistente a Umidade (RU).
+Parede em Drywall, com Standart (ST).
+Importante:
+1. A empresa responsável pela execução das paredes
+de drywall deverá verificar todos os mobiliários e
+equipamentos que serão fixados nas mesmas (régua
+de gases, armários, purificadores, etc) e prever reforço
+de sustentação com perfil metálico com capacidade
+para suportar as devidas cargas conforme indicação do
+fabricante de drywall (Detalhe 01).
+E.H.
+Concreto
+Parede em Drywall, com lã de vidro.
+Parede em Drywall, com Placa
+Resistente a Umidade (RU) e lã de vidro.
+X
+Quadro de Áreas de Paredes
+Legenda
+Descrição
+DIVISÓRIA DE EM GRANITO SIENNA BRANCO
+Divisória em alumínio
+Parede alvenaria 12cm
+Parede alvenaria 15cm
+Parede alvenaria 20cm
+Parede alvenaria 20cm (muro externo)
+Paredes em Drywall
+Paredes em Drywall RU
+Paredes em Drywall RU com lã de vidro
+Paredes em Drywall com lã de vidro
+Paredes em alvenaria A=40cm
+Espessura (m)
+0,03
+0,03
+0,13
+0,15
+0,20
+0,20
+0,10
+0,10
+0,10
+0,10
+0,13
+Área (m²)
+0,15
+1,15
+1,13
+11,07
+713,12
+256,22
+36,94
+180,09
+66,04
+84,45
+0,65
+Quadro de louças, metais e equipamentos
+Cód.
+BA40
+BA70
+BA80
+BE01
+CB.01
+CB.02
+CB.03
+CH.01
+DC01
+EXP
+LV01
+LV.02
+RS01
+T.M.01
+T.M.02
+T.M.03
+T.PD.01
+T.PD.02
+T.PD.03
+T.Q.
+VS01
+VS02
+Qnt.
+8
+4
+8
+4
+6
+6
+3
+2
+6
+1
+13
+1
+19
+6
+22
+1
+1
+1
+5
+1
+6
+1
+Descrição
+Barra de apoio, reta, fixa, em aço inox, l=40cm, com diâmetro de empunhadura de 30mm.
+Barra de apoio, reta, fixa, em aço inox, l=70cm, com diâmetro de empunhadura de 30mm. Deverão ser instaladas nos
+banheiros PCD como suporte para o uso dos equipamentos.
+Barra de apoio, reta, fixa, em aço inox, l=80cm, com diâmetro de empunhadura de 30mm. Deverão ser instaladas nos
+banheiros PCD como suporte para o uso dos equipamentos.
+Botão de emergência, item de acessibilidade para banheiros.
+Cuba de embutir redonda em louça, cor branco, dimensão de 36cm ou equivalente. Incluso válvula de metal cromado
+e sifão flexível em PVC.
+Cuba retangular, em aço inox, dimensão de 40x34cm ou equivalente.Incluso válvula de metal cromado e sifão flexível
+em PVC.
+Cuba de embutir oval em louça, cor branco, dimensão de 40 x 30cm ou equivalente. Incluso válvula de metal cromado
+e sifão flexível em PVC.
+Chuveiro Elétrico - 220V
+Ducha higiênica com registro.
+Pia de despejo/Expurgo hospitalar, em aço inox, com válvula de descarga tipo hidra ou similar.
+Lavatório com coluna suspensa em louça, cor branco, com acabamento em coluna suspensa. Incluso válvula de metal
+cromado e sifão flexível em PVC.
+Lavatório Infantil com coluna suspensa em louça, cor branco. Com acabamento em coluna suspensa. Incluso válvula
+de metal cromado e sifão flexível em PVC.
+Ralo sanfonado, dimensões 15 x 15cm com tampa escamoteável.
+Torneira de cotovelo para bancada com acabamento e acessórios de fixação e instalação cromados
+Torneira de mesa, acionamento de pressão, acabamento e acessórios para fixação e instalação cromados.
+Torneira banheiro extensível bica alta, monocomando. Água quente
+Torneira banheiro extensível bica alta, monocomando. Água quente
+Torneira de parede, alavanca longa, acionamento pelo cotovelo, para tanque com acabamento e acessórios para
+fixação e instalação cromados
+Torneira para Jardim Bica Baixa com adaptador para mangueira
+Tanque em louças com coluna na cor branca
+Bacia sanitária c/caixa de descarga acoplada, na cor branco, inclusive assento na cor branco, contendo conjunto de
+fixação, anel de vedação e engate plástico.
+Bacia sanitária infantil com caixa de descarga acoplada, na cor branco, inclusive assento na cor branco, contendo
+conjunto de fixação, anel de vedação e engate plástico.
+Fixação com bucha basculante
+Mão francesa fixada em 2 pontos
+Bancada em Granito ou Inox
+Reforço Metálico ou Madeira
+Drywall
+PLANTA TÉCNICA
+Escala:1:50
+DETALHE 01: REFORÇO EM DRYWALL
+Escala:1:20

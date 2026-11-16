@@ -1,0 +1,13 @@
+Áreas Rígidas:
+ 
+ 
+
+
+Áreas Moles:
+ 
+  
+  
+
+
+Matriz de adjacência:                                                                                 *Pesos (1,2 e 3)
+

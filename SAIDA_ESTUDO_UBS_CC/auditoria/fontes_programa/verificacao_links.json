@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://www.dropbox.com/scl/fo/r9t6cvtzs47aaolu8wlp8/AOf7z-hnauQcNcUuoDsU8lY?rlkey=lje0vssp592h0iir5n8f36wex&st=0tq73pdt&dl=0",
+    "status": 200,
+    "final": "https://www.dropbox.com/scl/fo/r9t6cvtzs47aaolu8wlp8/AOf7z-hnauQcNcUuoDsU8lY?rlkey=lje0vssp592h0iir5n8f36wex&st=0tq73pdt&dl=0",
+    "title": null,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://somasus.saude.gov.br/sistema/home",
+    "status": 200,
+    "final": "https://somasus.saude.gov.br/sistema/home",
+    "title": "SOMASUS",
+    "type": "text/html"
+  },
+  {
+    "url": "https://miro.com/welcome/M1VvV1RTSElqZy9seXZVOW5OamE1ejRFckh3cWpDWGl1SnJIcmxRKy9PZjlkb0dkOGV2R1FLOWxQUFJ1Z2Rscnp2NElNclRjWmR3cytDNGJkdDF3QmczQ3dQbUNwOXUxcE5FdGZvejBFeDExMjVOVjFWMXVCVmF2NldpZ0dibkE3ZzlwSHdyQmZ1cjZadlRmWHpmZFpBPT0hdjE=?share_link_id=819013281661",
+    "status": 200,
+    "final": "https://miro.com/signup/",
+    "title": null,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://tectermica.com.br/assets/morgue-frigorifico_catalogo-tecnico.pdf",
+    "status": 200,
+    "final": "https://tectermica.com.br/assets/morgue-frigorifico_catalogo-tecnico.pdf",
+    "title": null,
+    "type": "application/pdf"
+  },
+  {
+    "url": "https://docs.google.com/spreadsheets/d/1KK32dznr1NmfKOuHoZ5tei2xTVxMvlU_nMMKQs1zvds/edit?usp=sharing",
+    "status": 200,
+    "final": "https://docs.google.com/spreadsheets/d/1KK32dznr1NmfKOuHoZ5tei2xTVxMvlU_nMMKQs1zvds/edit?usp=sharing",
+    "title": "TABELA DE INSTALAÇÕES ELETRICAS - Google Planilhas",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://pt-br.infitek.com/products/geladeira-mortuaria-mcfr-1000-1-cadaver/",
+    "status": 403,
+    "final": "https://pt-br.infitek.com/products/geladeira-mortuaria-mcfr-1000-1-cadaver/",
+    "title": "Just a moment...",
+    "type": "text/html; charset=UTF-8"
+  },
+  {
+    "url": "https://drive.google.com/drive/folders/12vTUgFKbrEaxFBVXD336CEfZoGcSUsya",
+    "status": 200,
+    "final": "https://drive.google.com/drive/folders/12vTUgFKbrEaxFBVXD336CEfZoGcSUsya",
+    "title": null,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://cnes-audit-simulator-tiago.tiago-ribeiro490754.chatgpt.site/",
+    "status": 200,
+    "final": "https://cnes-audit-simulator-tiago.tiago-ribeiro490754.chatgpt.site/",
+    "title": "Simulador de Auditoria CNES",
+    "type": "text/html"
+  }
+]

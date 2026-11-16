@@ -1,0 +1,9 @@
+* text=auto
+*.skp binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.xlsx binary
+*.docx binary
+*.rbz binary

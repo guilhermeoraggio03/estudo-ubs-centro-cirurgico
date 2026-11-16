@@ -1,0 +1,11 @@
+2026-11-16 12:25:13 -0300 Modelo original aberto; inicio V02
+2026-11-16 12:25:20 -0300 Paredes unificadas e janela J-C01 corrigida
+2026-11-16 12:25:20 -0300 Caixilhos, vidros e batentes completos
+2026-11-16 12:25:22 -0300 118 equipamentos/reservas mantidos com mobiliario 3D
+2026-11-16 12:25:39 -0300 Modelo original aberto; inicio V02
+2026-11-16 12:25:46 -0300 Paredes unificadas e janela J-C01 corrigida
+2026-11-16 12:25:47 -0300 Caixilhos, vidros e batentes completos
+2026-11-16 12:25:48 -0300 118 equipamentos/reservas mantidos com mobiliario 3D
+2026-11-16 12:25:49 -0300 Coberturas fachadas e implantacao completas
+2026-11-16 12:25:52 -0300 SKP V02 salvo 15110511 bytes
+2026-11-16 12:25:52 -0300 REABERTO E VALIDADO:46ambientes 118equipamentos 56portas

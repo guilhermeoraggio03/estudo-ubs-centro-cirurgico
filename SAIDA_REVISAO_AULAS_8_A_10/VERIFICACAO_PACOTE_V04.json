@@ -1,0 +1,97 @@
+{
+  "pdfs": {
+    "MEMORIAL_E_VISTAS_3D_V04.pdf": 10,
+    "pranchas\\CADERNO_PRANCHAS.pdf": 5,
+    "pranchas\\P01_IMPLANTACAO.pdf": 1,
+    "pranchas\\P02_FLUXOS.pdf": 2,
+    "pranchas\\P02_FLUXOS_A.pdf": 1,
+    "pranchas\\P02_FLUXOS_B.pdf": 1,
+    "pranchas\\P03_CC_CME.pdf": 1,
+    "pranchas\\P04_PARTIDOS_ADJACENCIAS.pdf": 1
+  },
+  "pngs": {
+    "capturas\\01_APS_CONSULTORIOS.png": [
+      1906,
+      1073
+    ],
+    "capturas\\02_RECEPCAO_FARMACIA.png": [
+      1906,
+      1073
+    ],
+    "capturas\\03_GRUPO_COPA_EQUIPE.png": [
+      1906,
+      1073
+    ],
+    "capturas\\04_RPA_CIRURGIA.png": [
+      1906,
+      1073
+    ],
+    "capturas\\05_CME_RESERVAS.png": [
+      1906,
+      1073
+    ],
+    "capturas\\06_PLANTA_MOBILIADA.png": [
+      1906,
+      1073
+    ],
+    "capturas\\07_RESERVAS_ELETRICAS.png": [
+      1906,
+      1073
+    ],
+    "capturas\\08_ESPERA_APS_CORRIGIDA.png": [
+      1906,
+      1073
+    ],
+    "capturas\\09_ESPERA_CIRURGICA_CORRIGIDA.png": [
+      1906,
+      1073
+    ],
+    "pranchas\\P01_IMPLANTACAO.png": [
+      2384,
+      1684
+    ],
+    "pranchas\\P01_IMPLANTACAO_mini.png": [
+      596,
+      421
+    ],
+    "pranchas\\P02_FLUXOS_A.png": [
+      2384,
+      1684
+    ],
+    "pranchas\\P02_FLUXOS_A_mini.png": [
+      596,
+      421
+    ],
+    "pranchas\\P02_FLUXOS_B.png": [
+      2384,
+      1684
+    ],
+    "pranchas\\P02_FLUXOS_B_mini.png": [
+      596,
+      421
+    ],
+    "pranchas\\P03_CC_CME.png": [
+      1684,
+      2384
+    ],
+    "pranchas\\P03_CC_CME_mini.png": [
+      421,
+      596
+    ],
+    "pranchas\\P04_PARTIDOS_ADJACENCIAS.png": [
+      2384,
+      1684
+    ],
+    "pranchas\\P04_PARTIDOS_ADJACENCIAS_mini.png": [
+      596,
+      421
+    ]
+  },
+  "xlsx": {
+    "CRITERIOS_CIRCUITOS_E_DADOS_PENDENTES.xlsx": "Pacote XML íntegro; nenhum valor de erro; fórmulas verificadas pelo gerador Artifact."
+  },
+  "fonte_modelo_reaberto": "VALIDACAO_REABERTURA_V04.json",
+  "observacao": "Verificação estrutural automatizada; revisão visual separada obrigatória.",
+  "revisao_visual_pdf": "Memorial e paginas 9/10 das esperas renderizados e inspecionados: texto legivel, imagens enquadradas, APS com 3 assentos e espera cirurgica com 8; sem alegacao normativa.",
+  "resultado_execucao": "Artefatos criados e verificados; impressao final CP1252 corrigida no script."
+}

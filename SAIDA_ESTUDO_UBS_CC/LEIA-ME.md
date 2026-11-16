@@ -1,0 +1,14 @@
+# Leia-me — estudo preliminar APS e cirurgia
+
+Entrega consolidada em `ENTREGA_UBS_CC_SKETCHUP2017.zip`. Abra `modelo/UBS_CC_HA1_SketchUp2017.skp` no SketchUp 2017. O arquivo foi salvo e validado por reabertura. Leia `AUDITORIA_FINAL.md` para os resultados, limites e correções; `MANIFESTO_ENTREGA.csv` registra os hashes dos arquivos consolidados. Não é necessário executar os scripts para editar o modelo.
+
+A entrada rápida é [SINTESE_E_MEMORIAL.pdf](SINTESE_E_MEMORIAL.pdf). O memorial detalhado está em [MEMORIAL.md](MEMORIAL.md), acompanhado de [DECISAO_DE_ESCOPO.md](DECISAO_DE_ESCOPO.md). O estudo adota, como hipótese, 1 ESF de referência, uma sala cirúrgica média, duas posições RPA e CME II local. O terreno 45 × 45 m é hipotético. A inclusão de cirurgia não torna o conjunto uma UBS Porte I padrão e não demonstra habilitação ou aprovação.
+
+Os dados atuais estão em [programa_geometria.json](programa_geometria.json), [PROGRAMA_MESTRE.csv](PROGRAMA_MESTRE.csv), [QUADRO_AREAS.csv](QUADRO_AREAS.csv), [PORTAS.csv](PORTAS.csv), [JANELAS.csv](JANELAS.csv), [EQUIPAMENTOS_INFRAESTRUTURA.csv](EQUIPAMENTOS_INFRAESTRUTURA.csv), [adjacencias_propostas.csv](adjacencias_propostas.csv) e [matriz_rastreabilidade.csv](matriz_rastreabilidade.csv). As fontes e os limites da verificação normativa estão em [auditoria/LEITURA_PROGRAMA_FONTES.md](auditoria/LEITURA_PROGRAMA_FONTES.md) e [auditoria/NORMAS_VERIFICADAS.md](auditoria/NORMAS_VERIFICADAS.md).
+
+As pranchas derivadas do JSON estão em [CADERNO_PRANCHAS.pdf](pranchas/CADERNO_PRANCHAS.pdf), com PDFs, imagens PNG e SVGs individuais e [base DXF](pranchas/BASE_EDITAVEL.dxf) na pasta `pranchas/`. São desenhos esquemáticos autorais derivados da mesma geometria do modelo, não exportações do SketchUp; as aberturas propostas seguem eixo, lado e tipo do JSON; ferragens e compatibilização exigem validação. O [modelo SketchUp 2017](modelo/UBS_CC_HA1_SketchUp2017.skp) foi salvo e reaberto na versão 17.2.2555, com sete cenas. As [cinco capturas de interface](modelo/evidencias/) registram a inspeção. O exportador nativo PNG apresentou falha; o modelo foi recuperado e reaberto.
+
+Área bruta preliminar dos pavilhões: 945,40 m²; com apoios T01/T02: 969,72 m², sem marquises; cobertura hipotética total 1.100,08 m². A modelagem, as áreas, os percursos e os equipamentos representam estudo de viabilidade espacial, sem levantamento, cálculo de instalações ou validação sanitária. Permanecem pendentes município/UF, perfil de cirurgia e anestesia, demanda, equipe, contrato de retaguarda, logística e validação da CME, terreno real, legislação local e projetos especializados. As normas ABNT citadas exigem obtenção dos textos integrais, confirmação de edição e verificação especializada. Não usar como projeto executivo nem como prova de conformidade ou licença.
+
+
+

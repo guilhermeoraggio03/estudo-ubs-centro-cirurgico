@@ -1,0 +1,215 @@
+
+===== PAGINA 1 =====
+ 
+ESZB031-17 - INSTALAÇÕES HOSPITALARES  
+3o Quadrimestre 2026 
+ 
+Professor responsável:  
+Tiago Ribeiro de Oliveira  
+ 
+ 
+Contatos:  
+ 
+tiago.ribeiro@ufabc.edu.br  
+    
+ 
+Duração em semanas: 12 
+ 
+Distribuição da carga: 4-0-4 (Teoria-Prática-Estudo Extra sala) 
+ 
+    Recomendação: Equipamentos Médico-Hospitalares; Biossegurança. 
+ 
+ 
+ 
+Objetivos:  
+ 
+Projetar a infraestrutura de um EAS (Estabelecimento Assistencial de Saúde) 
+seguindo as recomendações da RDC50 e demais normas pertinentes.  
+ 
+Habilidades: A disciplina deverá prover ao aluno um grau básico de 
+familiaridade com o vocabulário, nomenclatura, cálculos, componentes e 
+equipamentos relacionados aos projetos de ambientes assistenciais em 
+saúde.  Assim, mesmo sem ter a intenção de se tornar um especialista nestas 
+áreas, o aluno terá adquirido embasamento fundamental para sua carreira 
+como engenheiro biomédico. 
+ 
+EMENTA 
+Projeto 
+físico 
+de 
+Estabelecimentos 
+Assistenciais 
+de 
+Saúde 
+(EAS); 
+Programação físico- funcional dos EAS: Atividades assistenciais e atividades 
+de apoio técnico; Dimensionamento e quantificação das instalações prediais 
+dos EAS; Instalações ordinárias e especiais: elétrica, dados e voz, hidro-
+sanitária, gases medicinais e controle ambiental: Normas e Recomendações; 
+Segurança hospitalar: riscos, segurança elétrica, segurança mecânica, 
+segurança em radiação: Normas e recomendações; Controle de infecções: 
+Normas e Recomendações. 
+ 
+BIBLIOGRAFIA BÁSICA 
+• BRONZINO, J.D. Biomedical Engineering Handbook. New York: CRC Press, 
+1999.  
+• CACERES, C.A.; HARGEST, T.S.; HAMMER, G. Management and Clinical 
+Engineering. New York: Artech House, 1980.  
+
+===== PAGINA 2 =====
+ 
+• FEINBERG, Eugene A.; SHWARTZ, Adam. Handbook of Markov decision 
+processes: methods and applications. Boston: Kluwer Academic Publishers, 
+2002. 565 p. (International series in operations ressearch & management 
+science; 40). 
+• FEINBERG, B.N. Applied Clinical Engineering. New York: Prentice Hall, 1986.  
+• JACOBSON, B. Medicine and Clinical Engineering. New York: Prentice Hall, 
+1977.  
+ 
+AVALIAÇÃO DA DISCIPLINA 
+ 
+1 – Avaliação Final (AT): Avaliação Relacionada ao Projeto; 
+2 – Projeto Final (P): nota do projeto; 
+3 - Média final (MF):  
+➢  MF = 0,30 (AT) + 0,70(PF) 
+ 
+4-Substitutiva/Recuperação (PR) – a prova substitutiva será aplicada aos 
+alunos que perderam a prova, por motivo justificado.   
+ 
+ 
+ 
+CONCEITOS 
+ 
+ 
+Conceito 
+Descrição 
+A 
+Aproveitamento acima de 85% (desempenho excepcional) 
+B 
+Aproveitamento entre 65% e 85% (bom desempenho) 
+C 
+Aproveitamento entre 50% e 65% (desempenho adequado) 
+D 
+Aproveitamento entre 40% e 50% (desempenho mínimo) 
+F 
+Aproveitamento abaixo de 40% - reprovado 
+O 
+Reprovado por falta - reprovado 
+ 
+
+===== PAGINA 3 =====
+ 
+Cronograma Semanal – Instalações Hospitalares – 3ºQuad. 2026 - Prof. Tiago Ribeiro 
+ 
+Semana 
+ 
+Segunda-feira 
+ 
+Quinta-feira 
+ 
+Semana 
+ 
+Terça Feira 
+ 
+Quinta Feira 
+1ª 
+14/9 
+Apresentação da disciplina 
+16/9 
+Estabelecimentos 
+Assistenciais  
+de Saúde (EAS) 
+ 
+8ª 
+2/11 
+Feriado 
+4/11 
+Gases Medicinais 
+2ª 
+21/9 
+VII Semana das Engenharias 
+23/9 
+VII Semana das Engenharias 
+ 
+9ª 
+9/11 
+Gases Medicinais 
+11/11 
+Sistema IT- 
+Médico 
+3ª 
+28/9 
+Conceitos da Arquitetura 
+Hospitalar  
+30/9 
+Projeto de Estabelecimentos 
+Assistências de Saúde (EAS) 
+ 
+10ª 
+16/11 
+Dimensionamento 
+dos Condutores 
+18/11 Dimensionamento 
+dos Condutores 
+4ª 
+5/10 
+Projeto Elétrico AT & BT, 
+Aterramento, Proteção, 
+Comunicação, Cabeamento 
+Estruturado 
+7/10 
+Projeto Elétrico AT & BT, 
+Aterramento, Proteção, 
+Comunicação, Cabeamento 
+Estruturado 
+ 
+11ª 
+23/11 
+Segurança 
+Biológica 
+25/11 
+Ar Condicionado 
+5ª 
+12/10 
+Feriado 
+14/10 
+Projeto Elétrico AT & BT, 
+Aterramento, Proteção, 
+Comunicação, Cabeamento 
+Estruturado 
+ 
+12ª 
+30/11 
+Resíduos 
+2/12 
+Higiene, 
+Manutenção e 
+Segurança 
+6ª 
+19/10 
+Radiação e Proteção 
+21/10 
+Radiação e Proteção 
+ 
+13ª 
+7/12 
+Prova/Entrega do 
+Trabalho 
+9/12 
+Prova 
+Substitutiva 
+7ª 
+26/10 
+Projeto Hidráulico 
+28/10 
+Feriado 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGINA 4 =====
+ 
+ 

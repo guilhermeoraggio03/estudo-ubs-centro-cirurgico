@@ -1,0 +1,3458 @@
+[
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A1",
+    "valor": "SETOR",
+    "cache": "SETOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B1",
+    "valor": "SALA",
+    "cache": "SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C1",
+    "valor": "EQUIPAMENTO",
+    "cache": "EQUIPAMENTO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D1",
+    "valor": "QUANTIDADE",
+    "cache": "QUANTIDADE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "E1",
+    "valor": "CLASSE",
+    "cache": "CLASSE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A2",
+    "valor": "EMERGENCIA \n(estabilização)",
+    "cache": "EMERGENCIA \n(estabilização)",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B2",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C2",
+    "valor": "MESA CIRURGICA",
+    "cache": "MESA CIRURGICA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D2",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C3",
+    "valor": "FOCO CIRURGICO",
+    "cache": "FOCO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D3",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C4",
+    "valor": "BISTURI ELÉTRICO",
+    "cache": "BISTURI ELÉTRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D4",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C5",
+    "valor": "APARELHO DE ANESTESIA",
+    "cache": "APARELHO DE ANESTESIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D5",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C6",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D6",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C7",
+    "valor": "VENTILADOR DE TRANSPORTE",
+    "cache": "VENTILADOR DE TRANSPORTE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D7",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C8",
+    "valor": "ANALISADOR DE GASES",
+    "cache": "ANALISADOR DE GASES",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D8",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C9",
+    "valor": "ELETROCARDIÓGRAFO PORTÁTIL",
+    "cache": "ELETROCARDIÓGRAFO PORTÁTIL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D9",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C10",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D10",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C11",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D11",
+    "valor": 4.0,
+    "cache": 4.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C12",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D12",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A13",
+    "valor": "CENTRO CIRURGICO ",
+    "cache": "CENTRO CIRURGICO ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B13",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C13",
+    "valor": "MESA CIRURGICA",
+    "cache": "MESA CIRURGICA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D13",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C14",
+    "valor": "FOCO CIRURGICO",
+    "cache": "FOCO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D14",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C15",
+    "valor": "BISTURI ELÉTRICO",
+    "cache": "BISTURI ELÉTRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D15",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C16",
+    "valor": "APARELHO DE ANESTESIA",
+    "cache": "APARELHO DE ANESTESIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D16",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C17",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D17",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C18",
+    "valor": "ANALISADOR DE GASES",
+    "cache": "ANALISADOR DE GASES",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D18",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C19",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D19",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C20",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D20",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C21",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D21",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B22",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C22",
+    "valor": "MESA CIRURGICA",
+    "cache": "MESA CIRURGICA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D22",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C23",
+    "valor": "FOCO CIRURGICO",
+    "cache": "FOCO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D23",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C24",
+    "valor": "BISTURI ELÉTRICO",
+    "cache": "BISTURI ELÉTRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D24",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C25",
+    "valor": "APARELHO DE ANESTESIA",
+    "cache": "APARELHO DE ANESTESIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D25",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C26",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D26",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C27",
+    "valor": "ANALISADOR DE GASES",
+    "cache": "ANALISADOR DE GASES",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D27",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C28",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D28",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C29",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D29",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C30",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D30",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B31",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C31",
+    "valor": "MESA CIRURGICA",
+    "cache": "MESA CIRURGICA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D31",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C32",
+    "valor": "FOCO CIRURGICO",
+    "cache": "FOCO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D32",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C33",
+    "valor": "BISTURI ELÉTRICO",
+    "cache": "BISTURI ELÉTRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D33",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C34",
+    "valor": "APARELHO DE ANESTESIA",
+    "cache": "APARELHO DE ANESTESIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D34",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C35",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D35",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C36",
+    "valor": "ANALISADOR DE GASES",
+    "cache": "ANALISADOR DE GASES",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D36",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C37",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D37",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C38",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D38",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C39",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D39",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B40",
+    "valor": 4.0,
+    "cache": 4.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C40",
+    "valor": "MESA CIRURGICA",
+    "cache": "MESA CIRURGICA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D40",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C41",
+    "valor": "FOCO CIRURGICO",
+    "cache": "FOCO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D41",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C42",
+    "valor": "BISTURI ELÉTRICO",
+    "cache": "BISTURI ELÉTRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D42",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C43",
+    "valor": "APARELHO DE ANESTESIA",
+    "cache": "APARELHO DE ANESTESIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D43",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C44",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D44",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C45",
+    "valor": "ANALISADOR DE GASES",
+    "cache": "ANALISADOR DE GASES",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D45",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C46",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D46",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C47",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D47",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C48",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D48",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A49",
+    "valor": "UTI",
+    "cache": "UTI",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B49",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C49",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D49",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C50",
+    "valor": "VENTILADOR PULMONAR",
+    "cache": "VENTILADOR PULMONAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D50",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C51",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D51",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C52",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D52",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C53",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D53",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C54",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D54",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B55",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C55",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D55",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C56",
+    "valor": "VENTILADOR PULMONAR",
+    "cache": "VENTILADOR PULMONAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D56",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C57",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D57",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C58",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D58",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C59",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D59",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C60",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D60",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B61",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C61",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D61",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C62",
+    "valor": "VENTILADOR PULMONAR",
+    "cache": "VENTILADOR PULMONAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D62",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C63",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D63",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C64",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D64",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C65",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D65",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C66",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D66",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B67",
+    "valor": 4.0,
+    "cache": 4.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C67",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D67",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C68",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D68",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C69",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D69",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C70",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D70",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C71",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D71",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B72",
+    "valor": 5.0,
+    "cache": 5.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C72",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D72",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C73",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D73",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C74",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D74",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C75",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D75",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C76",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D76",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B77",
+    "valor": 6.0,
+    "cache": 6.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C77",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D77",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C78",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D78",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C79",
+    "valor": "BOMBA DE SERINGA ",
+    "cache": "BOMBA DE SERINGA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D79",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C80",
+    "valor": "BOMBA DE INFUSÃO",
+    "cache": "BOMBA DE INFUSÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D80",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C81",
+    "valor": "ASPIRADOR CIRURGICO",
+    "cache": "ASPIRADOR CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D81",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A82",
+    "valor": "INTERNAÇÃO",
+    "cache": "INTERNAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B82",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C82",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D82",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C83",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D83",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B84",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C84",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D84",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C85",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D85",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B86",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C86",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D86",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C87",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D87",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B88",
+    "valor": 4.0,
+    "cache": 4.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C88",
+    "valor": "MONITOR MULTIPARAMETRICO",
+    "cache": "MONITOR MULTIPARAMETRICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D88",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C89",
+    "valor": "CAMA HOSPITALAR",
+    "cache": "CAMA HOSPITALAR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D89",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A90",
+    "valor": "MORGUE",
+    "cache": "MORGUE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B90",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C90",
+    "valor": "GELADEIRA MORTUARIA COM CAPACIDADE PARA 6 CORPOS ",
+    "cache": "GELADEIRA MORTUARIA COM CAPACIDADE PARA 6 CORPOS ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D90",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C91",
+    "valor": "SISTEMA DE CLIMATIZAÇAO",
+    "cache": "SISTEMA DE CLIMATIZAÇAO",
+    "comentario": "[Threaded comment]\n Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924\nComment:\n\tAR CONDICIONADO?\n",
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D91",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A98",
+    "valor": "CME",
+    "cache": "CME",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B98",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C98",
+    "valor": "AUTOCLAVE",
+    "cache": "AUTOCLAVE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D98",
+    "valor": "?",
+    "cache": "?",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A106",
+    "valor": "COPA ",
+    "cache": "COPA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B106",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C106",
+    "valor": "MICROONDAS",
+    "cache": "MICROONDAS",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D106",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C107",
+    "valor": "GELADEIRA",
+    "cache": "GELADEIRA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D107",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C108",
+    "valor": "CAFETEIRA",
+    "cache": "CAFETEIRA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D108",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A109",
+    "valor": "RECEPÇÃO",
+    "cache": "RECEPÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B109",
+    "valor": "RECEPÇÃO",
+    "cache": "RECEPÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C109",
+    "valor": "COMPUTADOR",
+    "cache": "COMPUTADOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D109",
+    "valor": "?",
+    "cache": "?",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C110",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D110",
+    "valor": "?",
+    "cache": "?",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C111",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D111",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A112",
+    "valor": "TRIAGEM",
+    "cache": "TRIAGEM",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B112",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C112",
+    "valor": "MONITOR MULTIPARAMETRIO",
+    "cache": "MONITOR MULTIPARAMETRIO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D112",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C113",
+    "valor": "COMPUTADOR",
+    "cache": "COMPUTADOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D113",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C114",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D114",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A115",
+    "valor": "IMAGEM",
+    "cache": "IMAGEM",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C115",
+    "valor": "DR",
+    "cache": "DR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D115",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C116",
+    "valor": "RAIO X",
+    "cache": "RAIO X",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D116",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A117",
+    "valor": "SALA DE ESPERA",
+    "cache": "SALA DE ESPERA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B117",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C117",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D117",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A118",
+    "valor": "CONSULTÓRIO",
+    "cache": "CONSULTÓRIO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B118",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C118",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D118",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C119",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C120",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C121",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D121",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B122",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C122",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D122",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C123",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D123",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C124",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D124",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C125",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D125",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B126",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C126",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D126",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C127",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D127",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C128",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D128",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C129",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D129",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B130",
+    "valor": 4.0,
+    "cache": 4.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C130",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D130",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C131",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D131",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C132",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D132",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C133",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D133",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B134",
+    "valor": 5.0,
+    "cache": 5.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C134",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D134",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C135",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D135",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C136",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D136",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C137",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D137",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B138",
+    "valor": 6.0,
+    "cache": 6.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C138",
+    "valor": "COMPUTADOR ",
+    "cache": "COMPUTADOR ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D138",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C139",
+    "valor": "DETECTOR FETAL",
+    "cache": "DETECTOR FETAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D139",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C140",
+    "valor": "IMPRESSORA",
+    "cache": "IMPRESSORA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D140",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C141",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D141",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A142",
+    "valor": "MEDICAÇÃO",
+    "cache": "MEDICAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B142",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A143",
+    "valor": "ESTACIONAMENTO",
+    "cache": "ESTACIONAMENTO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B143",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A144",
+    "valor": "BANHEIRO",
+    "cache": "BANHEIRO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B144",
+    "valor": "?",
+    "cache": "?",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "A145",
+    "valor": "FARMACIA",
+    "cache": "FARMACIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "B145",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C145",
+    "valor": "COMPUTADOR",
+    "cache": "COMPUTADOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D145",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C146",
+    "valor": "MONITOR",
+    "cache": "MONITOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D146",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "C147",
+    "valor": "REFRIGERADOR",
+    "cache": "REFRIGERADOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "INSTALAÇÕES ELETRICAS",
+    "celula": "D147",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "CIRCUITOS",
+    "celula": "A1",
+    "valor": "circuitos",
+    "cache": "circuitos",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "CIRCUITOS",
+    "celula": "A2",
+    "valor": "TOMADAS DE USO GERAL",
+    "cache": "TOMADAS DE USO GERAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "CIRCUITOS",
+    "celula": "A3",
+    "valor": "ILUMINAÇÃO",
+    "cache": "ILUMINAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B1",
+    "valor": "OXIGENIO",
+    "cache": "OXIGENIO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C1",
+    "valor": "OXIDO NITROSO",
+    "cache": "OXIDO NITROSO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D1",
+    "valor": "VACUO CLINICO",
+    "cache": "VACUO CLINICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E1",
+    "valor": "AR MEDICINAL",
+    "cache": "AR MEDICINAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F1",
+    "valor": "DIOXIDO DE CARBONO",
+    "cache": "DIOXIDO DE CARBONO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A2",
+    "valor": "BANHEIRO",
+    "cache": "BANHEIRO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B2",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C2",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D2",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E2",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F2",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A3",
+    "valor": "CENTRO CIRURGICO ",
+    "cache": "CENTRO CIRURGICO ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B3",
+    "valor": "2 POR SALA",
+    "cache": "2 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C3",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D3",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E3",
+    "valor": "2 POR SALA",
+    "cache": "2 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F3",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A4",
+    "valor": "CME",
+    "cache": "CME",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B4",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C4",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D4",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E4",
+    "valor": "*",
+    "cache": "*",
+    "comentario": "[Threaded comment]\n Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924\nComment:\n\tpode precisar de ar comprimido mas não necessariamente medicinal\n",
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F4",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A5",
+    "valor": "CONSULTÓRIO",
+    "cache": "CONSULTÓRIO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A6",
+    "valor": "COPA ",
+    "cache": "COPA ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A7",
+    "valor": "EMERGENCIA \n(estabilização)",
+    "cache": "EMERGENCIA \n(estabilização)",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B7",
+    "valor": "2 POR LEITO",
+    "cache": "2 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C7",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D7",
+    "valor": "1 A CADA 2 LEITOS",
+    "cache": "1 A CADA 2 LEITOS",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E7",
+    "valor": "1 POR LEITO",
+    "cache": "1 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F7",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A8",
+    "valor": "ESTACIONAMENTO",
+    "cache": "ESTACIONAMENTO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A9",
+    "valor": "FARMACIA",
+    "cache": "FARMACIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A10",
+    "valor": "IMAGEM (raio x)",
+    "cache": "IMAGEM (raio x)",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B10",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C10",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D10",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E10",
+    "valor": "1 POR SALA",
+    "cache": "1 POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F10",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A11",
+    "valor": "INTERNAÇÃO",
+    "cache": "INTERNAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B11",
+    "valor": "2 POR LEITO",
+    "cache": "2 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C11",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D11",
+    "valor": "1 POR LEITO",
+    "cache": "1 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E11",
+    "valor": "2 POR LEITO",
+    "cache": "2 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F11",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A12",
+    "valor": "MEDICAÇÃO",
+    "cache": "MEDICAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B12",
+    "valor": "1 A CADA 2 LEITOS",
+    "cache": "1 A CADA 2 LEITOS",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C12",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D12",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E12",
+    "valor": "1 POR LEITO",
+    "cache": "1 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F12",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "I12",
+    "valor": "antessala de baixa pressão no centro cirurgcio",
+    "cache": "antessala de baixa pressão no centro cirurgcio",
+    "comentario": "[Threaded comment]\n Your version of Excel allows you to read this threaded comment; however, any edits to it will get removed if the file is opened in a newer version of Excel. Learn more: https://go.microsoft.com/fwlink/?linkid=870924\nComment:\n\tprofy falou que é uma boa ideia pq não deixa nada do ar do centro cirurgico sair e nessa sala teria que ter uma filtragem de ar pra limpar as impurezas que vem de fora do centro cirugico\n",
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A13",
+    "valor": "MORGUE",
+    "cache": "MORGUE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B13",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C13",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D13",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E13",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F13",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A14",
+    "valor": "RECEPÇÃO",
+    "cache": "RECEPÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B14",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C14",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D14",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E14",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F14",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A15",
+    "valor": "SALA DE ESPERA",
+    "cache": "SALA DE ESPERA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B15",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C15",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D15",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E15",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F15",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A16",
+    "valor": "TRIAGEM",
+    "cache": "TRIAGEM",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B16",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C16",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D16",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E16",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F16",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A17",
+    "valor": "UTI",
+    "cache": "UTI",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B17",
+    "valor": "2 POR LEITO",
+    "cache": "2 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "C17",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D17",
+    "valor": "1 POR LEITO",
+    "cache": "1 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "E17",
+    "valor": "2 POR LEITO",
+    "cache": "2 POR LEITO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "F17",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A20",
+    "valor": "OXIGENIO",
+    "cache": "OXIGENIO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B20",
+    "valor": "suporte a vida\nterapia respiratoria e anestesia",
+    "cache": "suporte a vida\nterapia respiratoria e anestesia",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D20",
+    "valor": "> PRECISA TER UMA AREA EXTERNA DEPENDENDO DO TAMANHO DO TANQUE",
+    "cache": "> PRECISA TER UMA AREA EXTERNA DEPENDENDO DO TAMANHO DO TANQUE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A21",
+    "valor": "OXIDO NITROSO",
+    "cache": "OXIDO NITROSO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B21",
+    "valor": "carrinho de anestesia",
+    "cache": "carrinho de anestesia",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D21",
+    "valor": "> SEGUIR REGRAS DAS DISTANCIAS MINIMAS ",
+    "cache": "> SEGUIR REGRAS DAS DISTANCIAS MINIMAS ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A22",
+    "valor": "VACUO CLINICO",
+    "cache": "VACUO CLINICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B22",
+    "valor": "sucção de secreções\n\"pressão negativa\"",
+    "cache": "sucção de secreções\n\"pressão negativa\"",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D22",
+    "valor": "REDE ELETICA DE EMERGENCIA DEVE ATENDER A CENTRAL DE VACUO ",
+    "cache": "REDE ELETICA DE EMERGENCIA DEVE ATENDER A CENTRAL DE VACUO ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A23",
+    "valor": "AR MEDICINAL",
+    "cache": "AR MEDICINAL",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B23",
+    "valor": "ventilação e inalação",
+    "cache": "ventilação e inalação",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D23",
+    "valor": "> SUPRIMENTO PRIMARIO, SECUNDARIO E RESERVA E EMERGENCIA\n150% DO CONSUMO EFETIVO GUARDADO PARA 3 DIAS",
+    "cache": "> SUPRIMENTO PRIMARIO, SECUNDARIO E RESERVA E EMERGENCIA\n150% DO CONSUMO EFETIVO GUARDADO PARA 3 DIAS",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A24",
+    "valor": "DIOXIDO DE CARBONO",
+    "cache": "DIOXIDO DE CARBONO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "B24",
+    "valor": "amplia e estabiliza cavidades ",
+    "cache": "amplia e estabiliza cavidades ",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "D24",
+    "valor": "> VER QUANTOS PONTOS DE DISTRIBUIÇÃO PRECISA POR SALA",
+    "cache": "> VER QUANTOS PONTOS DE DISTRIBUIÇÃO PRECISA POR SALA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A25",
+    "valor": "Nitrogenio medicinal",
+    "cache": "Nitrogenio medicinal",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "GASES MEDICINAIS",
+    "celula": "A26",
+    "valor": "SEGA",
+    "cache": "SEGA",
+    "comentario": null,
+    "link": null
+  }
+]

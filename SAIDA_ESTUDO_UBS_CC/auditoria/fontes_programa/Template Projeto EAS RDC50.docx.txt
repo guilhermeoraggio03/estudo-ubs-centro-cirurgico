@@ -1,0 +1,156 @@
+UNIVERSIDADE FEDERAL DO ABC
+CURSO DE GRADUAÇÃO EM ENGENHARIA BIOMÉDICA
+DISCIPLINA: ESZB031-17- INSTALAÇÕES HOSPITALARES
+
+São Bernardo do Campo - SP
+09 / 2026
+
+SUMÁRIO EXECUTIVO DO PROJETO
+
+
+
+1. IDENTIFICAÇÃO E CARACTERIZAÇÃO DO ESTABELECIMENTO DE SAÚDE
+1.1. Atividade Inicial: Qualificação do Estabelecimento para Obtenção do CNES
+
+A obtenção do cadastro no CNES valida juridicamente e operacionalmente a inserção do estabelecimento na rede de atenção à saúde do SUS e do setor privado. Abaixo estão especificados os parâmetros de qualificação do empreendimento:
+
+Quadro de Capacidade Instalada e Mapeamento de Serviços (Classificação CNES):
+
+1.2. Enquadramento Sanitário e Atribuições Funcionais (RDC nº 50/ANVISA)
+
+
+2. MEMORIAL DESCRITIVO DE ARQUITETURA E SETORIZAÇÃO ESPACIAL
+2.1. Partido Arquitetônico e Setorização de Acessos no Terreno
+
+[Inserir texto descritivo do partido arquitetônico e da implantação do edifício no terreno, justificando a topografia, orientação solar e ventilação dominante].
+2.2. Zoneamento Estratégico: Áreas Rígidas vs. Áreas Moles
+
+2.3. Arquitetura Infecto-Preditiva e Materiais de Acabamento (CCIH)
+
+
+3. MEMORIAL DESCRITIVO DE INSTALAÇÕES E ENGENHARIA PREDIAL
+
+3.1. Instalações Elétricas, Eletrônicas e Qualidade da Energia
+[Descrever o enquadramento elétrico dos ambientes (Grupos 0, 1 e 2; Classes de Emergência), o dimensionamento do Grupo Gerador de Emergência, No-breaks hospitalares e o uso do Sistema IT Médico em ambientes cirúrgicos e de UTI conforme NBR 13534. Detalhar o sistema de chamada de enfermagem e rede de TI].
+3.2. Instalações Hidráulico-Sanitárias e de Fluido-Mecânica
+[Detalhar o volume do reservatório de água fria com autonomia mínima de 48 horas, o sistema de aquecimento de água (HQ), o tratamento de efluentes/esgoto diferenciado (HE) e a distribuição de vapor (FV) para a CME e Lavanderia].
+3.3. Central e Redes de Gases Medicinais
+[Apresentar o dimensionamento das centrais de armazenamento e redes canalizadas de Oxigênio (FO), Óxido Nitroso (FN), Ar Comprimido Medicinal (FAM) e Vácuo Clínico (FVC). Especificar os alarmes de pressão e a localização das caixas de corte nos corredores].
+3.4. Climatização, Tratamento de Ar e Conforto Térmico (HVAC / NBR 7256)
+[Descrever os sistemas de ar condicionado e exaustão (AC), com a classificação dos ambientes segundo a NBR 7256. Apresentar as taxas de renovação de ar, filtros (G2, F2, HEPA/A3) e a cascata de pressão (pressão positiva em salas limpas e pressão negativa em isolamentos de aerossóis].
+3.5. Proteção Contra Incêndio e Acessibilidade Universal
+[Descrever os sistemas de detecção/alarme de fumaça, hidrantes, chuveiros automáticos (sprinklers), compartimentação vertical/horizontal, rotas de fuga assistidas para pacientes acamados e o atendimento integral à NBR 9050].
+
+4. MATRIZ E QUADRO RESUMO DE UTILIDADES POR AMBIENTE
+
+
+
+
+
+5. COMPATIBILIZAÇÃO TECNOLÓGICA E QUADRO DE EQUIPAMENTOS MÉDICOS (SOMASUS)
+
+
+6. CONSTRUTIBILIDADE, MANUTENIBILIDADE E CONTINUIDADE OPERACIONAL
+6.1. Manutenibilidade Orgânica e Acessos Técnicos (Shafts e Pavimento Técnico)
+[Descrever as soluções arquitetônicas adotadas para garantir a manutenção das instalações sem interrupção das atividades médicas, tais como o dimensionamento de shafts verticais inspecionáveis pelos corredores, pavimentos técnicos sobre o bloco cirúrgico e a reserva de espaço estrutural no Plano Diretor Físico Hospitalar].
+6.2. Plano de Continuidade Operacional e Biossegurança em Reformas/Obras
+[Apresentar o plano de contingência para execução de futuras obras e reformas no EAS em funcionamento. Descrever as barreiras físicas contra poeira e fungos (Aspergillus), o controle de ruídos e a garantia da não-interrupção dos suprimentos críticos de energia, água e gases medicinais].
+6.3. Parecer Técnico de Conclusão do Projeto
+A equipe declara que o presente Projeto de Estabelecimento Assistencial de Saúde atende integralmente aos parâmetros exigidos pela Resolução RDC nº 50/2002 da ANVISA, aos preceitos de qualificação do CNES do Ministério da Saúde e às normas técnicas de segurança e engenharia hospitalar.
+
+
+
+TABELA
+PROJETO INTEGRADO DE ESTABELECIMENTO ASSISTENCIAL DE SAÚDE (EAS) / Memorial Descritivo, Programação Físico-Funcional e Compatibilização de Instalações Prediais conforme a RDC nº 50/2002 - ANVISA
+
+TABELA
+Nome do Estabelecimento (EAS): | Unidade de Pronto Atendimento 24h
+Equipe de Projeto (Alunos): | Heitor de Oliveira Cavarzan - 11202322050 / Jhonata da Silva Volpato - 11202321190 / Cassio Lemes de Melo - 11202130063] / [Nome do Aluno 4 - Matrícula] / [Nome do Aluno 5 - Matrícula] / 
+Professor(a): | Tiago Ribeiro de Oliveira
+Quadrimestre / Ano Letivo: | 3Q/2026 - Turma Noturno
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / O sumário abaixo será gerado e atualizado automaticamente ao abrir este documento no Microsoft Word ou Google Docs (clique com o botão direito e selecione 'Atualizar Campo').
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Preenchimento Obrigatório do Cadastro Nacional de Estabelecimentos de Saúde (CNES): / Todo projeto de EAS deve nascer alinhado à qualificação do CNES. Preencha os dados institucionais, a classificação oficial do Tipo de Unidade, o enquadramento dos Serviços Especializados e a Capacidade Instalada. Note que a emissão do Laudo Técnico de Avaliação (LTA) pela Vigilância Sanitária local é pré-requisito para o deferimento do CNES.
+
+TABELA
+Parâmetro CNES | Informação / Especificação do Projeto
+Razão Social e Nome Fantasia | [Preencher Razão Social e Nome Fantasia do EAS]
+Esfera Administrativa / Natureza Jurídica | [Privado Lucrativo / Filantrópico / Público Municipal / Estadual / Federal]
+Tipo de Estabelecimento (Código CNES) | 008 - Pronto Atendimento
+Endereço / Município / UF / Bairro | [Logradouro completo, Cidade, Estado e CEP]
+Vínculo Sanitário (LTA - VISA Local) | [Nº do Processo / Protocolo de Aprovação do Projeto Físico na VISA]
+
+TABELA
+Serviço Especializado CNES | Cód. Serviço | Qtd. Leitos/Salas | Nível de Complexidade
+Atendimento de Urgência e Emergência | 135 | [X] salas | Média / Alta Complexidade
+Internação Hospitalar Geral | 105 | [X] leitos | Média Complexidade
+Unidade de Terapia Intensiva (UTI Adulto) | 108 | [X] leitos | Alta Complexidade
+Apoio Diagnóstico (Imagem e Patologia) | 120 / 132 | [X] salas | Média / Alta Complexidade
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Detalhamento do Programa Físico-Funcional: / Descreva as atividades prestadas no EAS agrupando-as nas 9 Atribuições Funcionais previstas nas normas de saúde. Diferencie claramente as Atividades-Fim (atendimento direto ao paciente) das Atividades-Meio (apoio técnico, logístico e gestão).
+
+TABELA
+Atribuição Funcional | Tipo | Ações / Atividades Desenvolvidas no Projetos
+1. Ações Básicas de Saúde | Atividade-Fim | [Ações de prevenção, vacinação, orientação comunitária]
+2. Atendimento Ambulatorial | Atividade-Fim | [Consultórios eletivos, exames e pequenos procedimentos]
+3. Atendimento Imediato | Atividade-Fim | [Pronto Socorro, triagem Manchester, salas de trauma/sutura]
+4. Internação | Atividade-Fim | [Enfermarias, leitos privativos, postos de enfermagem]
+5. Apoio Diagnóstico/Terapêutico | Atividade-Fim | [Centro Cirúrgico, UTI, Raio-X, Tomografia, Laboratório]
+6. Apoio Técnico | Atividade-Meio | [CME, Farmácia Central, Lactário, Nutrição e Dietética]
+7. Recursos Humanos / Pesquisa | Atividade-Meio | [Salas de aula, biblioteca, auditório, vestiários]
+8. Apoio Administrativo | Atividade-Meio | [Diretoria, SAME, faturamento, recepção central]
+9. Apoio Logístico | Atividade-Meio | [Lavanderia, almoxarifado, manutenção, centrais de gases/energia]
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Análise de Implantação no Terreno: / Descreva o partido arquitetônico adotado (horizontal, vertical, mista). É obrigatório apresentar a separação física e independente dos acessos: (1) Pedestres/Visitantes, (2) Ambulâncias/Urgência, (3) Carga/Aprovisionamento, (4) Resíduos e (5) Saída de Necrotério.
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Mapeamento de Flexibilidade e Expansão Futura: / Classifique os setores do EAS em Áreas Rígidas (alta densidade de instalações fixas e alto custo de reforma) e Áreas Moles (baixa densidade de instalações e fácil reconfiguração). Justifique como a contiguidade entre elas permitirá expansões futuras sem travamentos estruturais.
+
+TABELA
+Setor Hospitalar | Classificação Espacial | Estratégia de Expansão e Contiguidade
+Centro Cirúrgico e CTI | Área Rígida | Localizado adjacente ao setor administrativo (Área Mole) para expansão de leitos
+Centro de Diagnóstico por Imagem | Área Rígida | Posicionado em extremidade térrea com previsão de crescimento lateral
+Ambulatório de Consultórios | Área Mole | Divisórias em drywall permitindo conversão rápida em área de internação
+Setor Administrativo e Arquivo | Área Mole | Área contígua ao bloco cirúrgico destinada a absorver futuras salas de cirurgia
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Especificação de Acabamentos e Assepsia conforme RDC 50 (Parte III): / Especifique os materiais de revestimento de pisos, paredes e forros de acordo com a classificação das áreas (Críticas, Semicríticas e Não-Críticas). Mencione os requisitos de cantos arredondados, impermeabilidade, resistência a desinfetantes e juntas monolíticas.
+
+TABELA
+Grau de Criticidade | Piso Especificado | Parede / Revestimento | Forro e Acabamentos
+Área Crítica (UTI / Bloco Cirúrgico) | Manta vinílica condutiva selada a quente | Tinta epóxi lavável e monolítica | Forro vinílico lavável junta seca sem placas removíveis
+Área Semicrítica (Enfermarias) | Manta vinílica ou porcelanato polido | Tinta acrílica lavável alta resistência | Forro de gesso acartonado junta lisa com tinta acrílica
+Área Não-Crítica (Administração) | Porcelanato ou piso cerâmico P-5 | Tinta acrílica fosca ou látex | Forro mineral removível ou gesso convencional
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Sistemas Prediais de Alta Densidade Tecnológica: / Nesta seção, a equipe deve detalhar o funcionamento e o dimensionamento das instalações prediais de engenharia. Apresente os parâmetros técnicos exigidos para garantir a continuidade operacional e a segurança dos pacientes.
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Matriz de Utilidades Normativa do Ministério da Saúde: / Preencha a matriz indicando os pontos de utilidades necessários para cada ambiente assistencial do seu projeto. Utilize a codificação padronizada: HF (Água Fria), HQ (Água Quente), IE (Elétrica Comum), EE (Elétrica de Emergência), ED (Elétrica Diferenciada/IT Médico), FO (Oxigênio), FN (Óxido Nitroso), FAM (Ar Comprimido), FVC (Vácuo), AC (Ar Condicionado).
+
+TABELA
+Ambiente / Sala | HF | HQ | IE | EE | ED | FO | FN | FAM | FVC | AC
+Sala de Cirurgia Geral | S | N | S | S | S (IT) | S | S | S | S | S (HEPA)
+Leito de UTI Adulto | S | N | S | S | S | S | N | S | S | S
+Consultório Médico Geral | S | N | S | N | N | N | N | N | N | S (Conforto)
+Sala de Expurgo (CME) | S | S | S | S | N | N | N | S | N | S (Exaustão)
+Quarto de Isolamento | S | S | S | S | N | S | N | S | S | S (P. Neg)
+
+TABELA
+💡 ORIENTAÇÕES DE PREENCHIMENTO PARA OS ALUNOS: / Atuação da Engenharia Clínica no Projeto Físico: / Mapeie os principais equipamentos médico-hospitalares instalados nas salas críticas, correlacionando-os aos códigos oficiais da base SOMASUS do Ministério da Saúde. Apresente as exigências técnicas de infraestrutura (potência elétrica, carga estrutural, pontos de gases e climatização dedicada) para evitar incompatibilidades na obra.
+
+TABELA
+Equipamento Médico | Cód. SOMASUS | Potência / Voltagem | Peso (Kg) | Requisito Especial
+Tomógrafo Computadorizado | E0045 | 75 kVA / 380V Trifásico | 2.500 Kg | Blindagem de chumbo e chiller dedicado
+Foco Cirúrgico de Teto LED | E0120 | 0,5 kVA / 220V | 120 Kg | Ancoragem estrutural na laje (Pórtico)
+Estativa de Teto para CTI | E0310 | 1,2 kVA / 220V | 180 Kg | Pontos articulados de FO/FAM/FVC/IE
+Autoclave a Vapor 500L | E0012 | 45 kVA / 380V Trifásico | 850 Kg | Ponto de vapor fluído (FV) e duto de exaustão
+
+TABELA
+_________________________________________ / [Aluno 1 - Responsável de Projetos] | _________________________________________ / [Aluno 2 - Responsável de Instalações]
+_________________________________________ / [Aluno 3 - Responsável de Eng. Clínica] | _________________________________________ / [Professor Evaluador / Visto]

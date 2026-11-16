@@ -1,0 +1,658 @@
+[
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B2",
+    "valor": "SETOR",
+    "cache": "SETOR",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C2",
+    "valor": "EMERGENCIA",
+    "cache": "EMERGENCIA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D2",
+    "valor": "CENTRO CIRURGICO",
+    "cache": "CENTRO CIRURGICO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E2",
+    "valor": "UTI",
+    "cache": "UTI",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F2",
+    "valor": "CME",
+    "cache": "CME",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G2",
+    "valor": "IMAGEM",
+    "cache": "IMAGEM",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H2",
+    "valor": "INTERNAÇÃO",
+    "cache": "INTERNAÇÃO",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I2",
+    "valor": "SND / COPA",
+    "cache": "SND / COPA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J2",
+    "valor": "MORGUE",
+    "cache": "MORGUE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B3",
+    "valor": "EMG",
+    "cache": "EMG",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C3",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D3",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E3",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F3",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G3",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H3",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I3",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J3",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B4",
+    "valor": "CC",
+    "cache": "CC",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C4",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D4",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E4",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F4",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G4",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H4",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I4",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J4",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B5",
+    "valor": "UTI",
+    "cache": "UTI",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C5",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D5",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E5",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F5",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G5",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H5",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I5",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J5",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B6",
+    "valor": "CME",
+    "cache": "CME",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C6",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D6",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E6",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F6",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G6",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H6",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I6",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J6",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B7",
+    "valor": "IMG",
+    "cache": "IMG",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C7",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D7",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E7",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F7",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G7",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H7",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I7",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J7",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B8",
+    "valor": "INT",
+    "cache": "INT",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C8",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D8",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E8",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F8",
+    "valor": 3.0,
+    "cache": 3.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G8",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H8",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I8",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J8",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B9",
+    "valor": "SND / COPA",
+    "cache": "SND / COPA",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C9",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D9",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E9",
+    "valor": 1.0,
+    "cache": 1.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F9",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G9",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H9",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I9",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J9",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "B10",
+    "valor": "MORGUE",
+    "cache": "MORGUE",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "C10",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "D10",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "E10",
+    "valor": 2.0,
+    "cache": 2.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "F10",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "G10",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "H10",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "I10",
+    "valor": 0.0,
+    "cache": 0.0,
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "J10",
+    "valor": "-",
+    "cache": "-",
+    "comentario": null,
+    "link": null
+  },
+  {
+    "aba": "Matriz de Adjacência",
+    "celula": "K13",
+    "valor": " ",
+    "cache": " ",
+    "comentario": null,
+    "link": null
+  }
+]

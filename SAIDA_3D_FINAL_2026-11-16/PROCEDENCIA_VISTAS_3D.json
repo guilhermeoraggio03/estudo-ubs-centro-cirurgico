@@ -1,0 +1,146 @@
+[
+  {
+    "cena": "08_3D_EXTERIOR_GERAL",
+    "captura": "08_EXTERIOR_MODELO_ABERTO.png",
+    "arquivo": "08_3D_EXTERIOR_GERAL.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      151,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      893
+    ],
+    "sha256_captura": "57312128dfc602eba1247919ea35595f81a8911b1eaf3caffed10f81a7145885",
+    "sha256_vista": "b8af20f1beeccd53c690ece15db84dc9aec788a3d3dd792dc4805c7728989f1e"
+  },
+  {
+    "cena": "09_3D_FACHADAS_ACESSOS",
+    "captura": "09_FACHADAS_MODELO_ABERTO.png",
+    "arquivo": "09_3D_FACHADAS_ACESSOS.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      151,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      893
+    ],
+    "sha256_captura": "577a2eee48d1186c1659c708c893cb633d32134f610a50024bec0bc3e3691d11",
+    "sha256_vista": "326f019ac656e46e0c0add1de2a6ac7e0848aa806b3cdd8ac3f19e9ab606db22"
+  },
+  {
+    "cena": "10_3D_SERVICO_CME_TECNICAS",
+    "captura": "10_SERVICO_MODELO_ABERTO.png",
+    "arquivo": "10_3D_SERVICO_CME_TECNICAS.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      151,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      893
+    ],
+    "sha256_captura": "19ac23f93aadb81938d4ffcc82e8e0dba6e349ad0e3ce7ba8a34f4fc2c322891",
+    "sha256_vista": "94f515bb8fa9430de103299e7ec324ff9c475c5356c31ce4d074ffe560b20ba7"
+  },
+  {
+    "cena": "11_3D_INTERIOR_SEM_COBERTURA",
+    "captura": "11_INTERIOR_GERAL_MODELO_ABERTO.png",
+    "arquivo": "11_3D_INTERIOR_SEM_COBERTURA.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      151,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      893
+    ],
+    "sha256_captura": "a32c6a01bcbdc32e7234171d0f440f7de13d9926698e591662df25944085708a",
+    "sha256_vista": "122d6b50d4eabe3bf9f9a9a22b966a2660fcee601b987da2f4bdfe00ba431194"
+  },
+  {
+    "cena": "12_3D_CIRURGIA_RPA_CME",
+    "captura": "12_CC_RPA_CME_MODELO_ABERTO.png",
+    "arquivo": "12_3D_CIRURGIA_RPA_CME.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      115,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      929
+    ],
+    "sha256_captura": "4ea3f883de2c31b93584e1d027d1304366986c0b9243c47d3876682f22a84aa9",
+    "sha256_vista": "c0dbce95a1a4542c961a915a84047181cca72448482116acae1e82a802e02b02"
+  },
+  {
+    "cena": "13_3D_CIRURGIA_CORTE_110",
+    "captura": "13_CIRURGIA_CORTE_MODELO_ABERTO.png",
+    "arquivo": "13_3D_CIRURGIA_CORTE_110.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      115,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      929
+    ],
+    "sha256_captura": "440350ac2ee3184fa108e36c4270c15391efabee69e2214ad2b7e37e83aa85ac",
+    "sha256_vista": "91e0739d6742150940d8876909255b6e37e59520999e2fb952f0aee0d7e60c97"
+  },
+  {
+    "cena": "14_3D_RPA_CORTE_110",
+    "captura": "14_RPA_CORTE_MODELO_ABERTO.png",
+    "arquivo": "14_3D_RPA_CORTE_110.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      115,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      929
+    ],
+    "sha256_captura": "c55058904a3383db7c7b8aeec87c1e02fd7994fe55c8908ef2e55908d973e6cb",
+    "sha256_vista": "a8021dfe4b282f79cbda4fd9ed9ffa6ae9b8a7c861543c46b10a9e20fdec6e71"
+  },
+  {
+    "cena": "15_3D_CME_CORTE_110",
+    "captura": "15_CME_CORTE_MODELO_ABERTO.png",
+    "arquivo": "15_3D_CME_CORTE_110.png",
+    "metodo": "Captura real do SketchUp2017 reaberto; recorte apenas da interface",
+    "retangulo_pixels": [
+      2,
+      115,
+      1618,
+      1044
+    ],
+    "dimensoes": [
+      1616,
+      929
+    ],
+    "sha256_captura": "f72233f11b92e7c3775fe7b9dce494bc10d021421dddfd928f7e58f9d811e0ee",
+    "sha256_vista": "fb946e2ef6b93d219803180100fd76572cb34e0e93d140a6fbaaba08f25e9bf4"
+  }
+]

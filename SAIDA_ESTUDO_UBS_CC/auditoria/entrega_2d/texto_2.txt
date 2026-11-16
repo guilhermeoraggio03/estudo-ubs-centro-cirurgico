@@ -1,0 +1,31 @@
+ESTUDO PRELIMINAR  |  APS + CIRURGIA AMBULATORIAL
+P02A  |  Pacientes, equipe, alta e remoção  |  diagrama sobre planta, sem escala operacional
+H-A1 • Abertura proposta conforme modelo; ferragens a validar • Estudo preliminar
+P02_FLUXOS_A  |  11/2026
+JARDIM
+EXPANSÃO 48 m²
+BAIA
+SERVIÇO NORTE
+PB
+F01
+F02
+F03
+F04
+F08
+F12
+F15
+FLUXOS REPRESENTADOS
+F01  Paciente APS
+F02  Paciente cirúrgico / maca
+F03  Cirurgia para RPA
+F04  Equipe pela barreira e escovação
+F08  Remoção de intercorrência / excepcional óbito
+F12  Acompanhante: permanece na espera
+F15  Alta após liberação clínica; troca e espera
+X1 e X2: pontos externos de controle,
+localização e operação a validar.
+Material contaminado e resíduos:
+carros fechados; janela operacional.
+Não comprova segregação real.
+X1
+X2

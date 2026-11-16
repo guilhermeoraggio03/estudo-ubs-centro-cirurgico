@@ -1,0 +1,614 @@
+
+===== PAGINA 1 =====
+ENGENHARIA BIOMÉDICA
+O custo das decisões 
+arquitetônicas
+em projetos hospitalares
+Instalações Hospitalares · Engenharia Biomédica
+Prof. Tiago Ribeiro de Oliveira
+Aula 6 · 3Q / 2026
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+01
+
+===== PAGINA 2 =====
+Pergunta inicial
+Duas alternativas oferecem a mesma capacidade assistencial.
+Uma custa menos para construir. A outra custa menos para operar.
+Que informações você pediria antes de escolher?
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+02
+
+===== PAGINA 3 =====
+Apresentação baseada em:
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+02
+
+===== PAGINA 4 =====
+O projeto define custos futuros
+A arquitetura condiciona a obra e também o 
+funcionamento do hospital.
+Decisões sobre utilidades, fluxos e acessos afetam manutenção, energia e 
+reformas.
+Alterações nas fases iniciais tendem a exigir menos retrabalho do que 
+intervenções durante a operação.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+03
+
+===== PAGINA 5 =====
+Custo inicial e custo do ciclo de vida
+O orçamento inicial inclui projeto, construção, instalações e 
+equipamentos.
+Ao longo da vida útil, entram operação, manutenção, modernizações e custos 
+financeiros.
+A comparação precisa declarar horizonte, taxa de desconto e limites do cálculo.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+04
+
+===== PAGINA 6 =====
+Custo do ciclo de vida em valor presente
+CCV = C₀ + Σ [Cₜ / (1 + r)ᵗ] − VR / (1 + r)ᴺ
+C₀: investimento inicial. Cₜ: custos líquidos no ano t.
+r: taxa de desconto. N: horizonte. VR: valor residual final.
+O fluxo anual pode reunir energia, manutenção e substituições.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+07
+
+===== PAGINA 7 =====
+O projeto de um edifício saúde completo custa cerca de 10% do total empregado 
+na construção de uma nova unidade. Essa pequena parcela do investimento 
+pode ser a responsável por todo o sucesso do empreendimento.
+Do ponto de vista do custo, uma edificação hospitalar pode ser 
+dividida em duas partes básicas:
+1. os espaços construídos, e 
+2. os equipamentos necessários para que o edifício possa cumprir sua função.
+Aspectos gerais sobre a economia dos edifícios 
+hospitalares
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+05
+
+===== PAGINA 8 =====
+Distribuição de custos em um cenário de 40 anos
+11
+50
+25
+14
+0
+10
+20
+30
+40
+50
+60
+Projeto e construção
+Operação e manutenção
+Reformas e modernizações
+Custos financeiros
+O material complementar 
+apresenta 11% de custo inicial 
+e 89% nas demais rubricas.
+Essa distribuição ilustra a 
+importância do ciclo de vida. 
+Não representa todos os 
+hospitais.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+05
+
+===== PAGINA 9 =====
+Construção e manutenção: pesos diferentes
+60
+30
+40
+70
+0
+20
+40
+60
+80
+100
+120
+Construção
+Manutenção
+Parte civil
+Instalações
+Na referência histórica, a 
+construção concentra 60% na 
+parte civil e 40% nas 
+instalações.
+Na manutenção, a relação é 
+30% para a parte civil e 70% 
+para as instalações.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+07
+
+===== PAGINA 10 =====
+Na parte civil: minimizar o custo 
+de construção;
+Na parte civil devemos minimizar a 
+quantidade de materiais utilizados assim 
+como seus custos unitários, sem nos 
+preocuparmos tanto com seus possíveis 
+custos de manutenção que sempre serão 
+pequenos frente aos de construção.
+Aspectos gerais sobre a economia dos edifícios 
+hospitalares
+Objetivo:
+Nas instalações: minimizar os 
+custos de manutenção.
+Nas instalações ocorre o contrário, a 
+escolha de sistemas, elementos e materiais 
+deverá ser visando minimizar os custos de 
+manutenção, sem se preocupar demais 
+com os custos iniciais da implantação de 
+uma instalação.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+08
+
+===== PAGINA 11 =====
+Participação dos componentes por setor
+Setor
+Horizontais (%)
+Verticais (%)
+Instalações (%)
+Administração
+27
+35
+38
+Ambulatório
+28
+33
+39
+Diagnóstico
+27
+36
+37
+Tratamento
+23
+27
+50
+Pronto atendimento
+22
+34
+44
+Internação
+21
+38
+41
+Serviços de apoio
+25
+27
+48
+Serviços gerais
+16
+45
+39
+Circulação interna
+61
+17
+22
+Média do material
+26
+34
+40
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+08
+
+===== PAGINA 12 =====
+Aspectos gerais
+Participação média das diferentes rubricas nos planos horizontais e verticais
+Elemento construtivo
+Participação no custo total do plano 
+(%)
+PLANOS HORIZONTAIS
+Estrutura resistente
+65 a 75
+Contrapiso
+3 a 6
+Piso
+15 a 30
+Total
+100
+PLANOS VERTICAIS
+Alvenaria, isolamento e pilares estruturais
+25 a 35
+Acabamentos verticais (rebocos, pintura e azulejos)
+30 a 40
+Caixilharia e esquadrias internas e externas
+30 a 40
+Total
+100
+Fonte: Hospitais da Fundação Hospitalar do DF.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+12
+
+===== PAGINA 13 =====
+São três os fatores que condicionam a porcentagem indicada:
+a) OS MATERIAIS componentes e sistemas construtivos empregados na 
+construção fazem com que o CUSTO por metro quadrado de parede seja variável.
+b) O TAMANHO médio dos locais, que determina a quantidade média de 
+PAREDES por METRO quadrado construído. Embora menos considerado que a 
+anterior, é um fator tão importante quanto ele.
+c) A FORMA dos compartimentos e do edifício, ou seja, seu grau de compacidade 
+que, como no caso anterior, influi fortemente na quantidade média de paredes por 
+metro quadrado construído.
+Planos horizontais (26%), planos verticais (34%), 
+instalações (40%)
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+11
+
+===== PAGINA 14 =====
+Área, tamanho e forma dos ambientes
+Materiais e sistemas alteram o custo por metro quadrado de 
+parede.
+O tamanho médio dos ambientes altera a quantidade de paredes por área 
+construída.
+A forma dos compartimentos e do edifício altera o perímetro necessário.
+A densidade de instalações limita a economia obtida apenas com a redução de 
+área.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+11
+
+===== PAGINA 15 =====
+10 x 10 m
+9 x 9 m
+Área original 10 x 10 = 100m² 
+Área reduzida 9 x 9 = 81m² 
+Redução de área = 19%
+Exemplo: Redução da superfície de um compartimento
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+15
+
+===== PAGINA 16 =====
+Exemplo: ambiente de 10 × 10 m para 9 × 9 m
+Medida
+Original
+Reduzido
+Variação
+Área
+100 m²
+81 m²
+−19%
+Perímetro
+40 m
+36 m
+−10%
+Planos horizontais
+Peso de 26%
+19% de redução
+4,94% do total
+Planos verticais
+Peso de 34%
+10% de redução
+3,40% do total
+Instalações
+Peso de 40%
+Mantidas na 
+hipótese
+0% do total
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+12
+
+===== PAGINA 17 =====
+19% menos área, cerca de 8,3% menos custo
+Planos horizontais: 26% × 19% = 
+4,94% do custo total.
+Planos verticais: 34% × 10% = 
+3,40% do custo total.
+Economia estimada: 4,94% 
++ 3,40% = 8,34%.
+O resultado depende das hipóteses. A redução deve preservar espaço para 
+assistência e manutenção.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+13
+
+===== PAGINA 18 =====
+Tamanho do ambiente e custo por metro quadrado
+A curva histórica relaciona 
+ambientes menores a maior 
+custo por metro quadrado.
+Paredes e componentes fixos 
+passam a pesar mais em 
+relação à área.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+14
+
+===== PAGINA 19 =====
+Mesma área, perímetros diferentes
+Forma e dimensões
+Área (m²)
+Perímetro (m)
+P/A (m⁻¹)
+Círculo
+100
+35,44
+0,35
+Quadrado 10 × 10 m
+100
+40
+0,40
+Retângulo 5 × 20 m
+100
+50
+0,50
+Retângulo 4 × 25 m
+100
+58
+0,58
+Retângulo 2 × 50 m
+100
+104
+1,04
+Retângulo 1 × 100 m
+100
+202
+2,02
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+15
+
+===== PAGINA 20 =====
+Forma do ambiente e custo de construção
+O alongamento aumenta o 
+perímetro para uma mesma 
+área.
+O efeito econômico depende do 
+uso: dormitórios e setores de 
+tratamento têm exigências 
+distintas.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+16
+
+===== PAGINA 21 =====
+Índice de compacidade
+Ic = 100 × Pc / Pp
+Pc = 2 √(πA), perímetro do círculo com a 
+mesma área de planta.
+Pp = perímetro externo da planta do 
+projeto.
+Círculo: Ic = 100%. Quadrado: Ic ≈ 88,6%.
+O índice descreve a geometria. A decisão também depende de fluxos, iluminação e 
+sistemas construtivos.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+18
+
+===== PAGINA 22 =====
+O Índice de Compacidade
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+17
+
+===== PAGINA 23 =====
+Compacidade e resposta ao clima
+Mais perímetro amplia a 
+quantidade de fachada para a 
+mesma área de planta.
+A curva histórica mostra o efeito 
+desse aumento sobre o custo 
+construtivo.
+Uma planta compacta precisa de 
+solução adequada para 
+iluminação e ventilação.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+20
+
+===== PAGINA 24 =====
+Compacidade
+
+===== PAGINA 25 =====
+Forma e Sistemas de Ar condicionado
+
+===== PAGINA 26 =====
+Influência do Clima no Custo das Envolventes
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+25
+
+===== PAGINA 27 =====
+Envolvente, luz natural e ventilação
+Coberturas, aberturas e 
+proteção solar influenciam o 
+desempenho da envolvente.
+Sheds podem levar iluminação 
+natural a áreas internas.
+A estratégia deve considerar o 
+clima e as exigências de cada 
+ambiente hospitalar.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+21
+
+===== PAGINA 28 =====
+Número de pavimentos e composição do custo
+Tendem a crescer com a altura
+Tendem a cair por área construída
+Estrutura e transporte vertical
+Terreno ocupado
+Fachadas e instalações
+Cobertura distribuída por mais pavimentos
+Prazo e logística de execução
+Movimento de terra e subsolos, conforme o projeto
+Dependência de elevadores
+Alguns espaços comuns, conforme a configuração
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+22
+
+===== PAGINA 29 =====
+Verticalização: curvas e limites
+O número de pavimentos 
+altera vários custos 
+simultaneamente.
+As curvas históricas apresentam 
+mínimos distintos para diferentes 
+sistemas.
+A altura econômica depende das 
+condições concretas do projeto.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+23
+
+===== PAGINA 30 =====
+Hospital horizontal, vertical e híbrido
+Partido
+Vantagem potencial
+Custo ou limitação
+Horizontal
+Menor dependência de elevadores
+Maior terreno e percursos 
+extensos
+Vertical
+Concentração no terreno
+Transporte vertical e 
+gargalos
+Pódio + torre
+Base assistencial e internação em 
+altura
+Integração de fluxos e 
+interfaces
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+24
+
+===== PAGINA 31 =====
+Variação do custo do edifício com o sistema de circulação
+O sistema de circulação de um edifício é  formado por duas partes:
+Vertical: Escadas, Rampas e, quando 
+necessário, Elevadores
+Horizontal: formada por corredores de 
+distribuição, estes últimos tanto mais 
+extensos quanto mais concentrados 
+estiverem os núcleos de circulação vertical.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+30
+
+===== PAGINA 32 =====
+Núcleos de circulação e extensão dos percursos
+O esquema compara 
+diferentes distribuições dos 
+núcleos verticais.
+A concentração ou dispersão 
+dos núcleos altera o 
+comprimento dos corredores e a 
+distância percorrida.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+26
+
+===== PAGINA 33 =====
+Economia de circulação e partido arquitetônico
+Reduzir a largura do corredor 
+não resolve, por si só, a 
+dispersão do layout.
+A revisão das adjacências e dos 
+núcleos pode reduzir a extensão 
+dos percursos.
+A largura precisa atender ao 
+transporte de pacientes, aos 
+equipamentos e às exigências 
+aplicáveis.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+27
+
+===== PAGINA 34 =====
+O custo operacional dos deslocamentos
+Distância e frequência das viagens consomem tempo da equipe.
+A posição de postos, suprimentos e apoios interfere nos trajetos.
+A avaliação deve medir percursos no layout e testar situações de trabalho.
+Postos centralizados e apoios distribuídos são alternativas a comparar.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+28
+
+===== PAGINA 35 =====
+Exemplo: tempo associado aos deslocamentos
+Hipótese: 8 profissionais fazem 60 trajetos por plantão.
+O novo layout reduz cada trajeto em 30 m.
+Distância evitada = 8 × 60 × 30 = 14.400 m por plantão.
+A 60 m/min: 240 minutos-pessoa, ou 4 horas-pessoa.
+O tempo pode apoiar a assistência. Não implica redução automática de pessoal.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+36
+
+===== PAGINA 36 =====
+Áreas rígidas e flexibilidade para expansão
+Centro cirúrgico, UTI, CME e imagem concentram infraestrutura 
+especializada.
+Ambulatórios e escritórios podem oferecer maior flexibilidade de transformação.
+O plano diretor deve prever expansão, substituição de equipamentos e 
+intervenções com o hospital em funcionamento.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+29
+
+===== PAGINA 37 =====
+Pavimentos técnicos e manutenção orgânica
+Separar o acesso técnico do 
+espaço assistencial facilita 
+intervenções.
+Altura, cargas, estanqueidade e 
+drenagem precisam acompanhar 
+os sistemas previstos.
+O investimento deve ser 
+comparado com acesso, 
+disponibilidade e manutenção ao 
+longo da vida útil.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+30
+
+===== PAGINA 38 =====
+Shafts, acessos e rotas de substituição
+Shafts acessíveis por 
+áreas de serviço 
+reduzem intervenções 
+em ambientes 
+assistenciais.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+37
+
+===== PAGINA 39 =====
+BIM e validação participativa do projeto
+BIM permite coordenar arquitetura, estrutura e instalações e 
+identificar interferências.
+Modelos digitais e realidade virtual apoiam a avaliação de fluxos e ergonomia 
+pelas equipes.
+A manutenção também deve testar acessos a filtros, válvulas e componentes.
+A revisão digital tem custos de equipe e ferramentas. Seu benefício depende da 
+qualidade e da abrangência da análise.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+32
+
+===== PAGINA 40 =====
+Aplicação em sala: duas alternativas
+Mesmo programa assistencial e mesma capacidade de atendimento.
+Alternativa A: edifício compacto, 
+núcleos concentrados e acesso 
+técnico pelo forro.
+Alternativa B: maior perímetro, 
+apoios próximos aos leitos e acesso 
+técnico dedicado.
+Quais dados faltam para comparar construção, operação e manutenção?
+Discussão: qual solução você defenderia e sob quais condições?
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+33
+
+===== PAGINA 41 =====
+Dados para a comparação
+Premissa fictícia
+Alternativa A
+Alternativa B
+Investimento inicial
+R$ 12,00 milhões
+R$ 13,00 milhões
+Operação e manutenção anual
+R$ 1,60 milhão
+R$ 1,42 milhão
+Modernização no ano 10
+R$ 1,20 milhão
+R$ 0,60 milhão
+Horizonte e desconto real
+20 anos e 5% a.a.
+20 anos e 5% a.a.
+Valor residual no ano 20
+Zero
+Zero
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+43
+
+===== PAGINA 42 =====
+Critérios para a decisão final
+Comparar alternativas com o mesmo programa assistencial.
+Relacionar área e perímetro às exigências de cada setor.
+Medir deslocamentos e verificar o transporte vertical.
+Avaliar acesso técnico, expansão e continuidade da assistência.
+Estimar o custo do ciclo de vida com premissas explícitas.
+Instalações Hospitalares · Tiago Ribeiro de Oliveira
+34

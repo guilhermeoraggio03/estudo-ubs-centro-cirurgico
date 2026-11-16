@@ -1,0 +1,23 @@
+# Dependências e caches
+node_modules/
+__pycache__/
+*.py[cod]
+.cache/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backups automáticos, temporários e instalador alheio ao projeto
+*.skb
+*.tmp
+*.log
+~$*
+bitdefender_avfree.exe
+rdc50_extract_temp.txt
+*.inspect.ndjson
+.DS_Store
+Thumbs.db

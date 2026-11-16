@@ -1,0 +1,314 @@
+{
+  "coordenadas": "metros no JSON base; +5 X e +7 Y no modelo",
+  "capacidade": {
+    "U01": {
+      "antes": 8,
+      "depois": 3,
+      "retirados": 5
+    },
+    "C01": {
+      "antes": 8,
+      "depois": 8
+    }
+  },
+  "assentos": [
+    {
+      "codigo": "U01-A1",
+      "ambiente": "U01",
+      "ativo": true,
+      "original": {
+        "x": 0.4,
+        "y": 3.2
+      },
+      "x": 0.3,
+      "y": 3.2,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "U01-A2",
+      "ambiente": "U01",
+      "ativo": true,
+      "original": {
+        "x": 1.0,
+        "y": 3.2
+      },
+      "x": 0.3,
+      "y": 3.82,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "U01-A3",
+      "ambiente": "U01",
+      "ativo": true,
+      "original": {
+        "x": 1.6,
+        "y": 3.2
+      },
+      "x": 0.3,
+      "y": 4.44,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "U01-A4",
+      "ambiente": "U01",
+      "ativo": false,
+      "original": {
+        "x": 2.1999999999999997,
+        "y": 3.2
+      },
+      "x": null,
+      "y": null,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": null,
+      "olhar": null,
+      "decisao": "Ocultado para preservar acesso e circulação; mantido no modelo e inventário"
+    },
+    {
+      "codigo": "U01-A5",
+      "ambiente": "U01",
+      "ativo": false,
+      "original": {
+        "x": 0.4,
+        "y": 3.9000000000000004
+      },
+      "x": null,
+      "y": null,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": null,
+      "olhar": null,
+      "decisao": "Ocultado para preservar acesso e circulação; mantido no modelo e inventário"
+    },
+    {
+      "codigo": "U01-A6",
+      "ambiente": "U01",
+      "ativo": false,
+      "original": {
+        "x": 1.0,
+        "y": 3.9000000000000004
+      },
+      "x": null,
+      "y": null,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": null,
+      "olhar": null,
+      "decisao": "Ocultado para preservar acesso e circulação; mantido no modelo e inventário"
+    },
+    {
+      "codigo": "U01-A7",
+      "ambiente": "U01",
+      "ativo": false,
+      "original": {
+        "x": 1.6,
+        "y": 3.9000000000000004
+      },
+      "x": null,
+      "y": null,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": null,
+      "olhar": null,
+      "decisao": "Ocultado para preservar acesso e circulação; mantido no modelo e inventário"
+    },
+    {
+      "codigo": "U01-A8",
+      "ambiente": "U01",
+      "ativo": false,
+      "original": {
+        "x": 2.1999999999999997,
+        "y": 3.9000000000000004
+      },
+      "x": null,
+      "y": null,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": null,
+      "olhar": null,
+      "decisao": "Ocultado para preservar acesso e circulação; mantido no modelo e inventário"
+    },
+    {
+      "codigo": "C01-A1",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 16.4,
+        "y": 0.4
+      },
+      "x": 16.3,
+      "y": 0.35,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A2",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 17.0,
+        "y": 0.4
+      },
+      "x": 16.3,
+      "y": 0.91,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A3",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 17.599999999999998,
+        "y": 0.4
+      },
+      "x": 16.3,
+      "y": 1.47,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A4",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 18.2,
+        "y": 0.4
+      },
+      "x": 16.3,
+      "y": 2.03,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A5",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 16.4,
+        "y": 1.1
+      },
+      "x": 16.3,
+      "y": 2.59,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 90,
+      "olhar": "+X",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A6",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 17.0,
+        "y": 1.1
+      },
+      "x": 16.9,
+      "y": 4.22,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 0,
+      "olhar": "-Y",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A7",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 17.599999999999998,
+        "y": 1.1
+      },
+      "x": 17.48,
+      "y": 4.22,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 0,
+      "olhar": "-Y",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    },
+    {
+      "codigo": "C01-A8",
+      "ambiente": "C01",
+      "ativo": true,
+      "original": {
+        "x": 18.2,
+        "y": 1.1
+      },
+      "x": 18.06,
+      "y": 4.22,
+      "w": 0.48,
+      "h": 0.48,
+      "angulo_graus": 0,
+      "olhar": "-Y",
+      "decisao": "Posicionado junto à parede para orientar a espera"
+    }
+  ],
+  "balcao_U01": {
+    "codigo": "U01-BAL",
+    "x": 4.7,
+    "y": 4.2,
+    "w": 0.65,
+    "h": 0.8,
+    "antes": {
+      "x": 4.7,
+      "y": 3.4,
+      "w": 1.4,
+      "h": 0.65
+    },
+    "hipotese": "Balcão compacto transversal; equipe a leste, público a oeste; atendimento acessível não comprovado."
+  },
+  "cadeira_equipe_U01": {
+    "codigo": "U01-M01",
+    "x": 5.5,
+    "y": 4.3,
+    "w": 0.48,
+    "h": 0.48,
+    "olhar": "-X",
+    "hipotese": "Cadeira de trabalho; operação e ergonomia a validar."
+  },
+  "ajustes_outros": [
+    {
+      "codigo": "U16-M01",
+      "rotacao_graus": 90,
+      "olhar": "+X"
+    },
+    {
+      "codigo": "U16-M02",
+      "rotacao_graus": 90,
+      "olhar": "+X"
+    },
+    {
+      "codigo": "C04-M01",
+      "x": 33.0,
+      "y": 1.5,
+      "olhar": "-Y"
+    }
+  ],
+  "validacao": "Shapely: dentro do ambiente, sem interseção entre projeções, balcões e faixa de 1,20 m dos eixos de fluxo; faixa de 0,60 m junto aos vãos e disco conservador de raio 1,40 m para D31. Faixa sul U01 com 1,20 m livre em projeção do balcão; cadeira staff fora da faixa de fluxo registrada. Verificação de posição estática não comprova giro, transferência, espaço para pés ou área de cadeira de rodas."
+}

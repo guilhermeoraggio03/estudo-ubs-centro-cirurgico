@@ -1,0 +1,46 @@
+ESTUDO PRELIMINAR  |  APS + CIRURGIA AMBULATORIAL
+P04  |  Relações funcionais e comparação de alternativas  |  sem escala
+H-A1 • Abertura proposta conforme modelo; ferragens a validar • Estudo preliminar
+P04_PARTIDOS_ADJACENCIAS  |  11/2026
+PARTIDO P1 — PAVILHÕES PARALELOS (ESTUDO ESCOLHIDO)
+APS
+CIRURGIA + RPA
+CME
+Entradas separadas, jardim intermediário, serviço controlado; hipótese de expansão.
+PARTIDO P2 — BARRA ÚNICA (NÃO MODELADO)
+APS
+EIXO COMPARTILHADO
+CIRURGIA + CME
+Possível redução da envoltória; exige controlar cruzamentos e limita independência.
+COMPARAÇÃO DE ENSAIOS
+CRITÉRIO
+P1
+P2 (NÃO MODELADO)
+Pavilhões brutos
+945,40 m²
+945,40 m²; sem otimização
+Parede compartilhada
+não aplicada
+939,60 m² hipotéticos
+Remoção
+F08 = 25,20 m
+33,50 m; +8,30 m
+Contaminado
+F06 = 30,90 m
+mesma hipótese de eixo
+Equipe / escovação
+F04 = 28,55 m
+mesma hipótese de eixo
+Cruzamentos
+acessos separados
+eixo concentra usos
+Expansão e manutenção
+maior independência
+exige compatibilização
+P2 é ensaio geométrico simplificado, não projeto executado.
+Remoção P2: 0,5 + 4,5 + 9,8 + 9,5 + 9,2 = 33,5 m.
+Setores UTI, emergência 24 h, internação, imagem e morgue ausentes.
+Retaguarda é externa: não é adjacência física.
+Recepção / espera / acolhimento; ginecologia / sanitário;
+cirurgia / escovação / RPA / CME; separar copa e área suja.
+Relações e fontes completas no CSV.

@@ -1,0 +1,12 @@
+{
+  "status": "RETIRADO",
+  "tag": "V04_Assentos_retirados",
+  "codigos": [
+    "U01-A4",
+    "U01-A5",
+    "U01-A6",
+    "U01-A7",
+    "U01-A8"
+  ],
+  "instrucao_pranchas": "Excluir assentos com status RETIRADO da capacidade e dos quantitativos ativos; manter cadastro legado."
+}

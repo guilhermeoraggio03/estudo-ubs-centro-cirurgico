@@ -1,0 +1,916 @@
+
+===== PAGINA 1 =====
+ESZB031-17  •  ENGENHARIA BIOMÉDICA
+Instalações
+Hospitalares
+AULA 04
+Distribuição espacial de
+unidades funcionais
+Matriz de adjacência  •  relações funcionais  •  fluxos hospitalares
+Prof. Tiago Ribeiro de Oliveira
+3º quadrimestre  ·  2026
+DIAGRAMA DE RELAÇÕES
+UTI
+CENTRO
+CIRÚRGICO
+CME
+
+===== PAGINA 2 =====
+LEGENDA:
+HF = Água fria
+HQ = Água quente
+FV = Vapor
+FG = Gás 
+combustível
+FO = Oxigênio (6)
+FN = Óxido nitroso
+FV C = Vácuo clínico 
+(6)
+FV L = Vácuo de 
+limpeza
+FA M = Ar 
+comprimido 
+medicinal (6)
+FA I = Ar 
+comprimido 
+industrial
+AC = Ar 
+condicionado (1)
+CD = Coleta e 
+afastamento de 
+efluentes 
+diferenciados (2)
+EE = Elétrica de 
+emergência (3)
+ED = Elétrica 
+diferenciada (4)
+E = Exaustão (5)
+ADE = A depender 
+dos equipamentos 
+utilizados. Nesse 
+caso é obrigatória a 
+apresentação do 
+"lay-out" da sala 
+com o
+equipamento.
+Dimensionamento - RDC50/2002 e Portaria MS nº 1884/94
+02
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 3 =====
+Tipologia – Centro Cirúrgico
+03
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 4 =====
+Racionalização
+04
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 5 =====
+AULA 4 — INSTALAÇÕES HOSPITALARES
+Diagrama de Relações Funcionais & Matriz de 
+Adjacência
+Metodologia de alocação espacial, níveis de inter-relação e análise de contiguidade física em Estabelecimentos
+Assistenciais de Saúde (EAS).
+Módulo 1: Planejamento Espacial | Graduação em Engenharia Biomédica
+04
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 6 =====
+ENGENHARIA BIOMÉDICA — INSTALAÇÕES HOSPITALARES
+Mapeamento Visual: O Núcleo do Triângulo de Ouro e Pronto Socorro
+DIRETRIZES DE ADJACÊNCIA
+1. CC 
+UTI (Transferência Crítica)
+Garante o deslocamento rápido de pacientes instáveis em pós-
+operatório sem dependência de elevadores sociais ou trajetos
+longos.
+2. CC 
+CME (Giro de Salas)
+Permite o suprimento contínuo de caixas cirúrgicas e rápida
+remoção de expurgos, reduzindo o tempo de ociosidade das 
+salas.
+3. UTI 
+CME (Suporte Invasivo)
+Agiliza a disponibilização de kits de procedimentos à beira do 
+leito (drenagens, traqueostomias, acessos vasculares).
+4. PS 
+ CC/UTI (Porta de Entrada)
+Conecta o atendimento imediato de traumas e emergências
+graves diretamente ao bloco cirúrgico e UTI.
+05
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 7 =====
+ENGENHARIA BIOMÉDICA — INSTALAÇÕES HOSPITALARES
+Impactos do Triângulo de Ouro: Benefícios vs. Riscos do Distanciamento
+Segurança do Paciente & Sobrevida
+• Minimização do tempo de transporte de 
+pacientes instáveis.
+• Redução do risco de desconexão acidental 
+de drenos, tubos endotraqueais e acessos 
+venosos.
+• Agilidade no atendimento de intercorrências 
+graves.
+Eficiência Operacional & Custos
+• Otimização do tempo de giro (turnaround) 
+das salas cirúrgicas.
+• Abastecimento ágil de instrumentais 
+esterilizados pela CME.
+• Redução da ociosidade de equipes médicas 
+e de enfermagem.
+Ergonomia & Biossegurança
+• Diminuição da distância percorrida pelas 
+equipes (Boing, 2003).
+• Preservação da barreira de assepsia no 
+transporte de materiais.
+• Contenção de contaminação cruzada via 
+circulação técnica.
+06
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 8 =====
+BLOCO 1 • CONTIGUIDADE
+04
+Instalações Hospitalares • Engenharia Biomédica
+PRINCÍPIO DE PROJETO
+Proximidade reduz tempo, percurso e conflito
+DISTANTE
+ADJACENTE
+EMERGÊNCIA
+IMAGEM
+percurso longo
+EMERGÊNCIA
+IMAGEM
+resposta rápida
+TEMPO
+↑
+DESGASTE
+↑
+SEGURANÇA
+↑
+CLAREZA
+↑
+Fonte: Bross (2002), conforme bibliografia fornecida.
+
+===== PAGINA 9 =====
+AULA 4 — BLOCO 2: FLUXOS & CIRCULAÇÃO BRANCA
+Layouts otimizados reduzem a fadiga da enfermagem e aumentam o tempo de 
+cuidado ao paciente
+8 a 10 km
+Distância Percorrida / Plantão
+Estudos de circulação (Boing, 2003) 
+mostram que profissionais de 
+enfermagem caminham até 10 km por 
+turno em hospitais com layouts 
+horizontais dispersos.
+35% do Tempo
+Gasto em Deslocamentos
+Em edifícios mal projetados, mais de um 
+terço da jornada de trabalho é gasta em 
+caminhadas de transporte e busca de 
+insumos.
+Compacidade
+Postos de Enfermagem 
+Centralizados
+Otimizar a centralidade do posto de 
+enfermagem e o uso de elevadores 
+técnicos reduz a fadiga e previne erros de 
+medicação.
+08
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 10 =====
+BLOCO 1: DIAGRAMA DE RELAÇÕES FUNCIONAIS & MATRIZ DE ADJACÊNCIA
+A proximidade física intencional reduz tempos de resposta e custos no ciclo de vida 
+hospitalar
+1. Resposta Crítica & 
+Sobrevida
+Redução do Tempo Resposta
+• Atendimentos de emergência exigem 
+trajeto imediato entre setores críticos (ex: 
+Emergência 
+UTI 
+Centro Cirúrgico).
+• Minimiza a 'distância de transporte' do 
+paciente crítico, aumentando a taxa de 
+sucesso assistencial.
+• Reduz o risco de intercorrências graves 
+durante o deslocamento assistido.
+2. Eficiência Operacional & 
+Ergonomia
+Redução do Desgaste de Pessoal
+• Estudos ergométricos (Boing, 2003) 
+provam que o arranjo físico inadequado
+gera exaustão precoce na equipe de 
+enfermagem.
+• Diminui o tráfego inútil de pessoal e 
+otimiza a produtividade da equipe 
+multidisciplinar.
+• Otimiza o fluxo diário de suprimentos, 
+refeições e resíduos.
+3. Flexibilidade & Custos 
+Futuros
+Mitigação do 'Hospital Retalho'
+• Instalações de saúde sofrem mutação 
+constante por avanços tecnológicos 
+(Karman & Fiorentini).
+• O planejamento matricial inicial prevê o 
+crescimento relativo sem provocar 
+estrangulamentos operacionais.
+• Evita obras dispendiosas de 
+readequação em áreas de alta densidade 
+de instalações.
+09
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 11 =====
+SETORIZAÇÃO ESTRATÉGICA
+Áreas Rígidas concentram 70% dos custos de manutenção e exigem planejamento 
+preditivo
+ÁREAS RÍGIDAS (Alta Densidade)
+Definição: Ambientes com alta densidade de instalações 
+fixas e infraestrutura de suporte à vida.
+Exemplos: Centro Cirúrgico, UTI, CME, Imagenologia 
+(SADT), Cozinha e Lavanderia.
+Impacto Financeiro: Custo de alteração altíssimo. Na 
+manutenção, as instalações representam 70% dos custos 
+e os espaços apenas 30%.
+Restrição Operacional: Setores críticos que NÃO podem 
+interromper suas atividades nem sofrer invasão de obras.
+ÁREAS MOLES & EXPANSIBILIDADE
+Definição: Setores de baixa densidade de instalações e 
+leiaute facilmente reconfigurável.
+Exemplos: Ambulatório, Consultórios, Áreas 
+Administrativas, Almoxarifado e Salas de Espera.
+Estratégia de Expansão: Posicionar Áreas Moles contíguas 
+às Áreas Rígidas no Plano Diretor.
+Combate à 'Colcha de Retalhos': Permite a expansão dos 
+setores críticos absorvendo o espaço das áreas moles 
+adjacentes sem causar travamentos estruturais.
+10
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 12 =====
+FUNDAMENTAÇÃO TEÓRICA
+A Manutenção Orgânica prevê recursos na prancheta para assegurar a Continuidade 
+Operacional
+1. Manutenção Orgânica vs. 
+Operacional
+• Manutenção Orgânica (Arquitetura 
+Preditiva): Recursos previstos ainda na 
+fase de projeto para viabilizar reparos 
+futuros.
+• Manutenção Operacional: Ações 
+corretivas/preventivas pós-ocupação 
+que dependem dos recursos deixados 
+pela arquitetura.
+2. 'Canteiro de Obras 
+Permanente'
+• Estruturas duram 100+ anos; 
+instalações duram de 20 a 30 anos; 
+equipamentos ficam obsoletos em 10-
+15 anos.
+• O hospital passa por contínuas 
+reformas e substituições tecnológicas 
+que não podem degradar o edifício 
+existente.
+3. Continuidade Operacional
+• Garantia de que serviços de reparo, 
+troca de filtros ou expansão de redes 
+ocorram sem desativar leitos ou salas 
+de cirurgia.
+• Elimina a necessidade de invasão de 
+operários nas áreas limpas/assépticas 
+do hospital.
+11
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 13 =====
+ENGENHARIA DE INSTALAÇÕES
+O Pavimento Técnico Intersticial isola as utilidades complexas sobre o Centro Cirúrgico e 
+UTI
+CARACTERÍSTICAS DO PAVIMENTO 
+TÉCNICO
+Pé-Direito Útil Sobreposto: Espaço técnico de altura 
+inteira posicionado diretamente sobre o Bloco Cirúrgico e 
+UTI.
+Acolhimento de Equipamentos: Abriga Fan-Coils (HVAC), 
+caixas de filtros HEPA, transformadores IT-Médico, no-
+breaks e tubulações.
+Laje Armada e Impermeabilizada: Laje inferior estanque e 
+drenada para conter vazamentos sem risco de percolação 
+para o Centro Cirúrgico abaixo.
+Manutenção sem Paramentação: Manutenções e trocas 
+de filtros ocorrem no andar técnico sem violar o ambiente 
+asséptico nem interromper cirurgias.
+12
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 14 =====
+BLOCO 1: DIAGRAMA DE RELAÇÕES FUNCIONAIS & MATRIZ DE ADJACÊNCIA
+A Matriz de Adjacência quantifica o nível de ligação desejado entre os setores do 
+EAS
+Princípios do Método Matricial
+Sistematização do Programa de Necessidades: 
+Transforma requisitos qualitativos em dados 
+quantificáveis.
+Cruzamento Bi-unívoco: Cada setor é avaliado contra 
+todos os demais setores do programa de arquitetura.
+Critérios de Classificação: Baseia-se no fluxo de 
+pacientes, frequência de transporte de suprimentos e 
+urgência assistencial.
+Subsídio ao Partido Arquitetônico: A matriz orienta a 
+distribuição física antes de desenhar qualquer parede ou 
+planta baixa.
+Peso 3 — Ligação Direta / Essencial
+Contiguidade física obrigatória. Exige hall ou corredor direto sem barreiras. | Exemplo: Centro 
+Cirúrgico 
+UTI | CME 
+Centro Cirúrgico
+Peso 2 — Ligação Indireta / Desejável
+Proximidade conveniente. Pode ser interligada por circulação rápida ou elevador dedicado. | 
+Exemplo: Internação 
+Farmácia | SADT Imagem 
+Ambulatório
+Peso 1 — Ligação Indiferente
+Sem impacto operacional ou assistencial direto na distância física. | Exemplo: Auditório/Ensino 
+Almoxarifado Central
+Peso 0 / X — Incompatível / Segregar
+Aproximação proibida por risco de contaminação, ruído ou violação de privacidade. | Exemplo: 
+Expurgo/Lixo 
+Refeitório/Cozinha | Recepção 
+Centro Cirúrgico
+13
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 15 =====
+BLOCO 1 • MÉTODO
+05
+Instalações Hospitalares • Engenharia Biomédica
+MATRIZ DE INTER-RELAÇÃO
+A matriz converte julgamentos operacionais em prioridades
+3
+DIRETA / ESSENCIAL
+Contiguidade imediata
+2
+INDIRETA / DESEJÁVEL
+Proximidade conveniente
+1
+INDIFERENTE
+Baixo impacto espacial
+0/X
+INCOMPATÍVEL / SEGREGAR
+Risco, ruído ou privacidade
+TRÊS PERGUNTAS
+01
+Com que frequência há deslocamento?
+02
+Qual é a urgência do trajeto?
+03
+Há necessidade de contiguidade física?
+Método de Bross / Miquelin, conforme conteúdo fornecido.
+
+===== PAGINA 16 =====
+BLOCO 1 • CRITÉRIOS
+06
+Instalações Hospitalares • Engenharia Biomédica
+REGRA DE DECISÃO
+Adjacência não é preferência: cada peso responde a uma pergunta
+3
+A resposta perde valor se houver distância?
+CC 
+UTI • PS 
+Imagem • CME 
+CC
+ESSENCIAL
+2
+A proximidade melhora a operação?
+Internação 
+Farmácia • SADT 
+Ambulatório
+DESEJÁVEL
+1
+A distância quase não altera o processo?
+Relação sem impacto operacional direto
+NEUTRA
+0/X
+A proximidade cria risco ou conflito?
+Expurgo 
+Cozinha • Público 
+Centro Cirúrgico
+SEGREGAR
+Exemplos didáticos do programa fornecido.
+
+===== PAGINA 17 =====
+BLOCO 1 • EXEMPLO
+07
+Instalações Hospitalares • Engenharia Biomédica
+LEITURA DA REDE
+Oito setores revelam uma rede de dependências
+SETOR
+EMG
+CC
+UTI
+CME
+IMG
+INT
+SND
+NEC
+Emergência
+—
+3
+3
+1
+3
+2
+1
+0
+C. Cirúrgico
+—
+3
+3
+2
+2
+0
+0
+UTI
+—
+2
+2
+3
+1
+0
+CME
+—
+1
+1
+0
+0
+Imagem
+—
+2
+1
+0
+Internação
+—
+2
+0
+Cozinha
+—
+0
+Necrotério
+—
+Leia por linha: a Emergência exige ligação direta com CC, UTI e Imagem.
+Matriz-base fornecida pelo docente.
+
+===== PAGINA 18 =====
+BLOCO 1: DIAGRAMA DE RELAÇÕES FUNCIONAIS & MATRIZ DE ADJACÊNCIA
+O Diagrama de Bolhas converte a matriz numérica em um grafo visual de setorização 
+espacial
+Etapa 1: Regras de Conversão Gráfica
+• Nós / Círculos (Bolhas): Representam os setores funcionais. O 
+diâmetro do círculo pode ser proporcional à área útil estimada.
+• Arestas Triplas (Linha Vermelha Espessa): Ligação direta (Peso 3). 
+Setores devem tocar suas fronteiras ou compartilhar hall exclusivo.
+• Arestas Duplas (Linha Amarela): Ligação desejável (Peso 2). 
+Conexão por corredor secundário ou elevador de serviço.
+• Arestas Simples / Tracejadas: Ligação indiferente (Peso 1).
+• Barreira Física Visual: Linha de vedação separando setores com 
+Incompatibilidade (Peso 0).
+Etapa 2: Aplicação na Concepção Físico-
+Espacial
+Transição sem Fricção: Conecta o Programa de Necessidades ao 
+Estudo Preliminar de Arquitetura sem prejulgar a forma externa.
+Identificação de Núcleos Críticos: Revela o 'Core de Alta 
+Densidade' (Centro Cirúrgico + UTI + CME) que exige prioridade de 
+infraestrutura.
+Visualização de Barreiras Sanitárias: Permite posicionar 
+antecâmaras, vestiários de barreira e expurgos nos pontos corretos 
+de transição.
+Base para o Estudo de Fluxos: Prepara a estrutura para o 
+mapeamento dos 7 fluxos hospitalares (tema do Bloco 2).
+17
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 19 =====
+BLOCO 1 • DIAGRAMA DE BOLHAS
+08
+Instalações Hospitalares • Engenharia Biomédica
+DA CLASSIFICAÇÃO À FORMA
+A matriz vira um diagrama quando os vínculos ganham posição
+1 • EXTRAIA OS PESOS ALTOS
+EMG
+CC
+UTI
+EMG
+—
+3
+3
+CC
+—
+3
+UTI
+—
+2 • POSICIONE AS BOLHAS
+EMERGÊNCI
+A
+CENTRO
+CIRÚRGICO
+UTI
+IMAGEM
+3 = linha espessa  •  2 = linha média  •  0/X = afastamento
+Método de Bross / Miquelin, conforme conteúdo fornecido.
+
+===== PAGINA 20 =====
+AULA 4 — BLOCO 2: FLUXOS & CIRCULAÇÃO BRANCA
+A matriz hospitalar organiza 7 fluxos distintos para garantir segurança clínica e 
+eficiência
+GRUPO A: FLUXOS DE PESSOAS (HUMANO)
+1. Paciente Externo (Ambulatorial)
+Acesso direto da rua ao Ambulatório, SADT e Exames sem cruzar áreas 
+restritas.
+2. Paciente Interno (Maca / Cadeira)
+Deslocamento acompanhado entre Leito, CTI, Centro Cirúrgico e 
+Exames no leito.
+3. Acompanhantes e Visitantes
+Circulação social monitorada, restrita a horários e setores de 
+internação/espera.
+4. Corpo Clínico e Funcionários
+Circulação técnica conectada a áreas de conforto, vestiários e postos 
+de trabalho.
+GRUPO B: FLUXOS DE MATERIAIS E LOGÍSTICA
+5. Suprimentos e Materiais Limpos
+Distribuição de medicamentos (Farmácia), refeições (SND) e material 
+esterilizado (CME) em carrinhos fechados.
+6. Resíduos e Materiais Contaminados
+Coleta de roupa suja, resíduos de saúde (RSS) e expurgo 
+acondicionados em recipientes estanques.
+7. Remoção de Cadáveres
+Translado discreto da UTI/Internação/Centro Cirúrgico ao Necrotério 
+via rotas privativas sem público.
+19
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 21 =====
+BLOCO 2 • LINHAS DE TRÁFEGO
+09
+Instalações Hospitalares • Engenharia Biomédica
+TAXONOMIA OPERACIONAL
+Sete fluxos disputam o mesmo edifício
+EDIFÍCIO
+HOSPITALAR
+1   PACIENTE EXTERNO
+2   PACIENTE INTERNO
+3   ACOMPANHANTES / VISITANTES
+4   FUNCIONÁRIOS / CORPO CLÍNICO
+5   SUPRIMENTOS / LIMPOS
+6   CONTAMINADOS / RSS
+7   CADÁVERES
+PESSOAS
+MATERIAIS & EVENTOS SENSÍVEIS
+Fontes: Toledo (2004); Karman et al. (1995), conforme bibliografia fornecida.
+
+===== PAGINA 22 =====
+BLOCO 2 • SEGREGAÇÃO
+10
+Instalações Hospitalares • Engenharia Biomédica
+ORGANIZAÇÃO DAS CIRCULAÇÕES
+O projeto começa separando o público do técnico
+CIRCULAÇÃO PÚBLICA
+ENTRADA
+RECEPÇÃO / ESPERA
+AMBULATÓRIO
+VISITA
+PRIVACIDADE • CONTROLE DE ACESSO • SEGURANÇA
+CIRCULAÇÃO TÉCNICA / ‘BRANCA’
+APOIO / SERVIÇO
+MACAS / EQUIPES
+CENTRO CIRÚRGICO
+UTI
+Fontes: ANVISA RDC 50/2002; Boing (2003), conforme referências fornecidas.
+
+===== PAGINA 23 =====
+AULA 4 — BLOCO 2: FLUXOS & CIRCULAÇÃO BRANCA
+A 'Circulação Branca' segrega o tráfego técnico do público para preservar 
+privacidade e velocidade
+CIRCULAÇÃO PÚBLICA / SOCIAL
+• Acesso de Visitantes e Acompanhantes a leitos e recepções.
+• Pacientes Ambulatoriais para consultas eletivas e exames 
+simples.
+• Áreas de convivência, praça de alimentação e balcões de 
+informação.
+• Não exige controle asséptico rígido nem vestiários de barreira.
+• Restrito geograficamente para impedir acesso involuntário ao 
+bloco crítico.
+CIRCULAÇÃO TÉCNICA / 'BRANCA'
+• Transferência de pacientes em macas/cadeiras (UTI 
+Cirurgia 
+Imagem).
+• Tráfego exclusivo de Médicos, Enfermeiros e Técnicos em 
+serviço.
+• Transporte de insumos, medicamentos, nutrição e materiais 
+limpos.
+• Elevadores técnicos privativos com controle de acesso.
+• Garante a privacidade psicológica do paciente e a rapidez nas 
+emergências.
+22
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 24 =====
+AULA 4 — BLOCO 2: FLUXOS & CIRCULAÇÃO BRANCA
+A contenção de contaminação ocorre no envasamento na fonte, dispensando 
+corredores duplos
+O CONCEITO SUPERADO: CORREDOR DUPLO
+• Antiga crença de que materiais 'sujos' exigem corredores 
+fisicamente separados dos 'limpos'.
+• Duplicava a área construída do Centro Cirúrgico e unidades 
+de internação.
+• Multiplicava portas, pontos de contaminação e custos de 
+climatização (HVAC).
+• Criava labirintos operacionais que dificultavam a manutenção 
+e higienização.
+DIRETRIZ DA RDC nº 50/2002 (ANVISA)
+• Contenção na Fonte: O material contaminado/expurgo é 
+lacrado e empacotado hermeticamente no próprio ambiente de 
+uso.
+• Transporte Seguro: O uso de recipientes estanques e 
+carrinhos fechados permite o tráfego pelo corredor técnico sem 
+risco biossegurança.
+• Eficiência Espacial: Elimina duplicação desnecessária de 
+corredores gerais e cirúrgicos.
+• Respaldado na literatura de Infectologia e Arquitetura 
+Hospitalar (Fiorentini & Karman).
+23
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 25 =====
+BLOCO 2 • RDC 50
+11
+Instalações Hospitalares • Engenharia Biomédica
+LEITURA REGULATÓRIA
+Controle na fonte vale mais que duplicar corredores
+MITO
+‘Limpo’ e ‘sujo’ sempre exigem
+dois corredores paralelos.
+Resultado provável
+mais área • mais portas • mais pontos de limpeza
+DIRETRIZ
+Trate e acondicione o contaminado
+na origem antes do transporte.
+CONTER
+ACONDICIONA
+R
+TRANSPORTA
+R
+HIGIENIZAR
+A RDC 50 não transforma corredor duplo em solução universal.
+Fonte: ANVISA, RDC nº 50/2002 — interpretação didática do material fornecido.
+
+===== PAGINA 26 =====
+AULA 4 — BLOCO 2: FLUXOS & CIRCULAÇÃO BRANCA
+Quatro regras de ouro orientam a análise de fluxos antes do traçado arquitetônico
+1. SEGREGAÇÃO PERIMETRAL
+Separar os acessos de ambulâncias, visitantes, carga e necrotério no limite 
+externo do terreno para evitar engarrafamentos.
+2. PROTEÇÃO DO PACIENTE CRÍTICO
+Garantir rota direta e rápida entre Emergência, Sala de Imagem, UTI e 
+Centro Cirúrgico via 'Circulação Branca'.
+3. CONTENÇÃO HERMÉTICA NA FONTE
+Embalar e lacrar resíduos e roupa suja no expurgo para permitir transporte 
+seguro em carrinhos fechados pelos corredores técnicos.
+4. MINIMIZAÇÃO DE DISTÂNCIAS
+Posicionar os postos de enfermagem no centro das alas de internação para 
+reduzir desgaste físico e otimizar o tempo de cuidado.
+25
+Instalações Hospitalares • Engenharia Biomédica
+
+===== PAGINA 27 =====
+BLOCO 2 • ANÁLISE DE RISCO
+12
+Instalações Hospitalares • Engenharia Biomédica
+LEITURA DOS CONFLITOS
+Cruzamentos críticos unem risco, urgência e exposição
+ESPERA PÚBLICA
+AMBULATÓRIO
+UNIDADE
+ABRIGO RSS
+CRUZAME
+NTO
+CRÍTICO
+EXPOSIÇÃO
+RISCO BIOLÓGICO
+PRIVACIDADE
+Teste rápido
+1. Quem cruza?   2. Em que condição?   3. É possível eliminar, controlar ou temporizar?
+Fontes: Karman et al. (1995); conteúdo fornecido.
+
+===== PAGINA 28 =====
+BLOCO 3 • ATIVIDADE EM TRIOS
+13
+Instalações Hospitalares • Engenharia Biomédica
+DESAFIO PRÁTICO
+Organize oito setores sem criar atalhos perigosos
+40′
+HOSPITAL GERAL
+MÉDIA COMPLEXIDADE
+01
+EMERGÊNCIA
+02
+CENTRO CIRÚRGICO
+03
+UTI
+04
+CME
+05
+IMAGEM / SADT
+06
+INTERNAÇÃO
+07
+COZINHA / SND
+08
+NECROTÉRIO
+A • MATRIZ 15′
+B • BOLHAS 15′
+C • AUDITORIA 10′
+ENTREGA: matriz preenchida + diagrama + 3 cruzamentos críticos
+
+===== PAGINA 29 =====
+ETAPA A • 15 MINUTOS
+Classifique a matriz de adjacência
+NOME DO GRUPO: ______________________________
+SETOR
+EMG
+CC
+UTI
+CME
+IMG
+INT
+SND
+NEC
+Emergência
+—
+C. Cirúrgico
+·
+—
+UTI
+·
+·
+—
+CME
+·
+·
+·
+—
+Imagem / SADT
+·
+·
+·
+·
+—
+Internação
+·
+·
+·
+·
+·
+—
+Cozinha / SND
+·
+·
+·
+·
+·
+·
+—
+Necrotério
+·
+·
+·
+·
+·
+·
+·
+—
+LEGENDA
+3
+direta / essencial
+2
+indireta / desejável
+1
+indiferente
+0/X
+incompatível / segregar
+Critérios: frequência • urgência • necessidade de contiguidade • risco / privacidade
+Aula 4 • Folha 1/3
+
+===== PAGINA 30 =====
+ETAPA B • 15 MINUTOS
+Converta pesos em um diagrama de bolhas
+ÁREA DE DESENHO
+Comece pelos vínculos 3. Mantenha 0/X afastado.
+SETORES
+1. Emergência
+2. Centro Cirúrgico
+3. UTI
+4. CME
+5. Imagem / SADT
+6. Internação
+7. Cozinha / SND
+8. Necrotério
+LINHAS
+peso 3
+peso 2
+Marque também: acesso público  |  acesso de serviço
+Aula 4 • Folha 2/3
+
+===== PAGINA 31 =====
+ETAPA C • 10 MINUTOS
+Audite a solução contra três não conformidades
+01 • CRUZAMENTO CRÍTICO
+Paciente externo cruza transporte de RSS?
+Visitante cruza remoção de cadáver?
+Fluxo urgente encontra espera pública?
+02 • ACESSO E PRIVACIDADE
+Público alcança área restrita sem controle?
+Maca atravessa circulação social?
+Acesso de serviço está claramente indicado?
+03 • LOGÍSTICA E CONTROLE
+Contaminado está acondicionado na origem?
+Cozinha/SND se aproxima de expurgo ou RSS?
+Trajetos longos comprometem resposta 
+clínica?
+REGISTRE 3 ACHADOS
+1
+ação: eliminar • controlar • 
+temporizar
+2
+ação: eliminar • controlar • 
+temporizar
+3
+ação: eliminar • controlar • 
+temporizar
+Aula 4 • Folha 3/3
+
+===== PAGINA 32 =====
+DISCUSSÃO • SOLUÇÃO SUGERIDA
+17
+Instalações Hospitalares • Engenharia Biomédica
+COMPARAÇÃO ENTRE GRUPOS
+Uma solução coerente aproxima o crítico e afasta o incompatível
+EMERGÊNCI
+A
+IMAGEM
+CENTRO
+CIRÚRGICO
+UTI
+CME
+INTERNAÇÃ
+O
+COZINHA / 
+SND
+NECROTÉRIO
+VÍNCULOS 2 A ACOMODAR
+CC 
+Imagem
+CC 
+Internação
+UTI 
+CME
+UTI 
+Imagem
+Imagem 
+Internação
+Internação 
+Cozinha
+0/X: mantenha Necrotério discreto e 
+segregado de Cozinha/SND e áreas de 
+espera.
+Solução de referência — outras configurações são válidas quando justificadas.
+Matriz-base fornecida pelo docente.
+
+===== PAGINA 33 =====
+SÍNTESE E FECHAMENTO
+18
+Instalações Hospitalares • Engenharia Biomédica
+PRÓXIMO PASSO
+A boa planta torna o fluxo legível antes de existir
+1  MATRIZ
+prioriza relações
+2  DIAGRAMA
+posiciona setores
+3  AUDITORIA
+testa os fluxos
+APLICAÇÃO NO PROJETO DO PERÍODO
+Leve o diagrama de relações funcionais para a Seção 2 do 
+template do projeto — acompanhado das justificativas de peso e 
+dos acessos público/técnico.
+REFERÊNCIAS-CHAVE
+ANVISA. RDC nº 50/2002.
+BROSS, J. C. Edifícios de saúde, 2002.
+FIORENTINI; LIMA; KARMAN, 1995.
+TOLEDO, L. C., 2004.
+BOING, C. V. Â., 2003.
+MENDES, A. C. P., 2007.
+Matriz sem fluxo é estática. Fluxo sem matriz é improviso.

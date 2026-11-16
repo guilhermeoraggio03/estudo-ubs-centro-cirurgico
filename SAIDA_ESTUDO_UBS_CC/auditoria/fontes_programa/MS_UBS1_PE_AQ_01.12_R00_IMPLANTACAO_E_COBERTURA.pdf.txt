@@ -1,0 +1,243 @@
+
+=== PÁGINA 1 ===
+GSPublisherVersion 0.0.100.95
+DIREITOS AUTORAIS RESERVADOR CONFORME LEGISLAÇÃO NACIONAL E INTERNACIONAL
+FOLHA A0
+118,90 x 84,10
+PROPRIETÁRIO 
+MINISTÉRIO DA SAÚDE 
+ESCALA
+INDICADA
+UNIDADE
+METROS
+DATA
+28/08/2024
+DESCRIÇÃO DA ETAPA
+PROJETO EXECUTIVO
+TÍTULO DO PROJETO
+UNIDADE BÁSICA DE SAÚDE - PORTE 1
+SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE
+REVISÃO
+ R00
+Secretaria de Atenção Primária à Saúde 
+Esplanada dos Ministérios Bloco G Edifício Sede - Ministério da Saúde 
+CEP 70. 058-900 - Brasília- DF
+TÍTULO DA PRANCHA
+IMPLANTAÇÃO E COBERTURA
+ENDEREÇO
+00.394.544/0108-14
+CNPJ
+NOME: PRANCHA - ARQUIVO
+MS_UBS1_PE_AQ 01.12_R00
+F1
+F2
+F3
+F4
+2,70
+7,50
+0,60
+0,60
+3,80
+0,60
+1,10
+0,60
+3,37
+0,63
+0,60
+2,00
+0,60
+19,20
+13,50
+13,45
+4,85
+2,70
+18,90
+2,50
+0,60
+10,15
+0,20
+0,60
+0,90
+0,60
+7,60
+0,60
+4,00
+12,85
+7,90
+12,85
+0,63
+12,22
+35,00
+2,45
+2,30
+4,90
+2,12
+LAJE 
+IMPERMEABILIZADA
+LAJE 
+IMPERMEABILIZADA
+LAJE 
+IMPERMEABILIZADA
+LAJE 
+IMPERMEABILIZADA
+A
+A
+B
+B
+C
+C
+D
+D
+INCLINAÇÃO 10%
+INCLINAÇÃO 10%
+INCLINAÇÃO 10%
+INCLINAÇÃO 10%
+INCLINAÇÃO 10%
+INCLINAÇÃO 12%
+INCLINAÇÃO 5%
+INCLINAÇÃO 5%
+PREVISÃO 
+DE 
+INSTALAÇÃO 
+DE  
+PLACAS 
+FOTOVOTAÍCAS PARA GERAÇÃO DE ENERGIA.
+A QUANTIDADE E O LOCAL DE INSTALAÇÃO NO 
+TELHADO DEVERÃO SER DEFINIDOS DE ACORDO 
+COM AS 
+CONDIÇÕES 
+BIOCLIMÁTICAS 
+E 
+DE 
+INSOLAÇÃO DE CADA LOCALIDADE.
+TELHA EM 
+POLICARBONATO 
+TRANSPARENTE
+CALHA 1
+CUMEEIRA EM 
+TERMOACÚSTICA 
+CALHA 2
+CUMEEIRA EM 
+TERMOACÚSTICA 
+CUMEEIRA EM 
+TERMOACÚSTICA 
+CALHA 3
+CALHA 5
+CALHA 4
+CALHA 6
+Rufo 
+Rufo 
+Rufo 
+Rufo 
+Rufo 
+Rufo 
+Rufo 
+LAJE 
+IMPERMEABILIZAD
+A
+Rufo 
+Rufo 
+Rufo 
+Rufo 
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO  
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO
+TELHA FIBROCIMENTO
+Quadro de Áreas de Cobertura
+Legenda
+Descrição
+TELHA DE FIBROCIMENTO
+TELHA EM POLICARBONATO TRANSPARENTE
+Área (m²)
+359,41
+31,60
+Quadro de Cumeeira e Rufo 
+Nome
+CUMEEIRA EM TERMOACÚSTICA
+Rufo
+Comprimento (m)
+24,55
+49,85
+23 Quadro de Calhas
+Nome
+CALHA 1
+CALHA 2
+CALHA 3
+CALHA 4
+CALHA 5
+CALHA 6
+Comprimento
+7,30
+7,30
+28,90
+12,65
+12,65
+7,20
+76,00 m
+NOTA: 
+1- A implantação da Unidade Básica de Saúde é sugerida em terreno com 
+dimensões mínimas de de 35m (largura) x 40m (profundidade), conforme 
+apresentada nesse projeto referenciado.
+2 - Deve ser desenvolvido projeto executivo detalhado para cada 
+localidade, considerando os acessos principais, as condicionantes do 
+terreno e as condições de insolação e ventos predominantes para 
+favorecer as estratégias passivas de conforto ambiental.
+3 - A implantação do Projeto Referenciado em cada localidade deverá 
+obrigatóriamente atender as normas de acessibilidade NBR 9050 e demais 
+normas, códigos e posturas edilícias de cada municipalidade.
+4. Deverá ser seguido o projeto de climatização desenvolvido por 
+profissional devidamente habilitado, de acordo com as normas vigentes, 
+garantindo as condições de conforto e salubridade da edificação. Todos os 
+ambientes que não possui janelas terão sistema de climatização artificial 
+com renovação de ar.
+5. Para execução da obra deverá ser seguido este projeto de arquitetura 
+conjuntamente com o projeto de cada disciplina complementar específica 
+(estruturas, fundações, instalações hidrossanitárias, instalações elétricas, 
+Proteção e Combate à Incêndios, Proteção contra descargas atmosféricas, 
+Gases Medicinais, Climatização e demais projetos que se fizerem 
+necessários.
+6.  Deverá ser realizado o levantamento planialtimétrico para a locação da 
+obra em cada terreno específico onde o projeto referenciado será 
+implantado.
+7. Recomenda-se a previsão de instalação de Gerador Cabinado a 
+depender das condições de geração e alimentação de energia de cada 
+localidade. Ficando essa implantação a cargo do município.
+Atos normativos seguidos para a elaboração do projeto:
+Portaria de Consolidação no 2, de 28 de setembro de 2017. Consolida as 
+normas sobre a Política Nacional de Atenção Básica. Brasília: Ministério 
+da Saúde, 2017.
+RDC Nº 50/2002 da ANVISA - Estabelece o Regulamento Técnico para o 
+planejamento, programação, elaboração e avaliação de projetos físicos de 
+estabelecimentos assistenciais de saúde.
+RDC Nº 51/2011 ANVISA - Dispõe sobre os requisitos mínimos para a 
+análise, avaliação e aprovação dos projetos físicos de estabelecimentos 
+de saúde no Sistema Nacional de Vigilância Sanitária (SNVS) e dá outras 
+providências.
+RDC Nº 63/2011 ANVISA - Requisitos de Boas Práticas de 
+Funcionamento para os Serviços de Saúde.
+RDC Nº  222/2018 ANVISA - Regulamenta as Boas Práticas de 
+Gerenciamento dos Resíduos de Serviços de Saúde
+RDC Nº  36/2013 ANVISA - Institui ações para a segurança do paciente 
+em serviços de saúde.
+RDC Nº  15/2012 ANVISA – Requisitos de boas práticas para o 
+processamento de produtos para saúde.
+RDC Nº  197/2017 ANVISA - Requisitos mínimos para o funcionamento 
+dos serviços de vacinação humana.
+ABNT NBR 9050/2020 - Acessibilidade a edificações, mobiliário, espaços 
+e equipamentos urbanos
+ABNT NBR 12.188/2016 – Sistema centralizados de suprimentos de 
+gases medicinais, de gases para dispositivos médicos e de vácuo para 
+uso em estabelecimentos de saúde.
+ABNT NBR 7256/2016 – Tratamento de ar em Estabelecimento 
+Assistencial de Saúde (EAS) – Requisitos para projetos e execução das 
+instalações.
+Além das normas estabelecidas pelos catálogos técnicos da ABNT e 
+correlatos, a contratada deverá consultar e aplicar, quando pertinente, as 
+normas indicadas na Biblioteca de Temas de Serviços de Saúde 
+disponível em Biblioteca de temas de serviços de saúde (www.gov.br).
+IMPLANTAÇÃO 01
+Escala:1:50

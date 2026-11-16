@@ -1,0 +1,499 @@
+
+===== PAGINA 1 =====
+ENGENHARIA BIOMÉDICA
+Custos e geometria
+do projeto hospitalar
+Instalações Hospitalares · Engenharia Biomédica
+Prof. Tiago Ribeiro de Oliveira
+Aula 5 · 3Q / 2026
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+01
+
+===== PAGINA 2 =====
+Aula 5: objetivos e percurso
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+02
+Como comparar o custo de duas soluções?
+Ao final da aula
+Evidência de aprendizagem
+Distinguir investimento e ciclo de vida
+Organizar os custos no tempo
+Relacionar área, perímetro e 
+compacidade
+Calcular e interpretar uma comparação
+Reconhecer os limites do cálculo
+Declarar hipóteses e dados faltantes
+
+===== PAGINA 3 =====
+Pergunta inicial
+Duas alternativas oferecem a mesma capacidade assistencial.
+Uma custa menos para construir. A outra custa menos para operar.
+Que informações você pediria antes de escolher?
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+03
+
+===== PAGINA 4 =====
+Apresentação baseada em:
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+04
+
+===== PAGINA 5 =====
+O projeto define custos futuros
+A arquitetura condiciona a obra e também o 
+funcionamento do hospital.
+Decisões sobre utilidades, fluxos e acessos afetam manutenção, energia e 
+reformas.
+Alterações nas fases iniciais tendem a exigir menos retrabalho do que 
+intervenções durante a operação.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+05
+
+===== PAGINA 6 =====
+Custo inicial e custo do ciclo de vida
+O orçamento inicial inclui projeto, construção, instalações e 
+equipamentos.
+Ao longo da vida útil, entram operação, manutenção, modernizações e custos 
+financeiros.
+A comparação precisa declarar horizonte, taxa de desconto e limites do cálculo.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+06
+
+===== PAGINA 7 =====
+Linha do tempo dos custos
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+07
+Momento
+O que entra no cálculo
+Tratamento
+Ano 0
+Projeto, obra e equipamentos
+Investimento inicial
+Anos 1 a N
+Operação e manutenção
+Descontar cada fluxo anual
+Ano de 
+substituição
+Modernização adicional
+Descontar no ano previsto
+Fim do 
+horizonte
+Valor residual
+Subtrair seu valor presente
+Cada despesa deve aparecer uma única vez no fluxo.
+
+===== PAGINA 8 =====
+Custo do ciclo de vida em valor presente
+𝐂𝐂𝐕= 𝐂𝟎+ 𝚺
+𝐂𝒕
+(𝟏+ 𝒓)𝒕
+−
+𝐕𝐑
+(𝟏+ 𝒓)𝑵
+C₀: investimento inicial. Cₜ: custos líquidos no ano t.
+r: taxa de desconto. N: horizonte. VR: valor residual final.
+O fluxo anual pode reunir energia, manutenção e substituições.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+08
+
+===== PAGINA 9 =====
+Valor presente: um desembolso futuro
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+09
+R$ 100 mil no fim do ano 5
+Hipótese didática: taxa real de desconto de 5% ao ano.
+VP = 100.000 ÷ (1,05)⁵
+R$ 78.352,62
+Equivalente na data inicial. O desembolso futuro continua sendo R$ 100 mil.
+
+===== PAGINA 10 =====
+O projeto de um edifício saúde completo custa cerca de 10% do total empregado 
+na construção de uma nova unidade. Essa pequena parcela do investimento 
+pode ser a responsável por todo o sucesso do empreendimento.
+Do ponto de vista do custo, uma edificação hospitalar pode ser 
+dividida em duas partes básicas:
+1. os espaços construídos, e 
+2. os equipamentos necessários para que o edifício possa cumprir sua função.
+Aspectos gerais sobre a economia dos edifícios 
+hospitalares
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+10
+
+===== PAGINA 11 =====
+Distribuição de custos em um cenário de 40 anos
+11
+50
+25
+14
+0
+10
+20
+30
+40
+50
+60
+Projeto e construção
+Operação e manutenção
+Reformas e modernizações
+Custos financeiros
+O material complementar 
+apresenta 11% de custo inicial 
+e 89% nas demais rubricas.
+Essa distribuição ilustra a 
+importância do ciclo de vida. 
+Não representa todos os 
+hospitais.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+11
+
+===== PAGINA 12 =====
+Construção e manutenção: pesos diferentes
+60
+30
+40
+70
+0
+20
+40
+60
+80
+100
+120
+Construção
+Manutenção
+Parte civil
+Instalações
+Na referência histórica, a 
+construção concentra 60% na 
+parte civil e 40% nas 
+instalações.
+Na manutenção, a relação é 
+30% para a parte civil e 70% 
+para as instalações.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+12
+
+===== PAGINA 13 =====
+Na parte civil: minimizar o custo 
+de construção;
+Na parte civil devemos minimizar a 
+quantidade de materiais utilizados assim 
+como seus custos unitários, sem nos 
+preocuparmos tanto com seus possíveis 
+custos de manutenção que sempre serão 
+pequenos frente aos de construção.
+Aspectos gerais sobre a economia dos edifícios 
+hospitalares
+Objetivo:
+Nas instalações: minimizar os 
+custos de manutenção.
+Nas instalações ocorre o contrário, a 
+escolha de sistemas, elementos e materiais 
+deverá ser visando minimizar os custos de 
+manutenção, sem se preocupar demais 
+com os custos iniciais da implantação de 
+uma instalação.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+13
+
+===== PAGINA 14 =====
+Participação dos componentes por setor
+Setor
+Horizontais (%)
+Verticais (%)
+Instalações (%)
+Administração
+27
+35
+38
+Ambulatório
+28
+33
+39
+Diagnóstico
+27
+36
+37
+Tratamento
+23
+27
+50
+Pronto atendimento
+22
+34
+44
+Internação
+21
+38
+41
+Serviços de apoio
+25
+27
+48
+Serviços gerais
+16
+45
+39
+Circulação interna
+61
+17
+22
+Média do material
+26
+34
+40
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+14
+
+===== PAGINA 15 =====
+Aspectos gerais
+Participação média das diferentes rubricas nos planos horizontais e verticais
+Elemento construtivo
+Participação no custo total do plano 
+(%)
+PLANOS HORIZONTAIS
+Estrutura resistente
+65 a 75
+Contrapiso
+3 a 6
+Piso
+15 a 30
+Total
+100
+PLANOS VERTICAIS
+Alvenaria, isolamento e pilares estruturais
+25 a 35
+Acabamentos verticais (rebocos, pintura e azulejos)
+30 a 40
+Caixilharia e esquadrias internas e externas
+30 a 40
+Total
+100
+Fonte: Hospitais da Fundação Hospitalar do DF.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+15
+
+===== PAGINA 16 =====
+São três os fatores que condicionam a porcentagem indicada:
+a) OS MATERIAIS componentes e sistemas construtivos empregados na 
+construção fazem com que o CUSTO por metro quadrado de parede seja variável.
+b) O TAMANHO médio dos locais, que determina a quantidade média de 
+PAREDES por METRO quadrado construído. Embora menos considerado que a 
+anterior, é um fator tão importante quanto ele.
+c) A FORMA dos compartimentos e do edifício, ou seja, seu grau de compacidade 
+que, como no caso anterior, influi fortemente na quantidade média de paredes por 
+metro quadrado construído.
+Planos horizontais (26%), planos verticais (34%), 
+instalações (40%)
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+16
+
+===== PAGINA 17 =====
+Área, tamanho e forma dos ambientes
+Materiais e sistemas alteram o custo por metro quadrado de 
+parede.
+O tamanho médio dos ambientes altera a quantidade de paredes por área 
+construída.
+A forma dos compartimentos e do edifício altera o perímetro necessário.
+A densidade de instalações limita a economia obtida apenas com a redução de 
+área.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+17
+
+===== PAGINA 18 =====
+10 x 10 m
+9 x 9 m
+Área original 10 x 10 = 100m² 
+Área reduzida 9 x 9 = 81m² 
+Redução de área = 19%
+Exemplo: Redução da superfície de um compartimento
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+18
+
+===== PAGINA 19 =====
+Exemplo: ambiente de 10 × 10 m para 9 × 9 m
+Medida
+Original
+Reduzido
+Variação
+Área
+100 m²
+81 m²
+−19%
+Perímetro
+40 m
+36 m
+−10%
+Planos horizontais
+Peso de 26%
+19% de redução
+4,94% do total
+Planos verticais
+Peso de 34%
+10% de redução
+3,40% do total
+Instalações
+Peso de 40%
+Mantidas na 
+hipótese
+0% do total
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+19
+
+===== PAGINA 20 =====
+19% menos área, cerca de 8,3% menos custo
+Planos horizontais: 26% × 19% = 
+4,94% do custo total.
+Planos verticais: 34% × 10% = 
+3,40% do custo total.
+Economia estimada: 4,94% 
++ 3,40% = 8,34%.
+O resultado depende das hipóteses. A redução deve preservar espaço para 
+assistência e manutenção.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+20
+
+===== PAGINA 21 =====
+Tamanho do ambiente e custo por metro quadrado
+A curva histórica relaciona 
+ambientes menores a maior 
+custo por metro quadrado.
+Paredes e componentes fixos 
+passam a pesar mais em 
+relação à área.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+21
+
+===== PAGINA 22 =====
+Mesma área, perímetros diferentes
+Forma e dimensões
+Área (m²)
+Perímetro (m)
+P/A (m⁻¹)
+Círculo
+100
+35,44
+0,35
+Quadrado 10 × 10 m
+100
+40
+0,40
+Retângulo 5 × 20 m
+100
+50
+0,50
+Retângulo 4 × 25 m
+100
+58
+0,58
+Retângulo 2 × 50 m
+100
+104
+1,04
+Retângulo 1 × 100 m
+100
+202
+2,02
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+22
+
+===== PAGINA 23 =====
+Forma do ambiente e custo de construção
+O alongamento aumenta o 
+perímetro para uma mesma 
+área.
+O efeito econômico depende do 
+uso: dormitórios e setores de 
+tratamento têm exigências 
+distintas.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+23
+
+===== PAGINA 24 =====
+Índice de compacidade
+Ic = 100 × Pc / Pp
+Pc = 2 √(πA), perímetro do círculo com a 
+mesma área de planta.
+Pp = perímetro externo da planta do 
+projeto.
+Círculo: Ic = 100%. Quadrado: Ic ≈ 88,6%.
+O índice descreve a geometria. A decisão também depende de fluxos, iluminação e 
+sistemas construtivos.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+24
+
+===== PAGINA 25 =====
+O Índice de Compacidade
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+25
+
+===== PAGINA 26 =====
+Compacidade e resposta ao clima
+Mais perímetro amplia a 
+quantidade de fachada para a 
+mesma área de planta.
+A curva histórica mostra o efeito 
+desse aumento sobre o custo 
+construtivo.
+Uma planta compacta precisa de 
+solução adequada para 
+iluminação e ventilação.
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+26
+
+===== PAGINA 27 =====
+Compacidade
+27
+
+===== PAGINA 28 =====
+Exercício em duplas: mesma área, formas diferentes
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+28
+Hipótese didática
+Planta A
+Planta B
+Dimensões
+10 × 10 m
+5 × 20 m
+Área de planta
+100 m²
+100 m²
+Altura e custo unitário das paredes
+Iguais
+Iguais
+1. Calcule os perímetros e Ic = 100 × 2√(πA) ÷ P.
+2. Compare a quantidade de parede externa.
+3. Registre duas informações necessárias antes de escolher.
+
+===== PAGINA 29 =====
+Resolução: a geometria não encerra a decisão
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+29
+Resultado
+Planta A
+Planta B
+Área
+100 m²
+100 m²
+Perímetro
+40 m
+50 m
+Índice de compacidade
+88,6%
+70,9%
+Parede externa, com mesma 
+altura
+Referência
+25% a mais
+Isso não significa 25% a mais no custo total do edifício.
+Ainda faltam fluxos, exigências assistenciais, aberturas e soluções de instalações.
+
+===== PAGINA 30 =====
+Síntese da Aula 5
+Instalações Hospitalares · Aula 5 · Tiago Ribeiro de Oliveira
+30
+Uma comparação exige premissas explícitas.
+O horizonte organiza os custos no tempo.
+A área e o perímetro ajudam a explicar quantidades.
+A compacidade precisa dialogar com o uso hospitalar.
+Para a Aula 6: um hospital compacto e outro com apoios próximos aos 
+leitos. Que dados operacionais você pediria?

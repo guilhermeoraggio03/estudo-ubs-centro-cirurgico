@@ -1,0 +1,4707 @@
+{
+  "descricao": "Inventário local dos arquivos selecionados para o envio inicial. Não inclui este próprio manifesto. Hashes anteriores à normalização de fim de linha do Git.",
+  "arquivos": 940,
+  "bytes": 293501259,
+  "itens": [
+    {
+      "arquivo": ".gitattributes",
+      "bytes": 119,
+      "sha256": "091a981449e50e66cf031d7e4ce89bedc93bfc71bbefd06b5376a2be483c84a7"
+    },
+    {
+      "arquivo": ".gitignore",
+      "bytes": 320,
+      "sha256": "becb8e06d73c8d680021e18ce004cb25a8a03ca89664e5943c91e2a7d806117e"
+    },
+    {
+      "arquivo": "ENTREGA_REVISAO_AULAS_8_A_10_V04.zip",
+      "bytes": 9834017,
+      "sha256": "4521f6b34edd6c07bdef7364d0f38640b483b5c5f81eff2c292a8bcc8d24b071"
+    },
+    {
+      "arquivo": "LICENSE",
+      "bytes": 404,
+      "sha256": "ff7f60e72a12027d4df961930c65dc00a6f3e46fb551ab5145374af0f8270ad3"
+    },
+    {
+      "arquivo": "README.md",
+      "bytes": 3150,
+      "sha256": "5ca795d22061c538c8cf4932f2c0afa89debbc28850463ed3d4a0cef605194ef"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/ENTREGA_3D_FINAL_SKETCHUP2017.zip",
+      "bytes": 21231300,
+      "sha256": "4ef55a7fb147e8d9389dcdf446fa0c4bd5618244c4ed3bd846d4fb0467bff302"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/LEIA-ME_3D.md",
+      "bytes": 1699,
+      "sha256": "92502facd83e70fa487084e326efedfbc9d9271417d45f74bb70a7d80b2bc4ef"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/MANIFESTO_ENTREGA.csv",
+      "bytes": 8679,
+      "sha256": "831a892fd6c0cfc829488b252a0cf7681489c96527f22afbae0e3cbbd2052920"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/MEMORIAL_3D.md",
+      "bytes": 2861,
+      "sha256": "aaf15c9d5151ebd7eab549a506a082550d3cacead5019eb1b3c03f654d633d1c"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/PRANCHAS_3D.pdf",
+      "bytes": 8728306,
+      "sha256": "812aa05be1500f5329638ad1feaaaf98aa2e425b76796a05522c5a3b161666d1"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/PROCEDENCIA_VISTAS_3D.json",
+      "bytes": 4370,
+      "sha256": "77166fc711c973e137ef01045081e8e4c7a72b01e86571d9b8c9b221b536f550"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/PROGRAMA_E_RASTREABILIDADE.xlsx",
+      "bytes": 38257,
+      "sha256": "f37f0da8c1484a96bba32a073b19203e0a5a775b3ac64cfb78f52497ecc25ab3"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/PROGRESSO_3D.txt",
+      "bytes": 769,
+      "sha256": "cd07caefbeca73e8a1967b3b079fc6dc82e78e61131081df618872fe13670003"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/VALIDACAO_3D_REABERTO.json",
+      "bytes": 8780,
+      "sha256": "294afe7d5a75b6145ebe5e62a657fbaf4d2f1a35971e2504dcb2805761b78f4f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/AUDITORIA_NUMERICA_V02.md",
+      "bytes": 2923,
+      "sha256": "21b718f6d487dfa3066b950d855dec2b828ba9124b44330290c1508cd510b684"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/CONFLITOS_3D_V02.md",
+      "bytes": 2628,
+      "sha256": "89b83a27f1e8e4bc0925e8288671409c950da6584cb6b2f9e5e77a6c7a783493"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/PRANCHAS_3D_PAGINA3_CONFERENCIA.png",
+      "bytes": 333642,
+      "sha256": "abc7be65ddd5f32a2b19c75cae7ff882146c562abf2a5fe8d4983af91d3a904b"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/PRANCHA_3D_P04_VERIFICACAO.png",
+      "bytes": 323035,
+      "sha256": "b41426ffbc296ea4d6639e2fbb1e7e5235dd633bdd609aaad122e3d7ac5f57ea"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/REVISAO_VISUAL_3D.md",
+      "bytes": 7238,
+      "sha256": "0afd6ede360fda239b699cc58c7c4c7e158dfddbb7e515c326bd4073706846f7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/VERIFICACAO_FINAL_ARQUIVOS.json",
+      "bytes": 3750,
+      "sha256": "955e008e73625525332d739aa4b6717e04a2e396fb414bc319a9e275940cb7c0"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/DECISAO_DE_ESCOPO.md",
+      "bytes": 5985,
+      "sha256": "6dc5e71712bbea40c07fd5a0fa46223d9c405ddbc9826369b7c8ecfa684d445f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/LEITURA_AULAS.md",
+      "bytes": 16370,
+      "sha256": "d85ee78552ba8ecd48cc9598e7c528e5f7750faff46ec68af1550f115d7b0322"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/LEITURA_PROGRAMA_FONTES.md",
+      "bytes": 7924,
+      "sha256": "6a4af7f74253017e40f9954a934a409221e413d258753e404a94b71c2cd5a04a"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/MEMORIAL.md",
+      "bytes": 6852,
+      "sha256": "c0d7cbe37dddb95c91ba62885d64f83b0c1c22c9ca9bfc0c89278c2e851c6c1d"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/NORMAS_VERIFICADAS.md",
+      "bytes": 18226,
+      "sha256": "afaf890d4963a27b53ffa2c3849486af9985d7ac24e62ccf64495fef2c58588b"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/PRESERVACAO_E_FERRAMENTAS.md",
+      "bytes": 7304,
+      "sha256": "4922714fbb904b30d25ce0529c8ea6cfdc967a97bdba1302c85ca52d88b222c7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/REVISAO_3D_ARQUITETURA.md",
+      "bytes": 4854,
+      "sha256": "bd2f5461aa5743cb67b8a9b7af0f1b0c27a70f9a2db0846ca42a6dfa2d761966"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/REVISAO_3D_EQUIPAMENTOS.md",
+      "bytes": 14620,
+      "sha256": "1dd7d6e6872cc0110677d03caa477d498643e916fca1342368a89e9de9f58c61"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/REVISAO_3D_TECNICA.md",
+      "bytes": 5537,
+      "sha256": "95211784ceba7bfc76dd797203574c5d253e907a293382f0004841406137a5f7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/REVISAO_INDEPENDENTE.md",
+      "bytes": 9148,
+      "sha256": "9aa9e14f865c9f76354c84a19da3c6365d2283571a3b269ddfbffa79dbae79ee"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/SINTESE_E_MEMORIAL.pdf",
+      "bytes": 81936,
+      "sha256": "169d6669fba00644fd61293f55b91fa184abc5f142c7a67491005ee47845e8f6"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/inventario_arquivos.csv",
+      "bytes": 4430,
+      "sha256": "22a4d0bd131e00f5fab367fd685c74d0299965c3a0d5a59757cfea48e6daf16d"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/inventario_sha256.json",
+      "bytes": 19994,
+      "sha256": "2dd19053395c5c6cf21f7c138bd826380c13766a686f333d9f1b808409b44303"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/fontes_e_decisoes/inventario_zip.csv",
+      "bytes": 9459,
+      "sha256": "2f3bff21f2359bbc104fe7531ef45d73ad70f7b1f179901c4f7f1360962ef67c"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/01_Planta_geral.png",
+      "bytes": 28908,
+      "sha256": "8ac7f7c13464921b2f62e2b27791b6c7fd7f8390edd5b52887d1d06931bf49b8"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/02_Setorizacao.png",
+      "bytes": 31305,
+      "sha256": "0fac1e5dcca2df199a5d1b18b34f7e89db3e77d204a158c55b0b4705d6e7b538"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/13_SALA_CIRURGICA_MODELO_ABERTO.png",
+      "bytes": 158789,
+      "sha256": "e570b06c080962897ea6611f208c514a182fa2d1c1c3c8ddab5eee233771223f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/ERRO_3D.txt",
+      "bytes": 2265,
+      "sha256": "b13fc02b56768799f82c72c5c1b3d30b239f17d8ce37e588d76c8dea8cc55a5f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/EXPORTACAO_ULTIMA.json",
+      "bytes": 55,
+      "sha256": "96c463d87d576d4980b0f58d4ecafda7fae00d548cfe4b00e45336b1b19960a8"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/auditoria/historico_corrigido/EXPORTACOES_3D.json",
+      "bytes": 162,
+      "sha256": "ba1d176bb27da89a88d089828154bf9f13569d2e6b15fa6303eeaee3ace27baf"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/08_EXTERIOR_MODELO_ABERTO.png",
+      "bytes": 208128,
+      "sha256": "57312128dfc602eba1247919ea35595f81a8911b1eaf3caffed10f81a7145885"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/09_FACHADAS_MODELO_ABERTO.png",
+      "bytes": 222164,
+      "sha256": "577a2eee48d1186c1659c708c893cb633d32134f610a50024bec0bc3e3691d11"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/10_SERVICO_MODELO_ABERTO.png",
+      "bytes": 201946,
+      "sha256": "19ac23f93aadb81938d4ffcc82e8e0dba6e349ad0e3ce7ba8a34f4fc2c322891"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/11_INTERIOR_GERAL_MODELO_ABERTO.png",
+      "bytes": 212791,
+      "sha256": "a32c6a01bcbdc32e7234171d0f440f7de13d9926698e591662df25944085708a"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/12_CC_RPA_CME_MODELO_ABERTO.png",
+      "bytes": 277763,
+      "sha256": "4ea3f883de2c31b93584e1d027d1304366986c0b9243c47d3876682f22a84aa9"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/13_CIRURGIA_CORTE_MODELO_ABERTO.png",
+      "bytes": 279593,
+      "sha256": "440350ac2ee3184fa108e36c4270c15391efabee69e2214ad2b7e37e83aa85ac"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/14_RPA_CORTE_MODELO_ABERTO.png",
+      "bytes": 344129,
+      "sha256": "c55058904a3383db7c7b8aeec87c1e02fd7994fe55c8908ef2e55908d973e6cb"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/capturas/15_CME_CORTE_MODELO_ABERTO.png",
+      "bytes": 303340,
+      "sha256": "f72233f11b92e7c3775fe7b9dce494bc10d021421dddfd928f7e58f9d811e0ee"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/malha_paredes.json",
+      "bytes": 960670,
+      "sha256": "c2979881ec728fcd8835ded6beb097c5b1f6691f635897f20de7599887300065"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/modelo/UNIDADE_SAUDE_HA1_3D_FINAL_2017.skp",
+      "bytes": 14990490,
+      "sha256": "8d812d9d1a415d107069a126a64533645087b38c587d274d312a2cc6dabfd58d"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/BASE_EDITAVEL.dxf",
+      "bytes": 64714,
+      "sha256": "68ffa6b2fdbcc13f8f2c059f48cdcfaa23c1760195d60563bf546ba80d433fa3"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/CADERNO_PRANCHAS.pdf",
+      "bytes": 304880,
+      "sha256": "5050e70d23438ae3535e3c16141ec8350ec59c9d767ea0e04de068eab9f30799"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P01_IMPLANTACAO.pdf",
+      "bytes": 70588,
+      "sha256": "336a7adc45b99168dc2bb06dec434ed4dcca105cd2108fd02d146ef8e1ce7657"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P01_IMPLANTACAO.png",
+      "bytes": 164530,
+      "sha256": "ccdd7ae01913be5b9020d12c04f2d9794b2012075f5d01716a1253037b843325"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P01_IMPLANTACAO.svg",
+      "bytes": 230964,
+      "sha256": "934b2b106a7434e07d78390bb55ebe20ae3bfda5dfd0a084e45888ba0cb31fc7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P01_IMPLANTACAO_mini.png",
+      "bytes": 30033,
+      "sha256": "56ad8f46be5754e556aada77098542b00a03999659d4c5d6a00fa5b0eb97a967"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS.pdf",
+      "bytes": 132291,
+      "sha256": "b8edc495634581aeeaaee62a9a621ff0ff8bfecd7d121443c546e6c0af18d34c"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_A.pdf",
+      "bytes": 67029,
+      "sha256": "2d7cc35cdaf427e783dc740e008faecef619f3b324d4620f7f2aaaa57283961b"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_A.png",
+      "bytes": 113320,
+      "sha256": "0e7debe1bd2065d127501635a28b6efb8fef7ff5d329afc5132431b162c4f2c7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_A.svg",
+      "bytes": 206265,
+      "sha256": "7311cb15297d3050647db63a2d46ada901bd8164cf454d3aead5a3ed0ea37f93"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_A_mini.png",
+      "bytes": 22241,
+      "sha256": "c562b523c1cefe57d0b8cb6c9668085f36b48d2bad742a49b465ef526357bf4a"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_B.pdf",
+      "bytes": 66647,
+      "sha256": "2d0c8ed6b27f74a7577f2f40a9f2c9177f19c7e4cf51893f337a6387748c8d7f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_B.png",
+      "bytes": 112112,
+      "sha256": "714e35b193c8e42c828e512b23c6022ca5a222cafd7b39477656c89a5bd8e349"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_B.svg",
+      "bytes": 206125,
+      "sha256": "e1f85b327bee970932486a62f80d678442b75a10b03694cc169f94bbbc7617ff"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P02_FLUXOS_B_mini.png",
+      "bytes": 21964,
+      "sha256": "ec342ba21335ed36cbe8ef69015e9e4647780411ade24412e640306311d3329f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P03_CC_CME.pdf",
+      "bytes": 59440,
+      "sha256": "ea2a65a1cf476ce637bcfa49c593471fe6a1f20c93e946bf1c6e8ee34e0d0d23"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P03_CC_CME.png",
+      "bytes": 131815,
+      "sha256": "88fbc4a29d26ea442104252b5a1e6ab2cb8b528261b98123bb40ca1dfcd77964"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P03_CC_CME.svg",
+      "bytes": 127383,
+      "sha256": "17043174f8672726325bb4a85347deec7ca2152e0fef990f899d13caf5827ed3"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P03_CC_CME_mini.png",
+      "bytes": 22655,
+      "sha256": "7295ae0a766e802ae073f4827aded41002ce9087826c6995e9b2f937ae23d000"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P04_PARTIDOS_ADJACENCIAS.pdf",
+      "bytes": 45208,
+      "sha256": "f8aa4da5fe92b93a347c7c67a89ed0140e9c93c1aba30a8a9b5c311a52814284"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P04_PARTIDOS_ADJACENCIAS.png",
+      "bytes": 90164,
+      "sha256": "7b27267247556dc5a4f38423ec43d49c6b61a64a68c3c8a94a78b57de0891e98"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P04_PARTIDOS_ADJACENCIAS.svg",
+      "bytes": 8411,
+      "sha256": "02520f989b164ea25be8cc5c72fd8cea1ff14feff28be7dad52c1bb53ef6537f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/pranchas/P04_PARTIDOS_ADJACENCIAS_mini.png",
+      "bytes": 11215,
+      "sha256": "6b2bc6dc5d7b278f33a96dde984b1e70df7430fe16d54f26252767c5a4560815"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/programa_geometria_v02.json",
+      "bytes": 520658,
+      "sha256": "fc2de1bf8a2a2c0d67fd62473b39c2bd4f006b128dfbc5fc56ab311dfe6a5304"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/ajustes_apresentacao_3d.rb",
+      "bytes": 3673,
+      "sha256": "39a8fc4b2dca57218e17b902781c87d2cb290336bc9882636ab211b4fa2bc031"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/auditar_e_empacotar.py",
+      "bytes": 5640,
+      "sha256": "8e1dc06f3fbcaede3fd3d1d00c63188bb0c524b02610d211d9bc2919b2b29f14"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/biblioteca_sketchup.rb",
+      "bytes": 12612,
+      "sha256": "1dbce065bb90f9a064ea105c939e764e00361082146f21eb0574abf4061f2f16"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/exportar_vistas.rb",
+      "bytes": 1028,
+      "sha256": "875f4eab80126c5c535e19a48061f8f82bfd28e7731e1692fd00280e0bcadb16"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/finalizar_3d.rb",
+      "bytes": 16747,
+      "sha256": "03edb1c416c3c1dc209428cb28e88feb91bfa273e92532a7f3bfae6110f046b3"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/mobiliario_3d.rb",
+      "bytes": 7830,
+      "sha256": "c70fed584c6b0a52c99c6cac1a0c72b3c5c0f7b7fc9763da4fb9828880db6d2f"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/planilha_entrega.py",
+      "bytes": 7154,
+      "sha256": "f2647b006aea581d77ad39e40152839bd7a890ec231fd7b5fa15c710ee22fe36"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/pranchas.py",
+      "bytes": 14652,
+      "sha256": "689d697ca1f0256bd24c7cacea18e6331af9bdbd4d6487f4c3427d8f6278be60"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/pranchas_3d.py",
+      "bytes": 2137,
+      "sha256": "ecb91525412cbb04bbba0de3734606fb65b994890d81abd9d9a24e98e1742a31"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/preparar_malha.py",
+      "bytes": 3661,
+      "sha256": "4528f2c6a250a9ef574cbfe06361e10f7b05e2383c2495705fd80f399680279a"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/preparar_vistas_capturadas.py",
+      "bytes": 1478,
+      "sha256": "b8d0c202dba6ea729bc34b36aa1f3df11683c9067d3aa1c34244d38488409a7a"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/scripts/retirar_soleiras.rb",
+      "bytes": 2186,
+      "sha256": "7294ac94443cb7ca2acbb53e11be92c99526060377efc7e7c1417850cf910d22"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/08_3D_EXTERIOR_GERAL.png",
+      "bytes": 478928,
+      "sha256": "b8af20f1beeccd53c690ece15db84dc9aec788a3d3dd792dc4805c7728989f1e"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/09_3D_FACHADAS_ACESSOS.png",
+      "bytes": 531594,
+      "sha256": "326f019ac656e46e0c0add1de2a6ac7e0848aa806b3cdd8ac3f19e9ab606db22"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/10_3D_SERVICO_CME_TECNICAS.png",
+      "bytes": 526051,
+      "sha256": "94f515bb8fa9430de103299e7ec324ff9c475c5356c31ce4d074ffe560b20ba7"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/11_3D_INTERIOR_SEM_COBERTURA.png",
+      "bytes": 604714,
+      "sha256": "122d6b50d4eabe3bf9f9a9a22b966a2660fcee601b987da2f4bdfe00ba431194"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/12_3D_CIRURGIA_RPA_CME.png",
+      "bytes": 1058239,
+      "sha256": "c0dbce95a1a4542c961a915a84047181cca72448482116acae1e82a802e02b02"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/13_3D_CIRURGIA_CORTE_110.png",
+      "bytes": 929745,
+      "sha256": "91e0739d6742150940d8876909255b6e37e59520999e2fb952f0aee0d7e60c97"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/14_3D_RPA_CORTE_110.png",
+      "bytes": 1307969,
+      "sha256": "a8021dfe4b282f79cbda4fd9ed9ffa6ae9b8a7c861543c46b10a9e20fdec6e71"
+    },
+    {
+      "arquivo": "SAIDA_3D_FINAL_2026-11-16/vistas_3d/15_3D_CME_CORTE_110.png",
+      "bytes": 1073935,
+      "sha256": "fb946e2ef6b93d219803180100fd76572cb34e0e93d140a6fbaaba08f25e9bf4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/AUDITORIA_FINAL.md",
+      "bytes": 7628,
+      "sha256": "2e22dd560e672f41a42e0bcf327fd9d6767b860376db51dd50bd2c93afdf08be"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/DECISAO_DE_ESCOPO.md",
+      "bytes": 5985,
+      "sha256": "6dc5e71712bbea40c07fd5a0fa46223d9c405ddbc9826369b7c8ecfa684d445f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/ENTREGA_UBS_CC_SKETCHUP2017.zip",
+      "bytes": 5273618,
+      "sha256": "58db8a9bfd7ddbcac75cddb7b2ea547ac99b14868e8d0c33c07391f7fdd7ece9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/EQUIPAMENTOS_INFRAESTRUTURA.csv",
+      "bytes": 24018,
+      "sha256": "a79445ca7eaffb8cb5868939a7c5016faaf5f7d725f8181a45a1ee4d42cb5b8c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/JANELAS.csv",
+      "bytes": 703,
+      "sha256": "92bde5ba889bdf9bb104d9a5f6cea004aee946bb47014ce3973088eecc6685d3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/LEIA-ME.md",
+      "bytes": 2891,
+      "sha256": "62005cf4727fdb9eb884515853554fc8f6a98133b19674908e85928783725d33"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/MANIFESTO_ENTREGA.csv",
+      "bytes": 9626,
+      "sha256": "27177472cde0db0e325a1f21110692026e361f4fdafa297c690d8047adfa4ff5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/MEMORIAL.md",
+      "bytes": 6852,
+      "sha256": "c0d7cbe37dddb95c91ba62885d64f83b0c1c22c9ca9bfc0c89278c2e851c6c1d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/PORTAS.csv",
+      "bytes": 5568,
+      "sha256": "78b6dd2284fd97623518da1649c42d6470975c813ee7c5d5726308c3f0b1e659"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/PROGRAMA_E_RASTREABILIDADE.xlsx",
+      "bytes": 38238,
+      "sha256": "69c8f70e615eedf0e7d0858af9295d463afa14a9bae66e3ab5354d794f8d9925"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/PROGRAMA_MESTRE.csv",
+      "bytes": 26599,
+      "sha256": "16b6a4802adb70744db951f56c96a2f579965f26699b1ac53fc4bee6544b9ca7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/QUADRO_AREAS.csv",
+      "bytes": 523,
+      "sha256": "ff5333b2b30a7482b7261be2d47f07df5d7737c36de844bae73fb97ea402059f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/SINTESE_E_MEMORIAL.pdf",
+      "bytes": 81936,
+      "sha256": "169d6669fba00644fd61293f55b91fa184abc5f142c7a67491005ee47845e8f6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/adjacencias_propostas.csv",
+      "bytes": 3364,
+      "sha256": "23c4d1f6ef0b1f8f47f5026dc39d7c4aac71400055744b2190371fc21f415e9b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/LEITURA_AULAS.md",
+      "bytes": 16370,
+      "sha256": "d85ee78552ba8ecd48cc9598e7c528e5f7750faff46ec68af1550f115d7b0322"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/LEITURA_PROGRAMA_FONTES.md",
+      "bytes": 7924,
+      "sha256": "6a4af7f74253017e40f9954a934a409221e413d258753e404a94b71c2cd5a04a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/NORMAS_VERIFICADAS.md",
+      "bytes": 18226,
+      "sha256": "afaf890d4963a27b53ffa2c3849486af9985d7ac24e62ccf64495fef2c58588b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/P03_revisao_pai.png",
+      "bytes": 94755,
+      "sha256": "9d145ae6f6c397e38ad82f8c9316dafb285e6758518a35afd7e0a6923e365d25"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/PRESERVACAO_E_FERRAMENTAS.md",
+      "bytes": 7304,
+      "sha256": "4922714fbb904b30d25ce0529c8ea6cfdc967a97bdba1302c85ca52d88b222c7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/REVISAO_3D_ARQUITETURA.md",
+      "bytes": 4854,
+      "sha256": "bd2f5461aa5743cb67b8a9b7af0f1b0c27a70f9a2db0846ca42a6dfa2d761966"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/REVISAO_3D_EQUIPAMENTOS.md",
+      "bytes": 14620,
+      "sha256": "1dd7d6e6872cc0110677d03caa477d498643e916fca1342368a89e9de9f58c61"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/REVISAO_3D_TECNICA.md",
+      "bytes": 5537,
+      "sha256": "95211784ceba7bfc76dd797203574c5d253e907a293382f0004841406137a5f7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/REVISAO_ENTREGA_2D.md",
+      "bytes": 6191,
+      "sha256": "9be26ee0f6e9b1feb4b8f21584a405bbc8598c0b64ace104842c45b33658cf08"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/REVISAO_INDEPENDENTE.md",
+      "bytes": 9148,
+      "sha256": "9aa9e14f865c9f76354c84a19da3c6365d2283571a3b269ddfbffa79dbae79ee"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/VERIFICACAO_ARQUIVOS_FINAIS.json",
+      "bytes": 3728,
+      "sha256": "3c65c5429a27991863a5af83c292c39734cf5d95ad1494abf6f48f40ce453903"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p001.png",
+      "bytes": 2058961,
+      "sha256": "8c148e2edf8dc6e49defcaac486c23bc04927387a00e85bf87c5e5d35d39aabf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p002.png",
+      "bytes": 88095,
+      "sha256": "e66c72471fb08aea53194734f0d6a2993930d582bb7abed1eaa331b20c416a2f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p003.png",
+      "bytes": 76687,
+      "sha256": "d6ece75eea21f13211e713a412d7d0b83625a43fc90ea31ec68dd54439690d3e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p004.png",
+      "bytes": 2008422,
+      "sha256": "b450c15bf7078dedcae338bcc6092557e3ca8c652fb80afa21d058ca34896ac5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p005.png",
+      "bytes": 1317734,
+      "sha256": "8bbaa5a6a696574b867ab94a5af7a28c1342e5e2fa80ce675211607e649ee595"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p006.png",
+      "bytes": 573691,
+      "sha256": "c98d04ac9a7af9e03dd9a8aeebe065fa380bbc8a2467ce2eb0abf64c4eba947f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p007.png",
+      "bytes": 1831746,
+      "sha256": "abce68b2f37f50a31712ff390579b605d3d9e2a3667b09634da0acd7e567cb39"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p008.png",
+      "bytes": 1095548,
+      "sha256": "a5e99e626a6c5fd8002d45dcb95416307810e1ff9b21e8bcf5d484e4f53027d4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p009.png",
+      "bytes": 2122269,
+      "sha256": "ca5ecf230e46f94e5247cf29f5530ee5b2618344cca7ff1006e403200b517481"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p010.png",
+      "bytes": 79203,
+      "sha256": "550be99e47b1867668dcd1816d252816758ea6893bb70ce71d06d341c013be2e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p011.png",
+      "bytes": 1705038,
+      "sha256": "dd4886f8afd10ecb65122a069fccd1b6733d82f3fdcda5b687cfe946c8cd0c05"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p012.png",
+      "bytes": 63616,
+      "sha256": "34f2824724a46c3f4d008719114ee40249e3f2a4e4531cf9654ef1311fcaefb2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p013.png",
+      "bytes": 51846,
+      "sha256": "b136e040252226057601f0900682945b8f90e7b0b22204b4d68fcc6ca89952a8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p014.png",
+      "bytes": 1090649,
+      "sha256": "07e0ea95d52c13c08d4e4236134d927a24173db9d02c91a4fdc533b7b217578c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/p015.png",
+      "bytes": 1022115,
+      "sha256": "58d9d0b70dfdeaebb9fe708cadaf1e797aac3c109903ee8068b85244c8bf97d9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01/texto_integral.txt",
+      "bytes": 4393,
+      "sha256": "449f9719b470db47a9c983e7c1c5cf88e3653f9baeb407b73f9863b2b3621424"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01_folha_01.jpg",
+      "bytes": 191932,
+      "sha256": "b7cc9022afabd71a1aefb86576cecdddb81c9e6e27c0f39cd5813be706a240b6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01_folha_02.jpg",
+      "bytes": 183331,
+      "sha256": "5df66069f6c470a5b85f9fa981e15143805f47f6bd32ef23f6b2de8b9408f79f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/01_folha_03.jpg",
+      "bytes": 84788,
+      "sha256": "d166bd4eb7195264856c6eeb3e6c52c83a7adf80358faaa67c8a39aa607ce580"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p001.png",
+      "bytes": 1915814,
+      "sha256": "89ab670754491c8aa9854ec25c6da905d6f0ea0807f0a325114bc0012626a2a9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p002.png",
+      "bytes": 106284,
+      "sha256": "39043d3ea295e69b7bd07737f4569b423c1c530d2faf5ab11a7f5d8c13eadd10"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p003.png",
+      "bytes": 73232,
+      "sha256": "72962fb2e3118d49be957c7de5d2d29d4f8c971c251c1e1052478478e8636fee"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p004.png",
+      "bytes": 60823,
+      "sha256": "6ef4853c52e7263f19e0ad9f36c224e39d1a1543d8aecbb1e8e44b28ab5019b2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p005.png",
+      "bytes": 68814,
+      "sha256": "f9c2e6393a3ef5afa2e45ee76aadd100e52390a8e308455240083bb722ac2312"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p006.png",
+      "bytes": 69716,
+      "sha256": "71db13127b6f7b498822a4fb696c2d500ba6e523801e15f52417cbdde59e17d6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p007.png",
+      "bytes": 54069,
+      "sha256": "02587a1a7afb3d050f1bce05f84bd9d43a948e959b7cf224197bc27a048be2d8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p008.png",
+      "bytes": 341334,
+      "sha256": "2f412d318c2185f4909e36d7513a06b05d1aee23ce1e00ab785c120a79006ed0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p009.png",
+      "bytes": 1293327,
+      "sha256": "bf451aa6f58767724ea5654e3a345790d3393945d9b22b07d429dde489b14136"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p010.png",
+      "bytes": 991924,
+      "sha256": "94a578e3ecbc46bca28eb0824f410d5916fe7f6433f7f6227fcfd8d5241b2c60"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p011.png",
+      "bytes": 1178230,
+      "sha256": "63964e7c0e86d67a50f423ab82346f67c38b58d41bfc853934303a42f3d64705"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p012.png",
+      "bytes": 740501,
+      "sha256": "610c93f3443e2d8f43a92d1c61e09cf920a0cd4e1253ebd114dcdcb4b1291a52"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p013.png",
+      "bytes": 482931,
+      "sha256": "0d9dc09d3c3056783dd1a8dd1a066cc64e339f034d4b787458108f2a20c072f7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p014.png",
+      "bytes": 765139,
+      "sha256": "364ca5115da9b62a461e31c28929ce3c59e10459570f7e5d32c900d492f02d99"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/p015.png",
+      "bytes": 964961,
+      "sha256": "232a2efa19316d110a698c0c3932581140546637d4e1037afba0a074969d3915"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02/texto_integral.txt",
+      "bytes": 5963,
+      "sha256": "c99f2fb8086fb3a1946184a5baf998a6459b9e0c98870cc61f0ca0a2039ddc68"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02_folha_01.jpg",
+      "bytes": 130148,
+      "sha256": "99b22194a6a21e224fea565b5f7fac167b79c136e31cf25febab7c8920c76651"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02_folha_02.jpg",
+      "bytes": 176423,
+      "sha256": "55f560a96fe92d0d305a3ce5b71f131efe89ba38cc986f6b8dadcefba3b2fba2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/02_folha_03.jpg",
+      "bytes": 95191,
+      "sha256": "2061f500fee7e1f2a646ee0e34cf0aff1582f56e2ac3c3ec9dbfcc286922f1c4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p001.png",
+      "bytes": 344680,
+      "sha256": "67e2f1ed0b6ace78978eddc476e50c126cd73736d130290bc578fba9ed1d8b2b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p002.png",
+      "bytes": 37935,
+      "sha256": "80cce7841087db38098e71df2bbe88a8449bf55d4c3ffa5fde039a5881052174"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p003.png",
+      "bytes": 37475,
+      "sha256": "52ea04ced25a4693a608b6f4fa57a3acf913b9ce9dfc5914df7a3cd24204413d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p004.png",
+      "bytes": 65140,
+      "sha256": "e277346a6dfba2e2b98d4453b1c1ebf43f5f61a0000117048243e571b24bd432"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p005.png",
+      "bytes": 48244,
+      "sha256": "a3a09a59f3515198e002cd6188986fa1fbecf2654083aced6413159778277c84"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p006.png",
+      "bytes": 82444,
+      "sha256": "4337d01e0e49c358eff98ddfe26d2aaca0f240da33f0ff39d2b9f7b6dcdd8f3e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p007.png",
+      "bytes": 107760,
+      "sha256": "12c02f354bc74cbaf82e9bea40311a68b89a97140dc662c794ece69bd285b451"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p008.png",
+      "bytes": 93160,
+      "sha256": "5af2445f91021400c1ffabc888f5c4bf59514ec449bfcc135b40861ed6c2fe1b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p009.png",
+      "bytes": 100749,
+      "sha256": "162a36df0c48e05dafb571511378a720801fc0474665dc7c5178169a327de451"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p010.png",
+      "bytes": 174983,
+      "sha256": "256c6612506b4f8941628b6dd9834f2fc09a58f2113b2999e773b0cfa39ec944"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p011.png",
+      "bytes": 768856,
+      "sha256": "f79ce6a4d04aa0d8ccf547c6be68dbd7b7c0c351acf2353d7fe0c545f192c9c6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p012.png",
+      "bytes": 39127,
+      "sha256": "44393de20450e3397cb0ab84d797783b85f430dca1e2e1d754dcb7ec3e6f88fd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p013.png",
+      "bytes": 125942,
+      "sha256": "8bafc9e5a00040990c756ab26d37d40cda87f1fc3d0f0a0d3918e1e4aafe8745"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p014.png",
+      "bytes": 145968,
+      "sha256": "0d0cf4f879974b9edf6c9f5279c14c6dbae80e295011d8fff303902451190898"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p015.png",
+      "bytes": 55642,
+      "sha256": "bd32da5a214295d9a01731fb8a9472e3db8bdd0975ec6f840cc36705145a37de"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p016.png",
+      "bytes": 82339,
+      "sha256": "2f104b2080dbed259359dbfacd7b470dbd82f38801a20b139f2ad3f415080467"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p017.png",
+      "bytes": 371942,
+      "sha256": "38645a6f31f97eaf24f549e59c580ec2aa7d97aea9c2f515b60417e9ac26f82c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p018.png",
+      "bytes": 157457,
+      "sha256": "2c17498434ce5b9030c065ee0e283cfec85594225d2d4fce00ceb219ce02f212"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p019.png",
+      "bytes": 65648,
+      "sha256": "4fc16e227f9d13e9ffce932a8a67767fd25c20bbacd022e2536f0a3abeb9cc59"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p020.png",
+      "bytes": 295183,
+      "sha256": "5238590fe315bb79f340ba84e2035c37457a865b0481102fe8cd1d834e9aaa9d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p021.png",
+      "bytes": 264040,
+      "sha256": "a6195829246d7ea07031db9e705730763a9e76482a43099e565a25ebd47be675"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p022.png",
+      "bytes": 296807,
+      "sha256": "425a82cfff76166c975f6c456d6e80530c96f4e1b58d254c322384d6fc80f530"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p023.png",
+      "bytes": 195401,
+      "sha256": "5206c113f821016a308de7f3c18ad3429b8c6d0cb8c7941ce9b0466d9226fc75"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p024.png",
+      "bytes": 189801,
+      "sha256": "973e978bae3716538be0de81ee7a53f6d5a81d12e7ba6d32eae5784ab3167ac8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p025.png",
+      "bytes": 727286,
+      "sha256": "41395563c98cd0e99b812e209f7bab65af4631bebd6785af8522fb9815ec0f17"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p026.png",
+      "bytes": 150007,
+      "sha256": "368be03465be1c69a790babbac88578107418f9e8b4e58d188e5fa827e3fc831"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/p027.png",
+      "bytes": 156776,
+      "sha256": "d129ab835e1c49db44e25f503b980e4bbf982b2b67ed2694deffbc9460249e4f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03/texto_integral.txt",
+      "bytes": 6883,
+      "sha256": "eaa0b59dd1e6d4065cdbde65cdba6aabd1ab34a5c703251a4b7e771d3491718a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03_folha_01.jpg",
+      "bytes": 166463,
+      "sha256": "20d73608eb5e1bb2322ff1c5fa3f63af5ed60d811d7b2dc4f8564ede903903d2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03_folha_02.jpg",
+      "bytes": 189904,
+      "sha256": "8462914624a5a15451b93943584bf36b8c0c40a83de3686476423daa7bfa6ddf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03_folha_03.jpg",
+      "bytes": 203900,
+      "sha256": "9eb87cb3fa5278d4feb73910285af477e5ee5eeb10d380f1cad52bcdc993d85b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03_folha_04.jpg",
+      "bytes": 175492,
+      "sha256": "4850b063d09397f2e5fbd2a2ffa9b17d3e8bedc72da94fc01ee864431c878739"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/03_folha_05.jpg",
+      "bytes": 138356,
+      "sha256": "61d90c789c9c06076258cf435315746d828275c41687c0f16a49625e42ae37d5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p001.png",
+      "bytes": 138753,
+      "sha256": "fef8efb2ce3f83892b910abe1c626f1187d7d0486d9d0829a1b0eef65239e7fa"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p002.png",
+      "bytes": 198016,
+      "sha256": "8a7faa1d484c7a08bd3e4e24f5d962b6509ffe36568494a30b105824fbdf2450"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p003.png",
+      "bytes": 388842,
+      "sha256": "1c8056a7dfa8d2dc04fc20c7e2de240cb6cc4366486acf71938a0c1691d5fc31"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p004.png",
+      "bytes": 321472,
+      "sha256": "5a389e4c2ba41f753d3a63eb0a5f345cdef7dfe0fa0bebb5f8c5c968d68b8702"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p005.png",
+      "bytes": 46869,
+      "sha256": "8b48d630ae4f9504aeec03a99b0b0aeba29c1ddfa63cffdb0da883e09d681b56"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p006.png",
+      "bytes": 115183,
+      "sha256": "88deb34af251bcdf619d7e1f649fc0a5030657d6ad360237508322ba732ab5c7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p007.png",
+      "bytes": 72723,
+      "sha256": "bf1933506d8c18cbbd58e6aeb1431ff1cc1bd707fedae42ab0d2560adbe94106"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p008.png",
+      "bytes": 36993,
+      "sha256": "1e059920418018286d263505761a5ba825dacb2c25600ec341f23d2d1d6ae1ef"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p009.png",
+      "bytes": 74448,
+      "sha256": "d3825aba9cb3ab2055fc54ebe95dee7a677f9830e63a9fbb9d8969e04be0795d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p010.png",
+      "bytes": 99805,
+      "sha256": "ff9369fd0bc6992720b970c1c09f6281e4d0089b18ecbfd25733dfebece33c85"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p011.png",
+      "bytes": 100325,
+      "sha256": "2c86717083fc6e821a0e025481e8208ff2b3f8217c4b0bbed375692ea7aa8aa8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p012.png",
+      "bytes": 81542,
+      "sha256": "8b993ee7705a1322fbd3640ed57b50c431a4514aa5d8fc0587bfdde98566c084"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p013.png",
+      "bytes": 390459,
+      "sha256": "18f5f5a0958a127c2e9ae27ea73b138d0b07322aadd13d9f49bf94aeaec8883d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p014.png",
+      "bytes": 108713,
+      "sha256": "3a7bd59f328e49bea889ea9a0646844e9c52aea1b5fa5b7fd58ff450c33a2ebd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p015.png",
+      "bytes": 55096,
+      "sha256": "493032574ea280b289ac10046eae5548347676f96e10bbf4a447a43e82c632a0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p016.png",
+      "bytes": 60270,
+      "sha256": "4d7cb9fff5ea58b65b71fe66b5f8d32b140241a2f6b1e56cd8e7c95501f5493f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p017.png",
+      "bytes": 49803,
+      "sha256": "57254137f4e302c91f5f49870a45b28c4b79d01a292d87cf2afc265e6409e4c3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p018.png",
+      "bytes": 104805,
+      "sha256": "f112eaa0f6ebc9aaafeb2ef6477026f4475c0dd45d2f62e25df3ad299c6fe11c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p019.png",
+      "bytes": 58701,
+      "sha256": "7a5f7364605a42103c447904bd31138664586bbbab560a1030d16cad48c5a263"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p020.png",
+      "bytes": 93975,
+      "sha256": "b75069601648f284003e80dae125303e23f0034af5220eee46e42ab211addd0d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p021.png",
+      "bytes": 54899,
+      "sha256": "189f5863366a913e3bc89fde6545122dc3e5b995d54eef2086b4b74b545ceb12"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p022.png",
+      "bytes": 44201,
+      "sha256": "7659ed7e23be503327f381bdd81d632f945528a00fc3cb7088de8ef4a529979f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p023.png",
+      "bytes": 88195,
+      "sha256": "f1b3de677f74399f1da62253b10c4d5bfb26575625d3b7568fae6c2bdd0f44d7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p024.png",
+      "bytes": 92918,
+      "sha256": "2282f05112cecac62af3e53b41d0a4f1814a769d153ba78825ff32a3c5d08087"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p025.png",
+      "bytes": 52598,
+      "sha256": "a1fd67f1bd42d3e59c4688a6df53588933d953b14bfcb4f53a6788aa06c44c16"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p026.png",
+      "bytes": 64079,
+      "sha256": "e9391f6d029e35ce4bcb8264fa8c918993b72f9efe9d14ff53d7a5d307bcef3c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p027.png",
+      "bytes": 44667,
+      "sha256": "3c77281f38124d91e6736565b25788cf9c381d50c31e15560cd7a618db0327e1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p028.png",
+      "bytes": 48092,
+      "sha256": "bdc8943580f19cd9b550d585c362c400483d226260473aafc460137acb90160c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p029.png",
+      "bytes": 48522,
+      "sha256": "fa939ed00f68c54b54d20b7c9d4d0a42054c902300c357c3f5f903f80784378c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p030.png",
+      "bytes": 44345,
+      "sha256": "7846b86ac84dda4b23cf7ea7c5c384067346db20b5fc6a752a7b9d427e68c264"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p031.png",
+      "bytes": 54628,
+      "sha256": "41e24ef9441f37303178da00cf712eacd57045936bbca6537c6eedf7521e8e4e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p032.png",
+      "bytes": 81042,
+      "sha256": "0a1c59a5730f8bce9b8a02fc44d8ce573532dc1a2013ae450ee117a474767204"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/p033.png",
+      "bytes": 66507,
+      "sha256": "85b1f73a6fe28710b9359dd0d230bd339acd7e8c8b595730d78b8002611f9e35"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04/texto_integral.txt",
+      "bytes": 24545,
+      "sha256": "bc0f512e71c0ecf35df27e303df9f41aca79c5c77e62fae3d95fd2b23c7d8c86"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_01.jpg",
+      "bytes": 193664,
+      "sha256": "29c77835a46d52473a56f78871744b4b34389d3b477f478ae18ee5ad664363a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_02.jpg",
+      "bytes": 172799,
+      "sha256": "833f07ad3a71bbd1b71b596e744978d2b60dcd45dfa067337cfb13d8a0ee33f5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_03.jpg",
+      "bytes": 175632,
+      "sha256": "a887ced823d317db8682d574136299bcc65ab3685981a2f07eeb81e4b3a618f8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_04.jpg",
+      "bytes": 172379,
+      "sha256": "246a23bf8ce0e7035fcbe49221db976550434e9a6d18751f9cf6b6e57c2ac91a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_05.jpg",
+      "bytes": 147404,
+      "sha256": "072294821d72e1ab063c3d0ee926a3b292b189b6822fda396f6f97e37383c7d9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/04_folha_06.jpg",
+      "bytes": 92109,
+      "sha256": "4cf3cf45a63c9495231ce9ddc25861b13eba7fa99fa65630ff3a80727519aec9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p001.png",
+      "bytes": 44923,
+      "sha256": "8703a1714a6100d2d1aaf8c28d6c1a60fb7d20d9bc9b43ce69f3b30ffc246d26"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p002.png",
+      "bytes": 1084230,
+      "sha256": "9c91c4b4d9d07863824fa98793caed745899c81428599b589a202f14292406dd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p003.png",
+      "bytes": 776759,
+      "sha256": "5d6df91dda96b6907a1335d88956186c0dfb0f9ce275375d639505c11c499c8c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p004.png",
+      "bytes": 94597,
+      "sha256": "fb4bfca2c30de5efdf3bc10ca14e4dd9fbf5c495fdcd61705ba8d8500a5404c1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p005.png",
+      "bytes": 498683,
+      "sha256": "2f48dcf8b1c67992c0acd490cbcabb0f01fcd36b96c6d930679a45685088192d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p006.png",
+      "bytes": 295573,
+      "sha256": "c4235ef98b5470ab3fd86503f4fd75768bc983d4298469b3861907beeacda0c8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p007.png",
+      "bytes": 196666,
+      "sha256": "66eff3a2f3619665ab7a35eb5c4ba6ff0b359dd770af6abfa98f4205db6de33c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p008.png",
+      "bytes": 143326,
+      "sha256": "daf10d74edc540f6e34e9a52eeb1d651e6fe3b7cf94530bd9cc37cd779f33d1e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p009.png",
+      "bytes": 176605,
+      "sha256": "dcb405eda7c9877710118419dacadf9f1d2a642d8ce1f5a2132a7d30b3158d89"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p010.png",
+      "bytes": 203173,
+      "sha256": "822b9bac9dc000d2de55aca5ee9d5a8a937632272453e73952fdfe9dc11f0487"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p011.png",
+      "bytes": 213924,
+      "sha256": "b66b0926fa08fb8f4408f0d07f81e5b96a171e94413b3d3791382d31e203548e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p012.png",
+      "bytes": 104525,
+      "sha256": "934e21fc7e5d4bac85f7ae55cf13868e7d66b4ebf4f3a1b46972148980c748b9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p013.png",
+      "bytes": 106910,
+      "sha256": "31b369973a525183d223aafed9bb1dc5d14f16ec02d601d587c4b7039dd89153"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p014.png",
+      "bytes": 91173,
+      "sha256": "3dc998f9de28e96469fcd66af5031abb0e9e325bad2e255c9ec743aff0a556b4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p015.png",
+      "bytes": 318000,
+      "sha256": "4c5f84e9e4f6c08d20b270d093bdf76687ca9087a95cb1ca424f228cd4d656e1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p016.png",
+      "bytes": 204817,
+      "sha256": "27b94a65f8a152275f5974c2732e2f9d1217cc100c07390c30bbb76ea9617657"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p017.png",
+      "bytes": 132906,
+      "sha256": "e1bb05ea2c4904f50ef02caebf3e23de1d229224a881b4f5ed274377dd3e53f5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p018.png",
+      "bytes": 736783,
+      "sha256": "8bf6179acb52e1ff905c22a423a0392e0665e2e8ad3012b69963d2eaabedc1f9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p019.png",
+      "bytes": 137984,
+      "sha256": "6c2d0549daccd81fb43b5d5092177ce91c076304f9a7942001b99894e9d11a76"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p020.png",
+      "bytes": 293602,
+      "sha256": "8033caf0a2e2f87f91b50e99b3416b8b51fe0e9bed796f0f2f90125702a9b978"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p021.png",
+      "bytes": 302684,
+      "sha256": "acbad95d1b9c91bb08fc8905422aaece6047ba1e95c9569a7f7cf5e70ace72f3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p022.png",
+      "bytes": 30244,
+      "sha256": "c71f34b8ec264bf5308fd908375b5874761c750e870f4e0260ff7579727ede79"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p023.png",
+      "bytes": 317852,
+      "sha256": "7cc32c532dbae52cfb3d45017309cb5b4ef9f5017319eca4e5fe30b17775c409"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p024.png",
+      "bytes": 233663,
+      "sha256": "1fa3063241175ed7b2cfd7d4da3654962068c329a2e8a484138caa2f5d30f788"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p025.png",
+      "bytes": 167367,
+      "sha256": "792557199fcd494a1188dcb317125a1dd3e36f534f8764d8d27ebb23494d4878"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p026.png",
+      "bytes": 717335,
+      "sha256": "88b499d67e8a6f4494595a723d42459a2b1d2ebb73754cbf67834a5304e7fe75"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p027.png",
+      "bytes": 312351,
+      "sha256": "ee7686d8cfee828f0460cddb7d8e36e7cf6dd6fee30e9a01fe1bd4c3d6348c46"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p028.png",
+      "bytes": 52888,
+      "sha256": "df0de380e19a1b8ce58d4857fb88316e4b83d30c29cd1ed2c81e97c4fffa66fc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p029.png",
+      "bytes": 233672,
+      "sha256": "3bb95811c7928d434ca3b4678c623d46eb6831c3cfb85b69c942a1e4131ed114"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p030.png",
+      "bytes": 390688,
+      "sha256": "fc63e0dd702fc92a7d2950c8d0a69f85a85d2ae6bd29402e931c86557ea8515e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p031.png",
+      "bytes": 591282,
+      "sha256": "b2a6b056e11b4225edf3b95ed6728eea2e7942bed56f5b922a222736da5dfddc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p032.png",
+      "bytes": 323043,
+      "sha256": "62a936b6da5ddb3e17f1d859b2e480d3c396a97b12eb78cd8e82570dd01a8059"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p033.png",
+      "bytes": 109643,
+      "sha256": "8d7f17bdb292908b06bb3122a7b1db1f14cdd657c5be9df2eec99112793cb4a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p034.png",
+      "bytes": 353432,
+      "sha256": "91ab0f2483a80c33ab0bbca747b8831f5bd2b46cbd60d934c07ed0e34386853a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p035.png",
+      "bytes": 240485,
+      "sha256": "eac144b2d8cc88be36e4f05f1fe6e0997a0d4d55ad26bf0673bec6fbbfb2e545"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p036.png",
+      "bytes": 200667,
+      "sha256": "f590a2a9be7d3bcc5f44273050d316e69d4554a54b7050d06bc1d39a17ee42b5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p037.png",
+      "bytes": 73725,
+      "sha256": "b34a5ce02f2b67a221f2adc6795d679a37cb10dd06651a8b3589f9d281781279"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p038.png",
+      "bytes": 147701,
+      "sha256": "c07f2c4695a8f44210f523053d3a4329da991e109020d888c430fe06bb995a24"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p039.png",
+      "bytes": 415387,
+      "sha256": "30bdc1e9d563a35dade2429042c10652181d756ebd8e6010f54eb689d6d98a48"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p040.png",
+      "bytes": 49714,
+      "sha256": "72f39bfa919612eda882a33309d1feb6deed7c7c5407db5ec24c040aed6d194a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p041.png",
+      "bytes": 75620,
+      "sha256": "47a7726c7ddbb830f3e93b674bee8a223d967615af91f5acfbcecbdf285105ef"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p042.png",
+      "bytes": 172877,
+      "sha256": "1355fc1c8b6280f5816a1fb767eca2a9359f7cca6c34401ca24c8912aba46b69"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p043.png",
+      "bytes": 215954,
+      "sha256": "f8e8265e0086bfe60143d51166e1afcaa3395d1c6a9b21fdb54e74aaf060364a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p044.png",
+      "bytes": 373612,
+      "sha256": "a03ff557382ec4c88ba1687095f10592f2b69cc419087e3756f9641e72c2f0bd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p045.png",
+      "bytes": 50596,
+      "sha256": "8f4a984073599a79650a6e8ebddf80f6eeb7046fe0c1c8e6ca56ffd6e29cca74"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p046.png",
+      "bytes": 126292,
+      "sha256": "3dbc3a8053543988bca9a7c176d186155134971848d06e46f0579943ba436418"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p047.png",
+      "bytes": 274342,
+      "sha256": "21bab016adba59fb38b08839073d49b54e17990f6e16e65b55e87f4845666920"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p048.png",
+      "bytes": 47488,
+      "sha256": "a7e674b295581eb4a827303051637a9c86b5a311b8aa6c63fef439ba62c68574"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p049.png",
+      "bytes": 63568,
+      "sha256": "b5cd9caecea68a2e19a4ba88c859422cb5ca42ab69f3522497778b57e908dcae"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p050.png",
+      "bytes": 61432,
+      "sha256": "5c733edc94e7ced60c1420542bf978d9f817bc04a2185284bc82f8bf9995cf79"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p051.png",
+      "bytes": 62274,
+      "sha256": "49e2cbb7af7da98722eff3489823ee0a9ecd0df9f6f6abe2defa7fa1f04f695d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p052.png",
+      "bytes": 65709,
+      "sha256": "837badfbcfc72945dba5e2d33b5cf44b742dedd2d347f0cdb2d75b707eaf934a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p053.png",
+      "bytes": 67127,
+      "sha256": "84f019884dd8919af6116ad6b803f02d0a39dfb71db88acbbeaf43cc8232cc58"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/p054.png",
+      "bytes": 60162,
+      "sha256": "66ef1558fa3dd0d029198a5438a4efb22b550da7a4c29562718a486ab10e6c9e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05/texto_integral.txt",
+      "bytes": 15231,
+      "sha256": "b21ad404110c5c49c29fd628d9d72f667df71be7730351103fcfc47546942eb0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_01.jpg",
+      "bytes": 181827,
+      "sha256": "61f08eeca57ffd75db711d6293a5d2c9c791ef1c37491e443e7936a1df83c15e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_02.jpg",
+      "bytes": 136891,
+      "sha256": "e4321f83bc9f393cae937fdce7a5d20c74667dede5eb767dd0a5f2773458231b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_03.jpg",
+      "bytes": 148097,
+      "sha256": "258df46a42a440d8ca9120bfa151922ec88874fc2b3b5a324267902fb7595086"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_04.jpg",
+      "bytes": 140222,
+      "sha256": "a46245e6e0a92d3cbda83db4538a307416ebb03702305f26e6208b77de325c82"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_05.jpg",
+      "bytes": 142891,
+      "sha256": "67914b430179016b29e689c02c99dc4614e99b38e0cca405087b2417453a7a53"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_06.jpg",
+      "bytes": 178285,
+      "sha256": "2c480df23a0ec595206471893e929eed1d13ae21ebb27dd35268343011f740f4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_07.jpg",
+      "bytes": 154015,
+      "sha256": "b0517e00756648c2115758a57c050ba55b2ffdd66b131beaf07ae92dd90b5c92"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_08.jpg",
+      "bytes": 148173,
+      "sha256": "d2f2366ad9eab4782fc4b96cc69ff18762db3d2ced7a3075871fd2483d9c10c4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/05_folha_09.jpg",
+      "bytes": 146237,
+      "sha256": "4589e410aca28dfd4e252b706075b345ecede4087f35dec812eba2737cc5d890"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p001.png",
+      "bytes": 167360,
+      "sha256": "f89cb594fb5b4b45f6c43aa35d7d22d4da4e4eaf038141677ed088a1295c02b5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p002.png",
+      "bytes": 66763,
+      "sha256": "dff88803392efbd88d6aeb7bcb84eb61eb4b97209b754494993d75339ff4994c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p003.png",
+      "bytes": 250440,
+      "sha256": "13957d13e355b83aa90a7db35024bcbf710be73308026715149ef1625064968b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p004.png",
+      "bytes": 57568,
+      "sha256": "42214521672478ff3035c2c293e9a8b7b3c5d078662b86d815aba0ec596fc0d7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p005.png",
+      "bytes": 106746,
+      "sha256": "fe829fbf76ccaa8e5bc482ba73f43b70e48b975da2bd825c79d8bd870ed051f2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p006.png",
+      "bytes": 304438,
+      "sha256": "12107ec3b9541aa4e2fd12e21e74a46bf4e82d25469b1b8c6d5ec93d9b124520"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p007.png",
+      "bytes": 37169,
+      "sha256": "fe018e8b985d1cbbfb4b46134c01cbfd5427754d36af65ab8c37b4d13708e561"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p008.png",
+      "bytes": 57007,
+      "sha256": "c9f2d1f59fa23067056da703655d1cf2fcb6f228cfdfd0be8130eccf6168da9d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p009.png",
+      "bytes": 332714,
+      "sha256": "d7762151f12a293af8a6505f687e62df0b678f31826b29ae552551ac16bc5d0c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p010.png",
+      "bytes": 32402,
+      "sha256": "e83ee4e232d1ae2349f4828d41c010211d3a713a3558ab285672cc5975416019"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p011.png",
+      "bytes": 149957,
+      "sha256": "4b142b9aa25cadd5e454c8ee438ab6a8161eeed5c27f5bb680c1074d37e9d392"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p012.png",
+      "bytes": 158667,
+      "sha256": "f99745737f0b2184537cf31b2e28651799688841edeb7e4e84eb94c352022327"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p013.png",
+      "bytes": 288229,
+      "sha256": "5beec09322ba0d3d39adfc9ca078816dcce41b70b15ae8c8dc033a1ec7f4292f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p014.png",
+      "bytes": 312898,
+      "sha256": "78b1b2d2df319d8b8f07fab5d9938e087f387a59710e83d3a65bf64284f721f3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p015.png",
+      "bytes": 169437,
+      "sha256": "af81aefd46c6a11af8aa0ad4b7a39af07a2330809644b97e32c31e5c6f1b4e9c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p016.png",
+      "bytes": 182787,
+      "sha256": "49b3d2e1cec875eceb2723a842593548682034b8e1e77db4b715058b0e13376c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p017.png",
+      "bytes": 380673,
+      "sha256": "332559516db76c71b988c441dce3a7067f33007f752e0d346ca5ab5407d96efb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p018.png",
+      "bytes": 23552,
+      "sha256": "20fb6fc786e9053b608ab2478a641459438c043131e5bba0b04bde54e7eda129"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p019.png",
+      "bytes": 27539,
+      "sha256": "9117678f40d7c88740fa409b9ace6edb6c7f4c79e35d030fe127174e1a08efb9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p020.png",
+      "bytes": 428286,
+      "sha256": "9535585081990e200198fa77f4ac952d0d4bdd44821408cfcc52698f794edbe9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p021.png",
+      "bytes": 156386,
+      "sha256": "226e07ab653ecccce96bf38ede2f6c6b26778733f8c2702e21199c608c3ce4a5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p022.png",
+      "bytes": 65099,
+      "sha256": "a548dcd84e43069c667ec6238053ea17fe75c3a9d2e4ac6aec3608b8763e37c6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p023.png",
+      "bytes": 544874,
+      "sha256": "a4c4832fb47a4be8c81e41dc1b3dbb4f74ead2d668de772897dfedad0f293efd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p024.png",
+      "bytes": 391403,
+      "sha256": "498d6896111ac2fd428bd141f380ec1fc413ff47bf23bf785846f8b2b1fa1400"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p025.png",
+      "bytes": 980501,
+      "sha256": "4c45cc7e2c323d9a514ec9a9dd341cedd2fc07004491c3c75f929427fd70d6a3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p026.png",
+      "bytes": 184257,
+      "sha256": "dd1a5f9e1121247639e6c1de8cf49f4a2530a439e19bb3ab6de74800da6d423c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p027.png",
+      "bytes": 445293,
+      "sha256": "5a36762e5a91c000b7c53a650956f11ad8695e8384b664f886d65bba88b5951d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p028.png",
+      "bytes": 281634,
+      "sha256": "f0e12ddd7f0a24f716cc75e5e01eacbc0bcc1b5c42b26bb5fb1fbd691c72dcca"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p029.png",
+      "bytes": 202232,
+      "sha256": "c96dda2607827322dc568a1997f0f093982e78d38022e647dae7de86bd74be71"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p030.png",
+      "bytes": 299335,
+      "sha256": "6b819ffc94c28326e5eb2eed7bf8e023fed5490b018e93e08a23d51a1aa1811d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p031.png",
+      "bytes": 43594,
+      "sha256": "ce3d58512bda41b45f14d3de0e2f01eeea34d470746f9ad2e3c71debf7753a2c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p032.png",
+      "bytes": 405882,
+      "sha256": "3b2d840a0baf8e1f5b7f6cae7fdd32d7cbd6697412da9979d29504c5591e626d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p033.png",
+      "bytes": 336577,
+      "sha256": "5794b2bfd505738984c483a426368a57df0c8ac5a636a3bf9e4bb94a9122b4bd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p034.png",
+      "bytes": 384519,
+      "sha256": "9c2f6b4a96b56b70f7f852a9c4be63e59bfa83750172d192096609a0b2b0159a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p035.png",
+      "bytes": 60371,
+      "sha256": "e496c3100a9ffcee3111ac30806463721a5a84fbd1d99f376cbb548da3873d75"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p036.png",
+      "bytes": 51743,
+      "sha256": "e3a06d5d6d1800431345ba7a86371be3de6e275e694e83a16751161453a92e3e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p037.png",
+      "bytes": 73083,
+      "sha256": "e296c32590719d9dfe15dc8fbee52b9c5c8df5f99f85e5981d4125fdde0dd0d8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p038.png",
+      "bytes": 92635,
+      "sha256": "c957551bb2a3854d2786462e10cf9a714d56318bfd8ad49bb3afdbbd933f3648"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p039.png",
+      "bytes": 43773,
+      "sha256": "a2a19ffadd8d968059451e13044f7554a5eca7b391e0e99b3d0c5f54af2a914f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/p040.png",
+      "bytes": 38970,
+      "sha256": "3d0fc43d9ad5554a74a45d2d0939ebc72d7ce1cd07f549da3f504577e08ea54e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06/texto_integral.txt",
+      "bytes": 12736,
+      "sha256": "265339bd2677d5d31d04a95798326235cf7ba6696523db11c7af8dba900a1073"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_01.jpg",
+      "bytes": 212518,
+      "sha256": "48ee3b63782935bf0f02700ae52a20382543bae7b810ef020cd39e90d9a02888"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_02.jpg",
+      "bytes": 182646,
+      "sha256": "daddd6d93276cb146c1ba285030762b691f019402e7b8a9411cc7f05f3bb8968"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_03.jpg",
+      "bytes": 187102,
+      "sha256": "d19ebec4017d86f6df2d08214307edcbe8f1e2e4e1bf2c62df812af01ffcc849"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_04.jpg",
+      "bytes": 205550,
+      "sha256": "eaec4aa6e57168695df8df9b1d94c9b059ff16ac7c0bca038a5e0277578612cb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_05.jpg",
+      "bytes": 196689,
+      "sha256": "a71a49a296118cdf23d162ab93323244f4662f8c4d8049a5321f1b277df168f1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_06.jpg",
+      "bytes": 203551,
+      "sha256": "169eb3aaa00c54ca69add607637ef1a1c1ede675be486649dcf47fb6556ef93a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/06_folha_07.jpg",
+      "bytes": 109137,
+      "sha256": "03493347f40508522130ca1bc5fb842229ca2cf0a8fa304b2c30376fa83ccbfe"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p001.png",
+      "bytes": 195222,
+      "sha256": "43cbd9f2dfd4c9792dcf47dafccc8f3981a0264c2a0afbd88c9aaf2fb2ef9d34"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p002.png",
+      "bytes": 87753,
+      "sha256": "cf2a156cf91722128547ceb45578f8e41e60677825fe8683db89ea10cc403b49"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p003.png",
+      "bytes": 103793,
+      "sha256": "76ad8b186190f2a833a7b8ead92f96a1f49542b7f4524762743e62a1276315ea"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p004.png",
+      "bytes": 183023,
+      "sha256": "bad2a6838550ecdb32eb57cf43930392f5127cfea8526548c3dd650da8cd20b7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p005.png",
+      "bytes": 92645,
+      "sha256": "75e0654c59de190d3d8b496649dc9fcb47cbb790bc912fc06e62fec21c6260e7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p006.png",
+      "bytes": 560223,
+      "sha256": "157aaf490d53866dd2dcb2f327e1d8c6fa9d828c878c43763bb145bf65675f46"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p007.png",
+      "bytes": 275805,
+      "sha256": "12d3f7bb87e68fda91d62b63a18fc5609c191f09128b93c7529911db4aa13c9e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p008.png",
+      "bytes": 85475,
+      "sha256": "bd134cdaaafbac3553fda8be5712dfa25db2d3a3d3676e196738bd83057e9607"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p009.png",
+      "bytes": 93409,
+      "sha256": "df498e01c25384266971cfe7e3a93c788b6661014bb71abcaa541d795c3dff74"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p010.png",
+      "bytes": 111735,
+      "sha256": "b9e3a299aa1c94761452632afe58a7b16f86748a8f59b1b21c7dc0b676e13b5a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p011.png",
+      "bytes": 152509,
+      "sha256": "ed4b4460d09de7eab2ea90bb30cddb7eb48da3731e622c47e8c586a0561bbcd3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p012.png",
+      "bytes": 321443,
+      "sha256": "af4593578d30c354911e681898ed2998c8528e49e37501da7d7aa12cc1e7d4c4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p013.png",
+      "bytes": 164001,
+      "sha256": "55fbe63dbb13c72d1565144dcab84adc0b49cb78b5fad5850a112182da98dc3e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p014.png",
+      "bytes": 317040,
+      "sha256": "19513bc5364991051040f404840dc10e649eddedf7e7833ad0f321fd96d33b8d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p015.png",
+      "bytes": 159913,
+      "sha256": "305474241f68fc086862fa50db77b0db544ba262529936daf44912e0c91bcd5a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p016.png",
+      "bytes": 155869,
+      "sha256": "bf339804440362aa959a1293de1a9aa3e38d835db46fd4bcac8e21747a1ce2e6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p017.png",
+      "bytes": 132339,
+      "sha256": "f0fb4dbc39af4e58f9a95a730d9a58f5772323366622b14d46a5514d60ab34c4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p018.png",
+      "bytes": 251295,
+      "sha256": "de9356cc930ed8dd564e6d62d8219a56f8b3baaf350b8b91a7c94c9bfcea279b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p019.png",
+      "bytes": 94562,
+      "sha256": "704f664c19fdcfe972c286b5a32e2dd45258baf1c2e7e06b7b58b741d8373c82"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p020.png",
+      "bytes": 96340,
+      "sha256": "bf9539e55e2adbf7b02a61b230556f967e941584430ee54c52e48e55c9841616"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p021.png",
+      "bytes": 51331,
+      "sha256": "5e19afb8317c4749f2b7e7bd191b354e3f4b63aeb10d731c8f1dce985505acf5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p022.png",
+      "bytes": 94814,
+      "sha256": "39d6f17228571de5279d08ce52ec35503d91f51615d660456acbf73090867600"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p023.png",
+      "bytes": 314278,
+      "sha256": "7c8e036ed05601446924cda6d4da29e932264fd60a8c29d84a02755297cfe323"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p024.png",
+      "bytes": 227875,
+      "sha256": "76f1bc6d61bf060812c1d5c48b4e4e39b5647e5e16d0ffc97763f9915c1ed851"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p025.png",
+      "bytes": 323148,
+      "sha256": "7aa070c5cbcbd9f1aabe3e7b3c63eb6185e3eecffdfb7b6f8c3273e1b7e88aa1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p026.png",
+      "bytes": 239691,
+      "sha256": "7febdeabe87f6408747cdef2112fd2ff000313b16ee08ce0c680bc82c49ae0a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p027.png",
+      "bytes": 468884,
+      "sha256": "764baf895688f09d123b55a460415d3eee0fed6e11fa0a3f4fbe2c6fa5006126"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p028.png",
+      "bytes": 141078,
+      "sha256": "2c638adac200158013d0a459d8e89fd7daacea373bde75b058774dd606b19c74"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p029.png",
+      "bytes": 249341,
+      "sha256": "1466f7f2ff24e9fa72dafe3c776a37e3559becd2ed17e8b5afb48aea06ce4a84"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p030.png",
+      "bytes": 439050,
+      "sha256": "d42b970c1f01b4db4889c988afc6244711a89ef8e6b74b68c15aa9aec6d5ef38"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p031.png",
+      "bytes": 164823,
+      "sha256": "63da1679a13fbf4ac51c021e976f1ee3ed6d29888b6d8cbf4f443ed70eed1800"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p032.png",
+      "bytes": 53718,
+      "sha256": "f2a461f0c425917489743794f9636af27b7e16a5200e32b3bd2ebaeddccc2317"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p033.png",
+      "bytes": 238241,
+      "sha256": "ee0e8e5685a08c32dbbd43fb7d859e0427f029489cf05cf15f2930af746a58ab"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p034.png",
+      "bytes": 259759,
+      "sha256": "df47fcf6c6db1936b48a634441b56614f2b9416fa372c2c3e5b2d947aa28e71a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p035.png",
+      "bytes": 78589,
+      "sha256": "64a226b7e05d03dd938ad45cc707f7e8576ee23df776c97fa5174e8383312f67"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p036.png",
+      "bytes": 46454,
+      "sha256": "7dd4b05b6a97dacc9350898ac277b8849bbdbfa915a5cdf234c4effec37e7841"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p037.png",
+      "bytes": 104430,
+      "sha256": "a06368b1b7da38b2896a89d93f14794f793832159dd237f49cb05219254285c8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p038.png",
+      "bytes": 232568,
+      "sha256": "d60920871f908498b3ad9466704b280062c14a2e45b06648d89fbad64b8989fe"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p039.png",
+      "bytes": 171924,
+      "sha256": "f323cf764d3a7fe355fa004fe30e8e97b020f4d4a0d517ff4855d54374c8e522"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p040.png",
+      "bytes": 216358,
+      "sha256": "7b17e36346209a4ef448619bc14156608f80d8509fdbb5d6ba7d2fc12cba8722"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p041.png",
+      "bytes": 78050,
+      "sha256": "6ab119baa2950144c929a9abcb5187e4bb4e2f579a797112ff5390c04f6026a9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/p042.png",
+      "bytes": 293502,
+      "sha256": "bdb02f8f6c8a4f6f6139042a136eed08a25f84bcdeaa1a42a6df0304117c8e10"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07/texto_integral.txt",
+      "bytes": 19751,
+      "sha256": "40debc84ca13974d581f30466c811575c424f26f87425df33aa8172d349c8110"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_01.jpg",
+      "bytes": 213540,
+      "sha256": "0b18f110d9540492938a41bf693e032a98fb393a51bd009313f7bf9423f18622"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_02.jpg",
+      "bytes": 233168,
+      "sha256": "0e0af743eb63c7624ef2336fe541e5e7ec5ab3cf753dc379c032f9b27d8d8838"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_03.jpg",
+      "bytes": 239591,
+      "sha256": "964be514b0c40d48cdbdb680535d6dd0fb6951bd8ee10aeae4526cde2fa46d7b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_04.jpg",
+      "bytes": 211219,
+      "sha256": "d8c9841cca83ec954bb7bda66607884888d49876f9f5d89623daa25a755941b4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_05.jpg",
+      "bytes": 203934,
+      "sha256": "37c434b1ef850a52df94cea3897a4b601899495f0c82e05c917ca8daf3b6ab16"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_06.jpg",
+      "bytes": 195319,
+      "sha256": "537afdcf2aed43ec6c9a554d6984046326512fdafc92a36852cc6b8fd6d80001"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/07_folha_07.jpg",
+      "bytes": 237794,
+      "sha256": "2c01cdde9daaac0de24d68f2ef3feff79683ce97170ce35c89be217e3700cc55"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p001.png",
+      "bytes": 392946,
+      "sha256": "f3e37316c772ce31a4c366b5b37b00e82f2103cc2a930f02c8c3243765cf3b70"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p002.png",
+      "bytes": 59033,
+      "sha256": "0240b6a2d282cae0dc4205f7b08567e73c8693727c76223770edd413b0c72bcd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p003.png",
+      "bytes": 38428,
+      "sha256": "d7544a6c156e761c76f52ed64148a5015a177f038670722e12c78062b5b3c11d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p004.png",
+      "bytes": 49352,
+      "sha256": "c923d04abf5f676590b9a28fd3fd4895a9d9669d8167e65e7933a5f9d89be6a8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p005.png",
+      "bytes": 56929,
+      "sha256": "7219bcc5d7023ad63022aaa67345dbd95cc7e0e6f663cc6b71e1727ea57d4665"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p006.png",
+      "bytes": 50180,
+      "sha256": "7099bdd282a6aca34ff04234ddd36a78e2d1378beb9b88db43ab0cc42f379bb8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p007.png",
+      "bytes": 64689,
+      "sha256": "174decaaa73c9c29b70bdfe5344a74c2cb07077faef7899cfa862f92281a86f0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p008.png",
+      "bytes": 48574,
+      "sha256": "8340d578978265d410664ce90b3b1eb219cab0e0b7958f9ae62e392dfa735682"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p009.png",
+      "bytes": 51879,
+      "sha256": "c8b4169b9fd31e4559c53ebcb6b55f5cf7cc9e25ef888437b83adc79ced216b2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p010.png",
+      "bytes": 74630,
+      "sha256": "901a7aae14ff3a6f05b7831ca12dafe5ac80c41bb1f75fa866d6fc07fa41c3ea"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p011.png",
+      "bytes": 62795,
+      "sha256": "a524b68efe4d8c1caf884502b05d29d2aa4adc3ac44de52dd349e510cd04e35b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p012.png",
+      "bytes": 62846,
+      "sha256": "40ae6d29640814b1bf9cfb48e0755334de97fe629b9d30fabe79abca33125586"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p013.png",
+      "bytes": 82721,
+      "sha256": "a5eac966d89071e60cff607c5f4e6dfdb6170188b0904aaa01004637cf46529a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p014.png",
+      "bytes": 68514,
+      "sha256": "14fe175afbcee61e1b733bb585e2a3f7b3d3da1d15ef1c3982ec86a77e0a633d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p015.png",
+      "bytes": 76321,
+      "sha256": "e01c06af88af71a3a074b8c33478f10ed82db8bf15512b02c3ab29e41e04ff45"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p016.png",
+      "bytes": 102306,
+      "sha256": "05cd2129cdcde41344a5bc39ab95c31f38ab73496360e19422fb45a7aa42d2dc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p017.png",
+      "bytes": 56168,
+      "sha256": "7a4954951e283db7127b12ff5407be3ec6885e16c90f801c587cdc7749ed9ce4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p018.png",
+      "bytes": 41779,
+      "sha256": "0be36f3eb2dc84d07222ab7a45e81c28340e0f5f6f37172127644ad2fe1fec95"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p019.png",
+      "bytes": 63125,
+      "sha256": "343938415bafdbb7e1db339719360c514f32232277e46562c0f921d52e710c4c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p020.png",
+      "bytes": 65932,
+      "sha256": "67dca6382138f0b9740dc552df3b2b209701f46f449d689d5f566747c145a1ca"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p021.png",
+      "bytes": 162964,
+      "sha256": "b962ac66d907d7aa0d0bea5f6a12b1dcfa89e67c85007fa5d46ec7e2ad2cf4b9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p022.png",
+      "bytes": 56166,
+      "sha256": "34168b3bd59a60c27a5a168c1662639d6b29f613dda08244b0dcf50538fe7e97"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p023.png",
+      "bytes": 144510,
+      "sha256": "f06e29c0ea6fcbbcf8ca79f8a118814a4987004ce49369f6f361c95d14777671"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p024.png",
+      "bytes": 58056,
+      "sha256": "9aa4c7c99fe182142de15e6aafe1d8ea37257183d4c24b575c0735bfb30a4afb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p025.png",
+      "bytes": 79361,
+      "sha256": "e3b366f3b180cc093b5a7aafe2d53bf901445385739813be61ee78bfd2e2385f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p026.png",
+      "bytes": 211217,
+      "sha256": "6756991f5920b8e6fbadbd07838cc9094651be99b7a3cf5722d72de17d96e320"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p027.png",
+      "bytes": 80118,
+      "sha256": "f67a40bc5dd08502f9479c0b31ed8023d6da4846812364b5930fa0b81271e8c0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p028.png",
+      "bytes": 61805,
+      "sha256": "e6a23f06cbbf5b17b348202c1044543c178114843e4b95d619fbcef2a98d230d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p029.png",
+      "bytes": 64520,
+      "sha256": "672eb284c15946a2b48e3c0dc3a35ec8581e292784fbb214043d5f0544262618"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/p030.png",
+      "bytes": 59787,
+      "sha256": "6f8bf1b91436f00b4f094fd719a2ee542e8712d3480528860943680c72248339"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08/texto_integral.txt",
+      "bytes": 12275,
+      "sha256": "4d19009955e6af0a86a84fc29887d48c670bf3dd96ee1d3d97d1c71a0e7d500c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08_folha_01.jpg",
+      "bytes": 137855,
+      "sha256": "cacc06c8f37498c4eb489af47fee5e20b624cd7ee7c6da115e4a2bd8328e75dc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08_folha_02.jpg",
+      "bytes": 148667,
+      "sha256": "8693be8fc7c81e3c23a41ebccee0245db93ee9ef86fce13feabefc3e03399dc6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08_folha_03.jpg",
+      "bytes": 178265,
+      "sha256": "c09e1a4caeda0422a6c381d2caa3feb3eab5fd23bf09ebd458151d148c952f15"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08_folha_04.jpg",
+      "bytes": 143084,
+      "sha256": "5099a43e7b98a0cfd8694cff9532a7bfef1bb3a3de71fcaa5401b9b9b3a41bf9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/08_folha_05.jpg",
+      "bytes": 157362,
+      "sha256": "a3efc87612d97f39f32a7e112eec5236d365bd2b23abaf242945e1775d58e736"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p001.png",
+      "bytes": 397663,
+      "sha256": "93f4fa2e285d1f148c761182a2fa618af5515a433c75f4d74262099bdca3269f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p002.png",
+      "bytes": 37973,
+      "sha256": "1e1c45ac11879ba0486d0f228bb0aab0b7f1c29bb1337e85e4f970e073c88868"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p003.png",
+      "bytes": 49012,
+      "sha256": "41462313f5fd338e05fafbeef0777ba34f49c75c61c82291eb50d2142facd931"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p004.png",
+      "bytes": 56518,
+      "sha256": "5155bb7f825f042738f0c03184311bff887f036d16ded2edf14d5feaa0a8943c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p005.png",
+      "bytes": 49665,
+      "sha256": "67ea3c1c50375404377873d4d848b9ee3815309673f6bfdbba52f752d482a5a8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p006.png",
+      "bytes": 46760,
+      "sha256": "7882df788f1a27b94379b1ab93f0ac0393768f5ea6401d01facab486201b88a0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p007.png",
+      "bytes": 74350,
+      "sha256": "86357584a18b78ac6d1df5e156f3e20507adeccb518c6b4e63eaabae2ce47a89"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p008.png",
+      "bytes": 62718,
+      "sha256": "e3725e8cc4aed33b91768c20830f60d19256e5e4579f2fa81a45429fd31e9895"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p009.png",
+      "bytes": 62489,
+      "sha256": "9179d2600395556531d2b6b2baaf2a29773068efff0c3d3dce99f2f7aa3270f5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p010.png",
+      "bytes": 82444,
+      "sha256": "e6c7e78f346d0a6ab224003de244eb09e5a245609a9aae879dc40ed4ea33fc62"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p011.png",
+      "bytes": 68355,
+      "sha256": "d1fb9584cb6cbb9aa2e0437a4519199ef9aa3b4bd8f2d6216128a19b8a31d875"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p012.png",
+      "bytes": 75882,
+      "sha256": "fdbc935ed824605eb38ca23656a1b2113c12fe2fa3005209e2ae01c16999c963"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p013.png",
+      "bytes": 101725,
+      "sha256": "5ff8ac6a42a5f75afd86d5e867c2417c740fce3e169bf20802792200d75e04cf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p014.png",
+      "bytes": 55620,
+      "sha256": "af34f8e84fc4dfae0cf63246498aaae1db0ee55a0f15ad3b475fe985c21690f5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p015.png",
+      "bytes": 41313,
+      "sha256": "cb1a3601cd533ac46610d6118f60786b41931400abbfb7e7e4cc626b6f2a670f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p016.png",
+      "bytes": 62659,
+      "sha256": "975b80ca72ad3aa17bdc46e39fe79025dd6c71d2c75d017d6b7a1973809a5b85"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p017.png",
+      "bytes": 65818,
+      "sha256": "b4ec433908892dd184308c626d4ac8568d1222960b3a654c5a56e80bb9b16f62"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p018.png",
+      "bytes": 162563,
+      "sha256": "3f179e3d5939e19eac93fb571c06221af919c0cbb8227ebd73fdd9e97761bd04"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p019.png",
+      "bytes": 55672,
+      "sha256": "70269632483088521c4f60eb19ffb10978e700d26b7b97661f78034417829e9d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p020.png",
+      "bytes": 144045,
+      "sha256": "9f3ec9f15b03df17feddc7d9490e32ba2466d3d95e5b49e94b809d0b0197ac10"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p021.png",
+      "bytes": 57676,
+      "sha256": "e98a9b26dea9342a33af864b6e394db04412f35fb3a496f28d8d1077eb6cc52e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p022.png",
+      "bytes": 78843,
+      "sha256": "a10cc256252ce65a32c5abc59232a91404d8c468947b1b0d654b967d6cebd499"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p023.png",
+      "bytes": 210795,
+      "sha256": "b710e5811994f39c06a29a8f1f9bbd6e1450ff978c1d4d04d9b134b5ee1bebbb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p024.png",
+      "bytes": 80967,
+      "sha256": "6e99819c9aaa3f47da2e5af6e3af475ea9cb18cf4553fc9cab4989298be1c59e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p025.png",
+      "bytes": 538340,
+      "sha256": "f6a0a9925122caf0b1719c4313786edd1d8ee7223c20d1e15e23d9eb7c9cf885"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p026.png",
+      "bytes": 548993,
+      "sha256": "0f6a2f086ec8ce8ee90fcd0d5aeeb10c74682cce663d5ff0a546aa3d7c47c71a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p027.png",
+      "bytes": 341938,
+      "sha256": "5ccc7b8cf005235914b0fec1ce6361a0e3ec9b4d5e5bc6e844f3902f708a8604"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p028.png",
+      "bytes": 59877,
+      "sha256": "733e3fbd0ab87d9d2271018f1a0ac960feeb9d1ccee813ebfba8e72afe403ed4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p029.png",
+      "bytes": 197987,
+      "sha256": "da4ab657e1ce526ab4f786de899c29d75eee5282619c4c53f57befbd8d561dc3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p030.png",
+      "bytes": 59587,
+      "sha256": "de6fb7054320b8d504e9eff1b0426c47c0fd1f27a76a1c4218991926abced3d8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p031.png",
+      "bytes": 410513,
+      "sha256": "c07e3182d02e25e00980fd22ff3ec74b199415f262cbe366a6f00f41b1e8bb13"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p032.png",
+      "bytes": 89600,
+      "sha256": "fb08353913bc0772b9225892c3889225e1a5316b16bf00be4a0a40ac1e7657f8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p033.png",
+      "bytes": 205751,
+      "sha256": "9f8c1b4678307ad923fb161e68a5197b9ce87bb8979abb9b2796e91fc537413f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p034.png",
+      "bytes": 51185,
+      "sha256": "35808a39188f06cb786b987241b12f2d1f0f068ac92488c855f0e0c2fd85ffdb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p035.png",
+      "bytes": 56057,
+      "sha256": "5ad59e539be132fd6fa6e1ee225e910d496df3d3e9e2a1d479878914fb562883"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p036.png",
+      "bytes": 55173,
+      "sha256": "87c7ca7d57e3e6073968795140d9e0f35c7426f1754fd9d3c00b46a355f9101d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p037.png",
+      "bytes": 535014,
+      "sha256": "26d03e11d776d83a2d16e3640e013c24b79a8b2dc412d89ad9bda88d7b161cd0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p038.png",
+      "bytes": 715135,
+      "sha256": "2332dbc1d16e67661d124916073b2213ce030e8ceb2ed0d7d4d1e3a8b6bcc257"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p039.png",
+      "bytes": 67428,
+      "sha256": "3f4cc0506d6eb60254fb5326304036a5d336dd7127692457b2985f608db92c7a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p040.png",
+      "bytes": 62496,
+      "sha256": "89ae8c39cb65e649e0052c826ebb71dda9b3f2a72a78ebd4e29288a557d723a7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p041.png",
+      "bytes": 60886,
+      "sha256": "9f11f95e087ba5dcdd2314dfbe74fbd23d962a60fee1a1ceffce6d98658fddc0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/p042.png",
+      "bytes": 56125,
+      "sha256": "6c185fce492b6a07d6bd534d8b144a7f4a59d7992f8a08981f178749d6c289e4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09/texto_integral.txt",
+      "bytes": 16219,
+      "sha256": "4642664b891781c7bafe71d14ca072b30cfd4d31fdeb69679d3b6cc349ef4842"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_01.jpg",
+      "bytes": 132766,
+      "sha256": "23ec30c51447c07f2b642865dd0c2dcf8db9f07cf03d49e655341196a60eadde"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_02.jpg",
+      "bytes": 168513,
+      "sha256": "5be9b38a6ff0027ad6a1056699aba43b9fe7ef798d8402365091fac9640f7c45"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_03.jpg",
+      "bytes": 161972,
+      "sha256": "0c21d05131dc5207425ef7a68e7dd2784a535a204d221a5774646e2edbbbd299"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_04.jpg",
+      "bytes": 141165,
+      "sha256": "4cb6465e3ac285f1d5490a907a23812266cd26e08033416c92ffc823647c3c69"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_05.jpg",
+      "bytes": 173612,
+      "sha256": "8715733246e6a841b90af841d234516e7aaf8696f9cac82877699470c074cfd0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_06.jpg",
+      "bytes": 166746,
+      "sha256": "a033aac90db311bc5f3aabf8d8000ea35306316c615542f8ba33aa5d4cc0a920"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/09_folha_07.jpg",
+      "bytes": 188998,
+      "sha256": "e4a6089c15aba1ed0c4a0064c7afb651d1ff9ed8156093d65cf94160f5159f22"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p001.png",
+      "bytes": 33460,
+      "sha256": "77a9a9ebc565539a07f5917fe7dc0a4f0a9024e88ce7914c3b51c7edca28f18b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p002.png",
+      "bytes": 47830,
+      "sha256": "b20bb2c51bceaa58165d1c2a0f25dc7b40217059207c750495e0454c5921d380"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p003.png",
+      "bytes": 60106,
+      "sha256": "4107ff3a3755f3fad69e7fc5bd29696bb552e2fbaa66fc1a808bd841aadff15b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p004.png",
+      "bytes": 63544,
+      "sha256": "5fea2db9ee3638fb37e7ac9f22402344902e68b52dd5431f77d4006a647db260"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p005.png",
+      "bytes": 100578,
+      "sha256": "0476f189d5196b9358e428c0ea821bf59702c3fb437b2a8e9aaa10560ab2ae85"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p006.png",
+      "bytes": 56596,
+      "sha256": "84551aab0177ff4965f2316d48a54212265da4525e4748d8bdc5be3a507ea1ed"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p007.png",
+      "bytes": 80939,
+      "sha256": "f4e86ed724280cf4af94183b00bf3bbb37b8f514882d9d3d0d3cc9b1249e4c72"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p008.png",
+      "bytes": 173598,
+      "sha256": "54a3abffe34de6320d5c594db2ef053096c8ea44e0ed1b415213d4a22b69594a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p009.png",
+      "bytes": 55098,
+      "sha256": "d8946cf76a0de4110bbbbd55a617ae7916caa6dbea8e0a0857d75c4dec5f437c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p010.png",
+      "bytes": 108247,
+      "sha256": "1a14b283db07ba172ed9e468f877049d548bb82160092d2048836911131c8ffe"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p011.png",
+      "bytes": 390125,
+      "sha256": "43154ebef73590d7683124b3bf70073f5bb9c1182db4b57b72b3d4d014c68ce0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p012.png",
+      "bytes": 74725,
+      "sha256": "37f32a7b56c3cabd464bc950cd3a41cac86fbf66261d15201498f7a38a78678d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p013.png",
+      "bytes": 76070,
+      "sha256": "aabda40a0fde838c0734ab17b03c0247c03e1417ace62951784bcbb5c9ad2c45"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p014.png",
+      "bytes": 94480,
+      "sha256": "636a768f575c82c1ab0a6e00225cdf9896da1578ef086be308ffc7c45561a2e0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p015.png",
+      "bytes": 112325,
+      "sha256": "7fac633522e2c7826e40463b28306c69857c0c63a807d7b250deacbcb345249d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p016.png",
+      "bytes": 78944,
+      "sha256": "d10dc4b15019e976c37ea2c136c1f96814bda5fabea5aac7f4d49c71a7b99a97"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p017.png",
+      "bytes": 45890,
+      "sha256": "8220f276d6ca82c4bfbd7e128ca2b87983a987074c9587d213c0137cd3639d2a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p018.png",
+      "bytes": 60367,
+      "sha256": "b437cd4384f39bd64e1ae54462a8b8a3ee2b7a80b27228a3ffc810a9c9f568bc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p019.png",
+      "bytes": 50856,
+      "sha256": "87202d2b141dfe1a315a98b777b7a9b5517e09275ae44118e60241f2a60ec4b3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p020.png",
+      "bytes": 50340,
+      "sha256": "ecc1237e9bdd5e9f65ae6fdddd877afd6cfbfe75744b5ad081dde59b0fa47ad3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p021.png",
+      "bytes": 52250,
+      "sha256": "e7f8bb6bac3fc9452b8ba89177640f5d750871a16e88535ccb54755272a88052"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p022.png",
+      "bytes": 38887,
+      "sha256": "a46ee255f3bf87031fd55b35ba72ce300638ea4100b228f00879396f9355df27"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p023.png",
+      "bytes": 43688,
+      "sha256": "364a96f0809b10cf873e7b7d3a1e02e30ed7c589fa3c7c95cc145d35589eadeb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p024.png",
+      "bytes": 70471,
+      "sha256": "4272e4c37961dad097387f055fa3129bdd109b9136a8bc554a7ca48ecf8b6089"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p025.png",
+      "bytes": 70240,
+      "sha256": "3886a5dec6ec7f10340d74458c1375dd2a040a2150377d4848a2dc90d78169cf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p026.png",
+      "bytes": 60950,
+      "sha256": "5f9462dccde3006f3375edb0b7fc08dce2608459fc4ad635742c2e863521686f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p027.png",
+      "bytes": 46462,
+      "sha256": "3a4f7625ead38c20b1c257370fc1156788d4bd64f090f2a93845855d1238c674"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p028.png",
+      "bytes": 52552,
+      "sha256": "90c9e658b48fff906f04ee0a874f5a59ceabe0e57b219ec6eccb7e515f3f79c1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p029.png",
+      "bytes": 47870,
+      "sha256": "51c4ae82e28131f4bb68bd3c8fc0be3eb9c7a6bc8e5ec647c4c2c26af5a2f69a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/p030.png",
+      "bytes": 49125,
+      "sha256": "3640ddcb2b767db96ce42899505097ed232f928f9d1ebec822bdd42a54f643f9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10/texto_integral.txt",
+      "bytes": 13636,
+      "sha256": "d2affc71673eba9b6dc46cab109c9703f49e9ed472960db929db7144efe670ff"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10_folha_01.jpg",
+      "bytes": 150635,
+      "sha256": "6784840eb643842e837b408ef0afa952ee34dd7489f4745a534f4c0bc97aaf8a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10_folha_02.jpg",
+      "bytes": 176666,
+      "sha256": "02ff4cd6df05e2c94a66f79124faae36490157ab9f4fb4a442ddb5df3366884c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10_folha_03.jpg",
+      "bytes": 163645,
+      "sha256": "ce8888a81948905dcc68fa8a5b1715fe50e2d76397e8726dfa0f7d6142e64fda"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10_folha_04.jpg",
+      "bytes": 137692,
+      "sha256": "c86f42c5a95123d230973f8cdab19fa5a33ab0a4ff290a05c9a4bcb530a58ab1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/10_folha_05.jpg",
+      "bytes": 144280,
+      "sha256": "cb532f49725bc559ac620b33c341310762ded24f8f54e78278baab67ed24e5b0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11/p001.png",
+      "bytes": 138486,
+      "sha256": "546d4a422d186e19985f29a20a8011ceff7c3cf79660ea13b562135fd5ff848d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11/p002.png",
+      "bytes": 96550,
+      "sha256": "c6169020a5c71980a186cf8dab5c87732d8a7f5bd0a99fd5dcf5191a788f897c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11/p003.png",
+      "bytes": 106111,
+      "sha256": "4b9149376040aab631f5171033ddd027e81432af7ff018131d269923c53f7f88"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11/p004.png",
+      "bytes": 4266,
+      "sha256": "f46cacfff4116f50da86baae5a0ea8596c4448ad42a7112fa928ef215377a5d0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11/texto_integral.txt",
+      "bytes": 4428,
+      "sha256": "0a7e19837204e3202bfcfab00629adcc812cd255ec33c771f967dc16650850c0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/11_folha_01.jpg",
+      "bytes": 113190,
+      "sha256": "8d90e3b609a00a87ab5b1ac1d090f528de25a4800073e55c9512b3fd83a789b8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/inventario.json",
+      "bytes": 1487,
+      "sha256": "7704c23f9656915c43704bbdf6f10746eedb938d66d8506f727d436453fcc0e3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/aulas/registro_inspecao.csv",
+      "bytes": 54071,
+      "sha256": "9b43bab82859f97c3ed5e45fb3d504d4255cb6d0017e7fcdec99cb9d5bf57fb4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/P01_LEGENDA.png",
+      "bytes": 21729,
+      "sha256": "a7ab341f513d5c0178560116f1e4def9197cdd04062641e45d9085c0599f3fdb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/P03_C06.png",
+      "bytes": 16247,
+      "sha256": "db4f1f46e2d181f4687321585920e0ecb3ac1ae0c2a44ef5a22cd7c2374a9321"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/P03_C10.png",
+      "bytes": 16824,
+      "sha256": "6f8cce96fd4c11a23dd991b5c713eba7dcf9dde28c5a37e9757d45c2bc10954f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/P04_TABELA.png",
+      "bytes": 53517,
+      "sha256": "02448a0cfa944e6eed38494276d2c40dd60a194b337a74c512d7680b8785b2a7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/caderno_1.png",
+      "bytes": 74636,
+      "sha256": "754007a56dac10363a1633704f37e67fbf5942af51b5de5853d33bcbfedadfb9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/caderno_2.png",
+      "bytes": 51299,
+      "sha256": "af53936cbeb438b0f075f8c422650be49140a312e6151468f67d9ab3d48e90dd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/caderno_3.png",
+      "bytes": 50517,
+      "sha256": "bc6065960c1a152c2e7b6e412dd67373acbf75d8fe637e94d2ecb847c914f131"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/caderno_4.png",
+      "bytes": 57174,
+      "sha256": "c0c000fd6a9e1638be055877cd89c00c1a9ec5e2843e33fbe6125e8d4b05ea04"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/caderno_5.png",
+      "bytes": 35643,
+      "sha256": "922cbe34c2ca25a078cde80337278660e1bd747d73467570984c98748c389cf5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_1.png",
+      "bytes": 52060,
+      "sha256": "20ab64ff61ae7c0b0346da40d12f5536d0037e65131d7709925bf00557c38e23"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_2.png",
+      "bytes": 36326,
+      "sha256": "fd9156e6c30ff37a64713852a214fbcd4da5fca65402587778a3da83ec36aa69"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_3.png",
+      "bytes": 35580,
+      "sha256": "4fac472362b8a04c8f9654e401a3935961cc889bd9db96636a75fb7b0dc7f762"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_4.png",
+      "bytes": 39289,
+      "sha256": "2fceeef82d5ec0b9badd8da92f2aaac75075a12d2898ebba2ef87b26993817ba"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_5.png",
+      "bytes": 22044,
+      "sha256": "5c490a20e723175c33a0b510ead34050808ed4ce8bf60c260b1cc94a6d24fb0c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/final_D55.png",
+      "bytes": 3321,
+      "sha256": "d26420cddc4887794a8c3983884c48183a7b0d6489d5d1e6d9adc3632aa7f4e9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/png_contato.png",
+      "bytes": 151247,
+      "sha256": "b6a104098201544776bd05f1990870b33e9cc04b49eb25dbf27ffb1da8320fc7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/texto_1.txt",
+      "bytes": 2576,
+      "sha256": "d31d5c2326ac001b141618869821564682ab4742baafbc63517626434dc0b548"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/texto_2.txt",
+      "bytes": 829,
+      "sha256": "228ed60851880e09dafbf4bfea682398ffa416a4c2431abbead553ef8e3ade35"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/texto_3.txt",
+      "bytes": 915,
+      "sha256": "22987c5d7c8ac035dd1b431c400bceebab6291cde16f3ff3b465110ea8e1f69d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/texto_4.txt",
+      "bytes": 1469,
+      "sha256": "62499579c25727d05bbf7a5ee13454fa2c90a4dc4d725e5c1931d45848c04a14"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/entrega_2d/texto_5.txt",
+      "bytes": 1476,
+      "sha256": "6746d0fa64f4d01e24d48593386aef44ffd8329f335d3f980dbda4eb84947364"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Estabelecimentos CNES.pdf.txt",
+      "bytes": 51,
+      "sha256": "d9cf9bd923d1260aed9488641baf91b7bcd7704fb338ec5a29d746e707018f67"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Estabelecimentos CNES.pdf_p01.png",
+      "bytes": 44194,
+      "sha256": "720638a6e6aff15bd938e4d78f7fc37a67df5f267f022c6d23b5a64eac604a1f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Estabelecimentos CNES.pdf_p02.png",
+      "bytes": 77106,
+      "sha256": "6e9a28cb4d40cec46ef45faaac1d17da688ece10f3633638f7c2a51ccf40c170"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 02.12_R01 PLANTA DE LAYOUT.pdf.txt",
+      "bytes": 9001,
+      "sha256": "6e9d00d3d6fb4b82f866f3e07266b4d8b95db6d5d22f22a862cfa0fb83ecea1d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 02.12_R01 PLANTA DE LAYOUT.pdf_p01.png",
+      "bytes": 816254,
+      "sha256": "12821b302431c1eac8962a37faca0d52c645bd075c0c7304bf93779687f9dd77"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 03.12_R01 PLANTA TECNICA.pdf.txt",
+      "bytes": 23338,
+      "sha256": "fda76b7ecafa9c4dcb163382ba8a679f3f9ef97436724fd1113846d8d5c03fe5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 03.12_R01 PLANTA TECNICA.pdf_p01.png",
+      "bytes": 1068550,
+      "sha256": "ea96aa0de34087d8efcb5c08537b76725e970c5c71d13e251b3e5c9fb3fe4014"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 06.12_R01 CORTES.pdf.txt",
+      "bytes": 3077,
+      "sha256": "0b17ba311f9391acacab9c95a86bd6a0126a98610efeeea6a611e155b2037fe9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 06.12_R01 CORTES.pdf_p01.png",
+      "bytes": 268236,
+      "sha256": "661257d36d14df30461a383f461840bcf4d0f4950546b6c5f3614b1bea1c6f83"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 07.12_R01 FACHADAS.pdf.txt",
+      "bytes": 1723,
+      "sha256": "afcf4a1cd25e4501009e0f8699a4a2af3780152e83d2f64333b9107d8d48c7af"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ 07.12_R01 FACHADAS.pdf_p01.png",
+      "bytes": 356049,
+      "sha256": "9829ceffc26650c8a3666691f8a6450c8e026a85d88720629a653d3fb5ce566c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ_01.12_R00_IMPLANTACAO_E_COBERTURA.pdf.txt",
+      "bytes": 6041,
+      "sha256": "e9c25e11970cf2920b72b0faff4197dea36ab1b6b990dad52cfe62e014203703"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/MS_UBS1_PE_AQ_01.12_R00_IMPLANTACAO_E_COBERTURA.pdf_p01.png",
+      "bytes": 595917,
+      "sha256": "92a5d17e02c50de95b8419abf547d462e58155ac806ce216368f398ee6300990"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Matriz de Adjacência + Equipo. e Consumo.xlsx.json",
+      "bytes": 12487,
+      "sha256": "2efd2398e1c44ea44e980bb4e7820d43d89c168292a53dc9ca86bf22a05e2dd3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf.txt",
+      "bytes": 49075,
+      "sha256": "2d1fcaec650abed67fa1b5f19228198f3984221bd05514dde70a0c48d179ec66"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p01.png",
+      "bytes": 42012,
+      "sha256": "1079382a8077fe9b4a8b81a39bcb1c63e4e51b4a91cf69f297cae33367cac69f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p02.png",
+      "bytes": 33494,
+      "sha256": "e330cc1fb1d291fafe2be0c4a71e69686054f0d6fad9b0ffe01cd10a80db7bfd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p03.png",
+      "bytes": 28893,
+      "sha256": "e8a7978d089e033250054e949ec892965acc7d0701073b22ae1e3d04f7c320ee"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p04.png",
+      "bytes": 31492,
+      "sha256": "2597def50b5d5ce22c8a7859d5b76941ded0a918cbca85397915eac1f38c0622"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p05.png",
+      "bytes": 26953,
+      "sha256": "3881b1152645635d81f15b8c83b88d8ca7b91f00d28f66296afd65a66d1346f9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p06.png",
+      "bytes": 39758,
+      "sha256": "5d09bfdcae4ccaface15421f5bc549023d0bf943af266c2bf5ef8ff8b741f52c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p07.png",
+      "bytes": 64659,
+      "sha256": "63c8bcb98a793afe26d0dea248f9ce6e9c339499aab440c2b474976fde2b9d08"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p08.png",
+      "bytes": 63678,
+      "sha256": "ceaf0e7029bddc049cdae904929350a640a1093fef45f1513f67ba4d80407819"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p09.png",
+      "bytes": 65950,
+      "sha256": "b32fef37c3a4ef43442d594d58d3186b512ea6da3e7d1dbf0f603c05548dc5e8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p10.png",
+      "bytes": 63763,
+      "sha256": "457b34062c1a74b46823c2df5ed5da160b84e3ce2f407578690edd4c17839d63"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p11.png",
+      "bytes": 37698,
+      "sha256": "1d9fd6c22de8e91977832c81dd59dbfc8fd7c20d6ccf8c350e2c4fbee7cfdedf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p12.png",
+      "bytes": 29268,
+      "sha256": "a41de4b5456bbea768f95665736e83f8473f282e9635948d4622b95669ff6fb7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p13.png",
+      "bytes": 34329,
+      "sha256": "d74cb76cb2cbfcd571d96006c36ea8f65ae973b36016851e99917f03b93dd85a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p14.png",
+      "bytes": 41810,
+      "sha256": "21f9e551b798095ea95fdf610dcd93575ca0fd3def32d6ea064ce5838035c540"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p15.png",
+      "bytes": 29217,
+      "sha256": "a3516ffadf3a5724d4141ed41bead0a9ed1a4188bad13cb76b10279e41cede9d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p16.png",
+      "bytes": 33205,
+      "sha256": "cbf12cd2a3c2ee9c1c8ff99b4b63e4881e283af6fe1aae5c842f4334c2dd32cf"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p17.png",
+      "bytes": 27777,
+      "sha256": "f23f68be659581565e1d5ccf75503558dfe8961643834084202290e5ced0911c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p18.png",
+      "bytes": 37659,
+      "sha256": "229f9bdfd71dda9bfa8d0fe57a29e38b5244ce20d3f6a2bc63ab965a116896d3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p19.png",
+      "bytes": 39102,
+      "sha256": "af067eca071d8b52f3bc057facbcc041c22620abb2c887cdb556ac7cb97d6bd2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p20.png",
+      "bytes": 30478,
+      "sha256": "4b8ca2706ee28ad2e765149ee57ca765eab320fdffab855c2116aa4ae6ac2853"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p21.png",
+      "bytes": 31267,
+      "sha256": "57a4961bfd7b5d7eda8ffeecbd021c38b083fcf0ce79e47ae1e5cc2ff18a630c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p22.png",
+      "bytes": 33918,
+      "sha256": "11bbf385ed474cd3a75e6fe78810d98433d6677367cbe35a63ad959c2e968cc9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p23.png",
+      "bytes": 33537,
+      "sha256": "b97db645adf1c388d41aa313154e2dcb4f84e89c6ac0b4519bdfde6a579f44fc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p24.png",
+      "bytes": 35999,
+      "sha256": "a550afc289d6286c27d8fd8bb430903f2d7ba3a958e5f952f3258ee6066f9ea4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf_p25.png",
+      "bytes": 18579,
+      "sha256": "169f1008f1d836a97fb40b491b3ea4c6bac6e4228a89717af095e4bf33d755e4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Planta UPA Bauru.pdf.txt",
+      "bytes": 2539,
+      "sha256": "9560ce14ad88c4bafc447abcd531b737a2696e2f2db95e13af7aa7548f11b7df"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Planta UPA Bauru.pdf_p01.png",
+      "bytes": 192858,
+      "sha256": "746e2505732a32de14dda0fe57dc1e80dd15c178b8264ef70581b2f3c84f84e0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf.txt",
+      "bytes": 76835,
+      "sha256": "ea2b5f40a73923f4d357b8a6c8cd85372a197bffebeea90ebf2883eeab0a007e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p01.png",
+      "bytes": 122336,
+      "sha256": "c17ece677324a2a439ecfe65076e04b2a5134b3b3160c7ed7106d04403a85366"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p02.png",
+      "bytes": 42226,
+      "sha256": "46a2144bbafb856f14da64c4b4ccfeda1ad9109a7e951ddd18bff8e74e1d80c4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p03.png",
+      "bytes": 30922,
+      "sha256": "d1bfec45dceecede5c5a59a5f34d5edf3d404140d7dec16f20b13190f911557f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p04.png",
+      "bytes": 54973,
+      "sha256": "bcbc27c1d97b532a6d656d664e0f999851073b431f46526192b4ce08b5157dcc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p05.png",
+      "bytes": 53137,
+      "sha256": "70f8ef7271be6fb799f4d77976a4849d40cbb2f405071d64d82d173dcd2bd924"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p06.png",
+      "bytes": 61833,
+      "sha256": "e38d08963e1217afab3b271ca36f45e0aa608e9dc1bdf6a07c61ffb98b79488e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p07.png",
+      "bytes": 46984,
+      "sha256": "62d0256ebd9710b395abe2d6635928e97763ec8d4fb855a462753f9b5afe4f09"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p08.png",
+      "bytes": 58070,
+      "sha256": "041b4481175f12750a8531f9185c92578e5dafb561749b038559becdc6d941f7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p09.png",
+      "bytes": 53286,
+      "sha256": "2f60ffabb000960c278058aefb64d48ebf7854b3def20c5f21d1015a936c9e27"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p10.png",
+      "bytes": 55088,
+      "sha256": "c717a792097781a233387a9798327211c4af6c3129b8782e2ff32433cdc3ecc7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p11.png",
+      "bytes": 47025,
+      "sha256": "6f78e699b6265b474439d62d5b18863714d8691e7610e0ce461e7d097f6ef0e7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p12.png",
+      "bytes": 59741,
+      "sha256": "532453407a62665980da06793caacbcc26a00ae12f439c8e728b4e4a39e22c79"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p13.png",
+      "bytes": 57256,
+      "sha256": "d5a8ce17ca5a31c114fb43a9bfb2da9f2f5677150a00f74b91a2caea336dba36"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p14.png",
+      "bytes": 43899,
+      "sha256": "47471e9cb46b23455df02a3c814d4005aad22eec343ac18f559c4174f645da54"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p15.png",
+      "bytes": 76396,
+      "sha256": "57d159b61e5152cad9ed2a8c80fd90ee64be900c95826f3a6f5e4f3bdf7bc27c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p16.png",
+      "bytes": 64258,
+      "sha256": "fd780456a79034650d0ed707b3b454d8339c83464dc9e328c9463b963f534fd3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p17.png",
+      "bytes": 38853,
+      "sha256": "0775e548385de170d50c9e6cf7d3966c235d70d1c06d661bc26889ec68e7e8e4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p18.png",
+      "bytes": 79851,
+      "sha256": "4b63f065412a07894b6674a12ec85534dc4aea0a81f9832688ea53c67684a8d3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p19.png",
+      "bytes": 43017,
+      "sha256": "a6451647215796e16480cdf49036110680fcc33553b7fc17f979f7f5f0ad8bdb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p20.png",
+      "bytes": 41629,
+      "sha256": "c48e4eb648aafd967f0e238c93da8136bf51c8682df540662f042fda5ae75a6c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p21.png",
+      "bytes": 41314,
+      "sha256": "e97d8216585a6611d65df8b4cef77a38a8acee0d70c99aecf76bbff9a6569770"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p22.png",
+      "bytes": 52949,
+      "sha256": "7960b84d694d1419aab1198d9259b32b55c5779ee70f053ed44e9a35f3adfaac"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p23.png",
+      "bytes": 50938,
+      "sha256": "282d110f3d24819c8e879891ce867f7462e3f5d07b11e9aac6e73cd32b42d747"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p24.png",
+      "bytes": 51149,
+      "sha256": "4547afcd9e7345cf1a588f797fd2231fe533e30c91a1055ef9c4a0ecf05fc0aa"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p25.png",
+      "bytes": 50088,
+      "sha256": "a00711c1e8f6f7f606035c96f9b40a5ed5cf1feceddb87671204c8d9d465b1e7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p26.png",
+      "bytes": 54842,
+      "sha256": "6e25f9ec194dbb664c494a1a7f67e924282b43712f600d8779341e043c13710f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p27.png",
+      "bytes": 62627,
+      "sha256": "5e3768e661460ab65d4c856ae121aaf7dff2235fdc0550c7ac50937d89f48389"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p28.png",
+      "bytes": 51491,
+      "sha256": "b8bed6d6e4b7a149e3f25ca8b6c7ba4f4b124e1baa482e33fa5080873e393c6f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p29.png",
+      "bytes": 46259,
+      "sha256": "13597a0c2a1040babec7e61b1b53a06a96653fd3f889fafea4f79c29d46e4a4b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p30.png",
+      "bytes": 56575,
+      "sha256": "9b75d249d629bab1b20e858a7633e20d239edfc3ddb63f04130e33cbf40e840a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p31.png",
+      "bytes": 58165,
+      "sha256": "41aaccf3ff81f17ec28df9174cedc4e057707853798f9fa42d41a1e276f3fa5e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p32.png",
+      "bytes": 59760,
+      "sha256": "dedcf79c4f65c7966acbb4064df8b04134e0e881b07b6ac72e1e9a99a659c295"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p33.png",
+      "bytes": 63293,
+      "sha256": "365e455658447529c5a1a2ef1979d50fd3253ad34503d1b87213ed4610c642d7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf_p34.png",
+      "bytes": 8479,
+      "sha256": "4ffa11da9fb2c58c36b616ac8de04b7a6fdaf2ed1d5e7b13c9e968f4539e33ad"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Setorização Estratégica.docx.txt",
+      "bytes": 181,
+      "sha256": "fbf1e5d063d0a93a9c60add0d7315b02e24fc3162fb8851e5d7720bff46ae447"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/TABELA DE INSTALAÇÕES ELETRICAS.xlsx.json",
+      "bytes": 72710,
+      "sha256": "65218fa513b4d0b24ab4c3eca7dd741402309ef70d7c94485e521c294aeff7b7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/Template Projeto EAS RDC50.docx.txt",
+      "bytes": 13079,
+      "sha256": "e1a9bc9e83ee120622f56544e78f28c216ff2757528bfdc31918fd2761eb31e9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/contato_0.jpg",
+      "bytes": 223873,
+      "sha256": "381795bdb6b3fc4ba719735eba08d8221e60ecd1fb4812cdcb311c225138be1c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/contato_1.jpg",
+      "bytes": 200153,
+      "sha256": "54dfe86a5cb146acd729ba3ca0111a838af77093c018a99e8b8270ce7a19c7a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/contato_2.jpg",
+      "bytes": 206926,
+      "sha256": "18dba013d0b0755f5f26d50c22d666574c5ae9eee837c22a19da70c6521c2dc1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/contato_3.jpg",
+      "bytes": 166320,
+      "sha256": "4e572c21366f3844f2ea0ccda09af7208aa6a41b7e532dabdc0eb989deb70298"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_MS_UBS1_PE_AQ 02.12_R01 PLANTA DE LAYOUT.pdf.png",
+      "bytes": 505333,
+      "sha256": "00dd5274f3994ef3473b15a41b571382907608bbfbacf031984b1da0e5472185"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_MS_UBS1_PE_AQ 03.12_R01 PLANTA TECNICA.pdf.png",
+      "bytes": 813331,
+      "sha256": "2e6ea1d8001a9f07be4824848dde38b547781f202bbbd56fcf26eb408652ea57"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_MS_UBS1_PE_AQ 06.12_R01 CORTES.pdf.png",
+      "bytes": 156954,
+      "sha256": "2f151bd4bbeee80848d8b9cadb75d6b9f5f496f6685c6797b1e82628377c40b8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_MS_UBS1_PE_AQ 07.12_R01 FACHADAS.pdf.png",
+      "bytes": 276666,
+      "sha256": "d8ee7918ca084fe3bd79f44d031b19db627cc9d775e740ca75129a426d2dcf36"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_MS_UBS1_PE_AQ_01.12_R00_IMPLANTACAO_E_COBERTURA.pdf.png",
+      "bytes": 439841,
+      "sha256": "48e12b1dd97f56baa07ef491f66db904c41021ffbb4c66346fd5aed0ab9a9788"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_Planta UPA Bauru.pdf.png",
+      "bytes": 168024,
+      "sha256": "fc584a224eeec37cf3c49a22dd868ecabe2f4b981b6ca7729cc27fb9e4afe5ef"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/detalhe_layout_UPA.pdf.png",
+      "bytes": 631494,
+      "sha256": "41b75cfc9df6cbe1e91f10334dedcf6b33c8453f90666ce533ed3a4f0cb28581"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/layout_UPA.pdf.txt",
+      "bytes": 4463,
+      "sha256": "da561cf099e147f5aba7a5cc11ec77289d85b39a4a2920881bad182ac397f212"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/layout_UPA.pdf_p01.png",
+      "bytes": 681090,
+      "sha256": "97cbfb551d2548af833198070c6829d90937a951bfa655248d0b2941f5ef742f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/matriz_relacoes.csv",
+      "bytes": 1456,
+      "sha256": "ec7a4f39c8406c09f05d95ba55da3d18d1cd3d1c4c48f046fb92a780d8f7fbdc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf.txt",
+      "bytes": 41732,
+      "sha256": "d24605c8bbd3fddd467cfd71517c549b6e66d1e5bc02f4fa8a8789738d46c8a7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p01.png",
+      "bytes": 41382,
+      "sha256": "e11e4c8d51bd7a824f85d5e29f51df623f46609a40dfbd3888791c82f6a3a13f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p02.png",
+      "bytes": 33037,
+      "sha256": "d3ee6144aaaa4c10b1d2810de87a10d67202ec5c5e717e5ed28f64a6cc3426fb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p03.png",
+      "bytes": 32737,
+      "sha256": "5a08667c6c97d450565c63cc4544470c4c933aee30659e6d1dfe071174455cb1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p04.png",
+      "bytes": 29882,
+      "sha256": "e3caf60771aa622d5e59ca4da83608c3af07910891da85d83e9fdca01a7cf170"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p05.png",
+      "bytes": 28340,
+      "sha256": "0fda7ee2dbc3d3a08f0a64cbb424abea0654dc482a457ed96e69de26ac6197e9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p06.png",
+      "bytes": 37152,
+      "sha256": "54f65769bbf31f82e05a0a3510526aa68c4dde64b85b36ddea9449cc94af0009"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p07.png",
+      "bytes": 62952,
+      "sha256": "95ce5a9606b601994aa25ddfeeff4436c01ebfce3837dca7940f25d776b93118"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p08.png",
+      "bytes": 62490,
+      "sha256": "5ca3f227dca25323dce2e52e22ee406d6da55a04e9bf61bfe38d87e025fd8f29"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p09.png",
+      "bytes": 49327,
+      "sha256": "902f9a09a2785aaa028ffedbe63152f4ee306e27ee854b4f6b8521120cb73be4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p10.png",
+      "bytes": 24241,
+      "sha256": "3db1f24fc7d2c1ef5c47d7351533ef2912f9fa2671fb2f9d74f32a5b41e5854c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p11.png",
+      "bytes": 29843,
+      "sha256": "49613e29c250e8af8e0d5b9d39624ca8abcc24493c886ee7442cc885b99ad85d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p12.png",
+      "bytes": 37361,
+      "sha256": "4b6721a3ded94a4d02bbd0e62233d17b033d09792cceb0ce2eb82741863ee97e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p13.png",
+      "bytes": 26360,
+      "sha256": "c19e325c715607dc26124193f5fa85c7f64bb2ee38c54c5305977e97abe94ec6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p14.png",
+      "bytes": 30089,
+      "sha256": "54aa0f3dfd558aa0840103dfeaeb5f0fc6744adb3d5c13761333a79976097cfc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p15.png",
+      "bytes": 26722,
+      "sha256": "6af7298b2d88fd66b4745a4fbaab32bf2170f9b26a7b7ac436f33cb9fb5f5c54"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p16.png",
+      "bytes": 31920,
+      "sha256": "bc79741a32825a096ab9db93f194637eeb9da8469a6c763a8b58245b4a566e38"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p17.png",
+      "bytes": 35141,
+      "sha256": "12bbd96eeefe0b70bc8045878ab161fc98863f77db7ca161cae7db5ec4580c22"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p18.png",
+      "bytes": 27712,
+      "sha256": "90b74e8ef5d4f0bdd52eea9d0e0bea49b34e6e8a83add6c96cd097d1f4795a2a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p19.png",
+      "bytes": 28559,
+      "sha256": "98231c30eb4d203f3fa207cd0162cc64e6bddcc5ad9252b3727ede62f9a7a077"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p20.png",
+      "bytes": 29624,
+      "sha256": "3b2eac1bd5e994229b152c22595b8ba10487baeca4557d87fc827a507b634772"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p21.png",
+      "bytes": 29936,
+      "sha256": "33d9d21c73e4948cec6b11166f7e69bd9dee1f09901253aa3a465e1c6ba2ea25"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/programa-arquitetonico-upa.pdf_p22.png",
+      "bytes": 30035,
+      "sha256": "c48454a95937777dc9005f2d124f61e1a0e3497168dbf7cfb063219eb9fa9386"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/verificacao_links.json",
+      "bytes": 2448,
+      "sha256": "9d154da6c9050e412f5779e60cd921a0ced714daee87b8654ba76d97f3f973f4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/fontes_programa/🔗links.docx.txt",
+      "bytes": 14909,
+      "sha256": "09fb7e331b75c1f70429f47e2ea062c26e8b4ca956e8456a67e3bd752f5a4aba"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/inventario_arquivos.csv",
+      "bytes": 4430,
+      "sha256": "22a4d0bd131e00f5fab367fd685c74d0299965c3a0d5a59757cfea48e6daf16d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/inventario_sha256.json",
+      "bytes": 19994,
+      "sha256": "2dd19053395c5c6cf21f7c138bd826380c13766a686f333d9f1b808409b44303"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/inventario_zip.csv",
+      "bytes": 9459,
+      "sha256": "2f3bff21f2359bbc104fe7531ef45d73ad70f7b1f179901c4f7f1360962ef67c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p020.png",
+      "bytes": 161215,
+      "sha256": "bfa8422303c1cac65b2cd3b9eebc365764ac72a37b66649d795324e3912478d5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p021.png",
+      "bytes": 166674,
+      "sha256": "0645978c582de4ec4434ffec5f020ef85ac3bb9f4ac169c30ba0ccb95ed21499"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p022.png",
+      "bytes": 174280,
+      "sha256": "09c7784b08ef9b4588a5277dcebff86c3d986b7e40766831d63a1e48200f0868"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p023.png",
+      "bytes": 146313,
+      "sha256": "10669f9b47000530d31830829b1f2919ca4b6a284673ee8d2060ad10f7db7c41"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p024.png",
+      "bytes": 208197,
+      "sha256": "624a380f4c9c77207ab8b37b14e47a3802502c17be238a793bbf080c8d204505"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p025.png",
+      "bytes": 170951,
+      "sha256": "20a634f560a1e09339272d9ebcda8523eee6615f1ef8a57eac254b1550fa15de"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p026.png",
+      "bytes": 122632,
+      "sha256": "dd294b8d4bf63f7042c810fd44944d76a8e360bcbdc6e49bccaa94c6261b2998"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p027.png",
+      "bytes": 123822,
+      "sha256": "21e86622cd2cfc2ff57ed8504f3380dbe38aa50ad0b657308fad6523305718aa"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p028.png",
+      "bytes": 127741,
+      "sha256": "265e9b64de7a59fe6a8de41f8958b1983121be8f6e76d34e02ae83e8e9f57505"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p029.png",
+      "bytes": 128249,
+      "sha256": "0d6f39980a8d39d4af0de89124945432f3870d7802bafe3c323bea500f5c452d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p030.png",
+      "bytes": 139875,
+      "sha256": "9ffdab92f697de857d1a2891a475e4a6c083263193fb171921fdacc103c0b2a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p031.png",
+      "bytes": 111873,
+      "sha256": "5845d48ec49969d0b2a2694a622834b6e5cf014447d62b46f64ae816e224bb03"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p032.png",
+      "bytes": 172043,
+      "sha256": "09c29b404492db2bb23f6f39ecc28e2a270dd81c27ef4c90a52a283f93eeffdb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p033.png",
+      "bytes": 131886,
+      "sha256": "3ac2a4db9d9e49c8f0ab961096fd98bd7f3ca8c3fb522d1f8848174636feb2c9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p034.png",
+      "bytes": 141863,
+      "sha256": "26a3b4c4469bad420791d7ea2c0dbc59f28a0be732d5a3bef25535009df6a49c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p035.png",
+      "bytes": 142094,
+      "sha256": "ca4778f39bb74709a38eef5539aa28b62b35298fbe2760fafa6968a9e3ecc514"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p036.png",
+      "bytes": 119085,
+      "sha256": "6c919d19d5e0edef9dfc34d644950b36a3afcc25f77fbe4b7df8b825144e86ac"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p037.png",
+      "bytes": 124252,
+      "sha256": "43a880e04374054490fded4bb02e023955ad97bd1e3e4cf590c4542b05c0cd39"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p038.png",
+      "bytes": 133654,
+      "sha256": "ccae0d80eccb839d5008fcb25f8d1a87ed3fad62af9185e1000ef3a4300e9905"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p039.png",
+      "bytes": 109376,
+      "sha256": "e7cbefa87bce89c7f3f55df34284e8d1f24d81138bffe6ec9d72ede942578013"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p040.png",
+      "bytes": 120656,
+      "sha256": "37ae860f35d62a7cf7de1daf399ae21c9ec5968a51e4317196195a1ef3921535"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p041.png",
+      "bytes": 107088,
+      "sha256": "19429393afe26550435cc03b45cf52252520d0ddc428f7ef5b150d7feadac3fa"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p042.png",
+      "bytes": 121884,
+      "sha256": "d080f880e92a0f2994ccbdec0bb8b4f4cb9811db78846d1ec33b3a030b05e20a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p043.png",
+      "bytes": 125163,
+      "sha256": "46bf0fd705e4c562b885846e88c3f3c47afe27397137920448ef6d93900657b1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p044.png",
+      "bytes": 129376,
+      "sha256": "462e8b9650663a122cd929db4785822cb62e11366c39596043c27d83319b6e88"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p045.png",
+      "bytes": 116724,
+      "sha256": "f08e8b8975b879cdedf5e99c6db5aecae01b304bf145c8c779e6305c5136410e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p046.png",
+      "bytes": 135943,
+      "sha256": "897649276d9da0937b469875e6834ac3460f27801e6c5c2bebf66dbeb8aea08c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p047.png",
+      "bytes": 116501,
+      "sha256": "f8e2c7c15db960eccb0d95541d62f0a1c12c1bcb5f49e13df9791004ac8ac64b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p048.png",
+      "bytes": 123791,
+      "sha256": "24768ee88b7303c8d5652e96dcd86ecc4b6b2c78b6b9d99d2386625812897ef2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p049.png",
+      "bytes": 121832,
+      "sha256": "99163eb4a807bf80d06e55e42b56eba7c703f6c63550559a77dc0288c43a1ab9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p050.png",
+      "bytes": 114719,
+      "sha256": "36d38e12e2cc26dd5ad9a0d772312876551018bcee28fbd988e5690ac33ac3d0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p051.png",
+      "bytes": 134698,
+      "sha256": "2757d02fc83e887db01f444733242214e06029b367f1cee90f7483998970722b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p052.png",
+      "bytes": 120457,
+      "sha256": "87a2300b69a6100b64d0a6ba00d3acd6846e05fd7791836e8b7941bef6c4ba9b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p053.png",
+      "bytes": 133606,
+      "sha256": "04aa51c12b1ae41aab306bfb9a2b3dfdccc4519a38de88d789298e59107e2ac5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p054.png",
+      "bytes": 113050,
+      "sha256": "6def825a675b8451cf20a7db43f9c17b8f5304ec864cf0a80c43ed84cb46dd92"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p055.png",
+      "bytes": 135625,
+      "sha256": "df11fb7838dada1b92896d40931abeeb06bb4ce636f9b88c7e6305a6a6a13d71"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p056.png",
+      "bytes": 117329,
+      "sha256": "37e15f1e34c7f3ec022e9a0d82a73ed53aa27fc651127fa3aa60fef9a06c0fed"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p057.png",
+      "bytes": 123572,
+      "sha256": "cdaa8ff7ad617d848c579199c143cca620079b5397135c3220df8feebd41730b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p058.png",
+      "bytes": 139010,
+      "sha256": "9e02cdb77e701d1d53a82ebebac1574b7888c16df13e39ad6107c43ea759789b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p059.png",
+      "bytes": 149522,
+      "sha256": "3eec9bc20465b35bb4d3a9db471c53cefe7dd7b165c7d9e775810346440c8f50"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p060.png",
+      "bytes": 123230,
+      "sha256": "2384c6d19d58ee0d4babdbae606f71ae1b9c7c3fd0c3ce342f161bfad6ea70e8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p061.png",
+      "bytes": 125518,
+      "sha256": "47b67eb19507d8c301e305396c73e809195dbf42ed18a924c7d483b227935245"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p062.png",
+      "bytes": 118813,
+      "sha256": "b060579862aeae1b0fcbf5e744d78b730a9d5f7a57c4c9ae715fddd66e453450"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p063.png",
+      "bytes": 106452,
+      "sha256": "7fe18a93d02a33e8190c91225f4842733971b1e38f1f0bf85e1075d2f7136753"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p064.png",
+      "bytes": 114888,
+      "sha256": "4f9233209374c6ba093886bc063d54606c29e6d918671413ff866f0c1d30225e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p065.png",
+      "bytes": 128399,
+      "sha256": "b063833d2335f3e51932f0db5c982a41a9ff8a23d9448579ed8633d189698402"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p066.png",
+      "bytes": 111309,
+      "sha256": "6cd681e16205210f00cb8e35a3e2be52209519610ab668bd7e988f5617d0b0ab"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p067.png",
+      "bytes": 134216,
+      "sha256": "db893177abded4e6984c8aed3137b81d343980d742c8b3722639177675424f09"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p068.png",
+      "bytes": 145079,
+      "sha256": "57ca4ae057705d7ae7675b6393a2b6642706187142df28a4413567778d8e69a2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p069.png",
+      "bytes": 116314,
+      "sha256": "664bb7565efcef5f87f1b3a60d29c47146e8d207fff2fa3a303350adfc5504f7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p070.png",
+      "bytes": 149567,
+      "sha256": "546bd4355252495b08ac1b6a84a7a960b8a8c6135353b64c40d9fe7ff021bad2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p071.png",
+      "bytes": 124800,
+      "sha256": "955069b063555a71613f2526bb87934d4054f38039187e26e5d9de3daea010fc"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p072.png",
+      "bytes": 112005,
+      "sha256": "1ccde6f106ca81dfde56dda486c64c79f9d3a22849c3c2e50c525d6da1c17024"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p073.png",
+      "bytes": 137508,
+      "sha256": "c8c47ac23ecb5ca2d7f419a7c68def9ec4e12aa4f9aaa7791f731a673a6b83ad"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p074.png",
+      "bytes": 117228,
+      "sha256": "9d741003f76a99bd9fd473b57a263cd39a6d6981b21d7776992ce6c5ed5f11c3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p075.png",
+      "bytes": 114131,
+      "sha256": "665319859180464b30642c0420f255cd6053b06bd0eb7ff4118ca5ea8e43d2c0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p076.png",
+      "bytes": 125077,
+      "sha256": "e8d5bbdbf5c6410813ce8f8c828fa7bc691ba924b38973f1d4629e59d1e00542"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p077.png",
+      "bytes": 156689,
+      "sha256": "198c74635e5eb8e85f7faaf8cb4bc9810c551d6b3a3f1fbca9ec1e0d9807dd1a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p078.png",
+      "bytes": 134542,
+      "sha256": "c2091440c53375716c4211e765a4f86577b8f6e52ae30505ccced6a1ad4ad8fb"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p079.png",
+      "bytes": 178195,
+      "sha256": "b188517edf6dc64feeab798aa42dd6896098772ba5cf03b806d178127f648616"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p080.png",
+      "bytes": 186745,
+      "sha256": "5e28a379d476468fc83d7b39d06bab301cd23f253151fd6dc6ce335cc5d7466a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p081.png",
+      "bytes": 188678,
+      "sha256": "cd79c5457683fdb0ef743f7c40eddc5394eb43f3f0f5d2e20871926ad5e835db"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p082.png",
+      "bytes": 168460,
+      "sha256": "c2990797231abfd4a31754bcbeec88b22e1427bc0cb5ab71e8e0bd86aae5696a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p083.png",
+      "bytes": 206819,
+      "sha256": "e60095b28c0d31f136686a97c73cbda459b1326e944c09e66a77d5617b0d75b5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p084.png",
+      "bytes": 191932,
+      "sha256": "334616a6f0110dfbb5c0d7a21e13d15e050c903d2a0eda2b96c353b9cdd82290"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p085.png",
+      "bytes": 156572,
+      "sha256": "39814dc4640bc5d7234f8d5b8b81f19a0edc660a40252d0553abb608e2a83b0a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p086.png",
+      "bytes": 146768,
+      "sha256": "6fea482fbb2d17be442d09a585cd77a65994c657caa24469f2cb0f4378c19eb8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p087.png",
+      "bytes": 195859,
+      "sha256": "bbea59f0a1a515cd55b08047198adcb610b27a64243be0787f609cbe113eee41"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p088.png",
+      "bytes": 195004,
+      "sha256": "d97121bb356db8ea09d16dc4d6368a2a60bd4457deea0ae73322e56722b5fdde"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p089.png",
+      "bytes": 171090,
+      "sha256": "64b1cebf071ec5a34a434b308b1860e4b7f1f41e061d783eb9dbb63ebbb3a066"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p090.png",
+      "bytes": 200360,
+      "sha256": "c7778da2cfad018d7537e9a574a9a33b53bba8052fcda8c381362c0a13694a4d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p091.png",
+      "bytes": 190536,
+      "sha256": "1b7c28bb2ab219a99ef1dd87aa7ead0fdcfb2c4a75e5d30494eae0db3c3d5059"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p092.png",
+      "bytes": 209953,
+      "sha256": "c402d5b3fc5296e16ee0e08a5b71722b2da8136391ffdd297523a3fb3d95c54a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p093.png",
+      "bytes": 180194,
+      "sha256": "385ae302d6daeb20610115efa043beb77889ec520a58f1e63aebbf1f574ae5e7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p094.png",
+      "bytes": 170998,
+      "sha256": "7bb6bd6f63296796d3d381ad2d95de4e385d1d8657ba29cf721638e36e320f8d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p095.png",
+      "bytes": 167189,
+      "sha256": "97502ec28da2d8a29ec9564d7ec0a8c4749a1240880c0e700b595c78b4ad9e3f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p096.png",
+      "bytes": 184430,
+      "sha256": "5d44526382d0e0e8b279e0c14828ffbf4b9dda4ef06624d7d990236c92d80803"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p097.png",
+      "bytes": 132403,
+      "sha256": "66c7732475336732a02fac290e8b3a03cbb09686607dd07d1bdf82b7059e12f9"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p098.png",
+      "bytes": 165435,
+      "sha256": "b365c133c1848aad3a629f0a02f642791656e73e601759e307f41d7042199143"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p099.png",
+      "bytes": 176756,
+      "sha256": "dc969a401badd435a672c98b55bf4e620e635744b7067bbb2acab91adf6a260e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p100.png",
+      "bytes": 156744,
+      "sha256": "ef132e98a618aa0be691830a2b4d37c23440129dd7e43dd3781498a5460f79e8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p101.png",
+      "bytes": 164487,
+      "sha256": "e01d707afe66df459c56f0dc104db2f88e77bf42dfd8e173180b936721b1d933"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p102.png",
+      "bytes": 156176,
+      "sha256": "0c89d738b1039d0a5caa1382fa141c02739156967460ad26039ba70b637bad37"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p103.png",
+      "bytes": 176287,
+      "sha256": "ad3966d93ae6926d81d1a0102817c49cdc4816e6820070e4262d23ee875ab5b5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p104.png",
+      "bytes": 165456,
+      "sha256": "94a697d39458ae18c33ec36869ff4b2b3a77cd2ef5c81e9eb7cf50e28fbbddab"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p105.png",
+      "bytes": 175130,
+      "sha256": "58ca7d6e36c77fb7e7720e760988f8e7c1a156454efa3bc061a733d6d49aa4e8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p106.png",
+      "bytes": 191151,
+      "sha256": "6658eac08bd10eb2b45ee96a900b6ef39e097152e52c280b192ccea78a182d47"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p107.png",
+      "bytes": 178830,
+      "sha256": "26c6e16a3aee8e0fc3093f0b5cb9f92a54e5bd8da4e52a3d99c85d471bc4b426"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p108.png",
+      "bytes": 177904,
+      "sha256": "b53d4176879f9ea508ebe309a29d20410bcda97f27385d9726a257d72165e1ac"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p109.png",
+      "bytes": 134526,
+      "sha256": "7f1f04b64fd53cca33f8f5cd89dd0743cbbdc405042f663a6e7fc288f7775fbe"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p110.png",
+      "bytes": 119976,
+      "sha256": "7ae980440ab1de0044b38541958080469e0cbdea10ec055b386e852d5bdb0598"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p111.png",
+      "bytes": 115222,
+      "sha256": "25ae720fafb21095b509b6587114deeeeab6c874c938f0d1884c3c09f18a04e2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p112.png",
+      "bytes": 156996,
+      "sha256": "c0f1436355e13e65241f6200b875847bf4675470001f4a9a5ae871d75b40bdf7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p113.png",
+      "bytes": 168747,
+      "sha256": "6a8c34b938ce11c8ed7e5d8789aa94f69262ea6bffb5a5a82f92f778aadeff62"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p114.png",
+      "bytes": 118981,
+      "sha256": "eef54d908435d888efd23a58acf76bd9a3d8710cff9e60df0f5c893720d521ea"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p115.png",
+      "bytes": 182615,
+      "sha256": "4d9b8ea27dbc9e41eb9055989acc64abe9e37cc6f7ab55e774727bfd7d46674b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/RDC50_p116.png",
+      "bytes": 171273,
+      "sha256": "70fc8712e6b08f0b7fda370443d63d802bef8c8acf236eede737ac3f2020d544"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/normas/indice_visual.png",
+      "bytes": 962824,
+      "sha256": "1f939ef42a035ebc9066a11f594e7cfe02cfe35a82a29ffc126aa3e6cf0ddb57"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/revisar_geometria.py",
+      "bytes": 2684,
+      "sha256": "065fa7ea0b6d82338e25c527850866f22ff35cd2a463b6251feb22fc991018ee"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/sintese_render/p1.png",
+      "bytes": 55570,
+      "sha256": "5e8d461a32a998877458094cd09e059f875c71fd25565e80aa21080ae877b72a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/sintese_render/p2.png",
+      "bytes": 62660,
+      "sha256": "e12f2d28e24c3f3a600e4cc6ca387397b78b6f03a5d7c4682eeb6b6709dd4e31"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/sintese_render/p3.png",
+      "bytes": 64240,
+      "sha256": "2bba817ea1b71d0bd35933f74d97d08f492be266cf7529759e71613a4b508bca"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/auditoria/sintese_render/p4.png",
+      "bytes": 66856,
+      "sha256": "1743285342dc68799cf34444b207c9fb3802e9cc32903cb1fff594d83e173793"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/matriz_rastreabilidade.csv",
+      "bytes": 53424,
+      "sha256": "c2cea0694c55ea152e0e4d2c948c35fbea8eb7abbb7359193e058611e595eb83"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/UBS_CC_HA1_SketchUp2017.skp",
+      "bytes": 10449739,
+      "sha256": "ae9471e96122f9862b34b70bbcbee148685ff918f0dcad9e8b3323e73e77c2f4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/VALIDACAO_REABERTURA.json",
+      "bytes": 8147,
+      "sha256": "f78f4ab6a2c564bd45a2590438b47312619f30a34166af2bcd73c833f3213e6a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/evidencias/01_TELA_PLANTA_GERAL.png",
+      "bytes": 244396,
+      "sha256": "ee0f6ef4e1f50ec9fd75e8ef0a887ee4369bd27fe0b799b2ccca3bcfacb1f958"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/evidencias/02_TELA_BLOCO_CIRURGICO_AMPLIADO.png",
+      "bytes": 259691,
+      "sha256": "3ad9e6acf00173f70b330483aad7e9c61c248dc67d6532353ba8d1072317626e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/evidencias/03_TELA_VOLUMETRIA.png",
+      "bytes": 233637,
+      "sha256": "1539726c6e6944cdb33e12e38453795d6a5d873f7ac87e8b290729aa3a9ac8d5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/evidencias/04_TELA_FLUXOS.png",
+      "bytes": 257966,
+      "sha256": "44b8b1b383134a6cb1b117d6b4675937df16d03cadf0e8a01add639e3b6c11c8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/modelo/evidencias/05_TELA_INFRA_RESERVAS.png",
+      "bytes": 285623,
+      "sha256": "9b26df180650f71dd98449804906f01c077335aecdbdedaab359b2cc303039bd"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/BASE_EDITAVEL.dxf",
+      "bytes": 64716,
+      "sha256": "191f60286e4fd8d229348e5b63f36cf5311c3c24ed9f3e2816a0595fc9da0bae"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/CADERNO_PRANCHAS.pdf",
+      "bytes": 304913,
+      "sha256": "a488cfad3e9bf8341fedfa2b191d52396f07ad045f41b1cfedebd65c25ce37b2"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/DETALHE_PORTAS.png",
+      "bytes": 68922,
+      "sha256": "4ded0e6a4c9e930226d06cb502d7258014c7509667e22eff790966fe3c5b73c3"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P01_IMPLANTACAO.pdf",
+      "bytes": 70597,
+      "sha256": "fd9a6c4a6a539158f4f5e9a64b0d5ef05de31c0421afea929e7a8e4fa85d9889"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P01_IMPLANTACAO.png",
+      "bytes": 164505,
+      "sha256": "dd4c3b627fe0fc598b71fd538147111f1c2c3b59447e4012dcd9cfd095588747"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P01_IMPLANTACAO.svg",
+      "bytes": 230965,
+      "sha256": "c51de64cd73814ea480eca98b9a5d6f47d6f102187cdd95cb4d7d63355566261"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P01_IMPLANTACAO_mini.png",
+      "bytes": 30041,
+      "sha256": "9fe4551b9b01b89ba29b496dbb60ffa35c67557b1d751d6a938f7f813bc29ef6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS.pdf",
+      "bytes": 132307,
+      "sha256": "d79bd5746fd1c5dc665370c1dbc228a2af103a87ffd01b5eeadab53981fc2006"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_A.pdf",
+      "bytes": 67038,
+      "sha256": "ae2e45e3cbb2081c2380986dcac35295b8a84676e7404d15171e89a9e7e50476"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_A.png",
+      "bytes": 113162,
+      "sha256": "7a0866c1d99702d22851d478275a81dfd6c30e735c0a885beaf38a448b89453b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_A.svg",
+      "bytes": 206266,
+      "sha256": "8b403f58cb3f1a66f70738ce67e943bc57d2d9cd1a524ad8895329260b046a90"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_A_mini.png",
+      "bytes": 22248,
+      "sha256": "1bf44b559df3163c0d6578fb2a7c98e15e8270380b5c617b53a5922efa845aaa"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_B.pdf",
+      "bytes": 66654,
+      "sha256": "cf5479a4fb379138c287d4e28bf267e8dff9dde2815e684de9f9f9681d768ce7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_B.png",
+      "bytes": 111945,
+      "sha256": "ad4461ac64ccf5be02e15074db741e64b83e7669de5dcc7c85ee2900bbe1227b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_B.svg",
+      "bytes": 206126,
+      "sha256": "15aef83f1b0c527a304356dd1f7b0ee2114ca3cb46d6e9a90adb86d5a60a8da0"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P02_FLUXOS_B_mini.png",
+      "bytes": 21980,
+      "sha256": "878101fc152d6f4c0d5d3909bdbe22f868a0554367de0f47deb862676162f2c8"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P03_CC_CME.pdf",
+      "bytes": 59445,
+      "sha256": "3c595ca398d73370d9b4b9876d815b156d8ae72dff059239697368094b97b763"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P03_CC_CME.png",
+      "bytes": 131762,
+      "sha256": "3b6d104649b063f82072372279b4e4c23e85098ba3324466d16f07ae11e483b6"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P03_CC_CME.svg",
+      "bytes": 127382,
+      "sha256": "dafa7481bf0b4056aea3ebebd300431a5a7a2cab7617f2feb2fa89e62d030a6e"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P03_CC_CME_mini.png",
+      "bytes": 22655,
+      "sha256": "de53944c2534ff31d25dcce268f1fb95b85828de3d3e6c7c51de14611cfe7e4a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P04_PARTIDOS_ADJACENCIAS.pdf",
+      "bytes": 45211,
+      "sha256": "d0e534e1c8ad024f101ce4231c5f2a113e612447a59df31d026a57f64df359e5"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P04_PARTIDOS_ADJACENCIAS.png",
+      "bytes": 90116,
+      "sha256": "c2a2510c06cc4bf856092c28e3da7b29444ea4175859f33cdb52f6abf32f73d1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P04_PARTIDOS_ADJACENCIAS.svg",
+      "bytes": 8412,
+      "sha256": "73e605f0bb22f66b3cb1057e206c8b8e51a6160cac7c4b4c8acc1860f316daa7"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/pranchas/P04_PARTIDOS_ADJACENCIAS_mini.png",
+      "bytes": 11219,
+      "sha256": "3ec2b2d9f5f68a9fa3d6aa5fa31338f11ba79c5facd0221856fbc22b7cc07d42"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/programa_geometria.json",
+      "bytes": 520658,
+      "sha256": "d9efb5b60f12d81d7873e6e64961cb34b6ae69dc94b64913f6ed8c62f2603c8a"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/ajustes_finais.rb",
+      "bytes": 3358,
+      "sha256": "ec39dbeaa1edcf5ee22cf8d90e45e71bed41770019ef113b7053cbaaddc8c08b"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/cenas_exportacao_estavel.rb",
+      "bytes": 5274,
+      "sha256": "d7211c6ebca569d7145ae766f00651a32bf93d6a8c24e77f3524594aedd42248"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/construir.py",
+      "bytes": 5409,
+      "sha256": "3af174e822d56274271e62ed9064fb5a1b41ef77cf3666532b9d046bfbd35975"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/finalizar_sketchup.rb",
+      "bytes": 5670,
+      "sha256": "39822b825698b75da7dbe6e0da444e98bfdc3c5d20c5f5f2e47f80b2199cb3a1"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/geometria.py",
+      "bytes": 12671,
+      "sha256": "ae6b0f0dafb00e107a8dbb0aafe5f3161735b171783885a84969788b4d573158"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/inventario.py",
+      "bytes": 1537,
+      "sha256": "14897fa4850a7f6ad737b54a85f97056bd19494df73adb7c0f793a6d297095d4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/memorial_pdf.py",
+      "bytes": 6607,
+      "sha256": "0e9366a9cf04b169d96023eb4498aa9d18d56e73f36fa98f2a76623b4dda3155"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/modelar_sketchup.rb",
+      "bytes": 12629,
+      "sha256": "9d2eba783f863ae07f0eeda5394f02c631c872ac3870ae428aa5d9cb84c98a3c"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/planilha_entrega.py",
+      "bytes": 7104,
+      "sha256": "be155a7f91192974c25b0fa31963a8b676c608a364b1cee0fe840e97c6938605"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/pranchas.py",
+      "bytes": 14641,
+      "sha256": "f2d7ff4db270320beecfa5ae57051f536ce9c7d62e5ac68a2ea90f0abe1adcf4"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/programa.py",
+      "bytes": 12259,
+      "sha256": "3809cc6b5eea3d1c46e80bf181f7bfd7cef3f9b59a3baca84817c01668684f9d"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/retomar_final.rb",
+      "bytes": 1597,
+      "sha256": "98c35902b48f5eca467314662d064ad83c89974899424dc4f9df979f37ebf90f"
+    },
+    {
+      "arquivo": "SAIDA_ESTUDO_UBS_CC/scripts/validar_exportar_sketchup.rb",
+      "bytes": 9530,
+      "sha256": "ff5c40dfcfffeaa8080c56903e2aa6d5d98f70eadc458405452455b12d528200"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/ANALISE_CUSTOS_E_PERCURSOS.xlsx",
+      "bytes": 15759,
+      "sha256": "0fd8bf17f7409ec9cd8596a8ad329325e37c405946cd8af4642c7a19c2fcff62"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/ENTREGA_REVISAO_AULAS_3_A_7.zip",
+      "bytes": 4474514,
+      "sha256": "396db0d6f6da8788292c32eee3f9e32e1d3cf7cd02cca321cbc2236317a2175b"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/INVENTARIO_ELETRICO_PRELIMINAR.xlsx",
+      "bytes": 16126,
+      "sha256": "c4a23d46c0f1379ae858975ec25624ac343b4cf96609d688198311dcc227e861"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/LEIA-ME_RESULTADO_V03.md",
+      "bytes": 3276,
+      "sha256": "94ebce94697bee44b794ca7b0dbab54045c0a4e410904911a645ed119319f6f2"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/MANIFESTO.csv",
+      "bytes": 1727,
+      "sha256": "d0e6c9230a7e780039a5d9150b4bc012a7893fad4d60f439b73d885bfee04891"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/REVISAO_AULAS_3_4.md",
+      "bytes": 4664,
+      "sha256": "c7cbeb0398e19ba87268cd939c3a29dd5c2872b7af3811b9cf72c4cd72b1476e"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/REVISAO_AULAS_5_6.md",
+      "bytes": 11348,
+      "sha256": "7675c9b027c3eda5c4a6c3b83ed6143d8b666d3df0a5d354e58666ecfbad718b"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/REVISAO_AULA_7.md",
+      "bytes": 4339,
+      "sha256": "5c5406229968d5416185815b900644e12a2a26c3a0a3ed290ae83320c2e452e0"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/REVISAO_E_MELHORIAS_V03.pdf",
+      "bytes": 656259,
+      "sha256": "8106e316205733d2fdd33df7a55eab24d279d8dcd42a3f6a5d97a3944591c552"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/VALIDACAO_REABERTURA_V03.json",
+      "bytes": 997,
+      "sha256": "2681c8c9cc2f3292ce55996e8ea663ec83d0e4a5de3d4095de21541ca5c383cd"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/VERIFICACAO_ENTREGA_V03.json",
+      "bytes": 1785,
+      "sha256": "184ad44f67055b15676ce577a2340b20a3854a577e2c93d4aaa216db810503c9"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/capturas/INFRA_CONCEITUAL_V03.png",
+      "bytes": 207519,
+      "sha256": "2dc90fff366b98955b7cac56dd576e363078fe823f13c3248ee9adbff8fd9b92"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/capturas/RPA_PRIVACIDADE_V03.png",
+      "bytes": 312809,
+      "sha256": "b4c32c3be69e6f92c4d4c974a6cd2ecf87c8c38f3b1b6c4c3b0cffc7a681d389"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/gerar_analise_custos_percursos.mjs",
+      "bytes": 9127,
+      "sha256": "87f1a8e363095d7a292b744b4999f04a0f4f3ee5a2862b9216aeac212bf263f7"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/modelo/UNIDADE_SAUDE_HA1_REVISAO_V03_2017.skp",
+      "bytes": 15242965,
+      "sha256": "67849ba223be7cb1d59f4d91beb558058dc15df87cfaff6649100f95c8659686"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/scripts/fechar_entrega.py",
+      "bytes": 6602,
+      "sha256": "288fc34906b410fac33b123c08400dbbe9b2c84aa072303146cd075be6478951"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/scripts/infra_v03.rb",
+      "bytes": 1498,
+      "sha256": "ed394da628df3daf64d838d90d2a3fd97e0e4bda32327ca566fa8929c8f7af79"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/scripts/legendas_v03.rb",
+      "bytes": 973,
+      "sha256": "3bdb55a846dcdd01dd099c95b7c3ff54e22151ee0266206c59e3e2249129222b"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_3_A_7/scripts/melhorias_v03.rb",
+      "bytes": 5464,
+      "sha256": "cfdea09b95f54c277686d3ce0f9971ea1d4f61b8f2dd1b7d7561d7e79c77e962"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/AUDITORIA_VISUAL_FINAL_V04.md",
+      "bytes": 2322,
+      "sha256": "8478c30e5adb55ef5b41b62205230ace253abbbf3a350bbf0f9dcca1bda928b0"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/CRITERIOS_CIRCUITOS_E_DADOS_PENDENTES.xlsx",
+      "bytes": 28655,
+      "sha256": "2811fddff7907897fb4a902b0019445e63f38816744d0b0a337bc65ccc724688"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/LEIA-ME_ENTREGA_V04.md",
+      "bytes": 2302,
+      "sha256": "99f1b3de742e5e6173dd957741ffef66acb76cab475a1d4d8b725eba332aff14"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/MANIFESTO_SHA256_V04.json",
+      "bytes": 6536,
+      "sha256": "51a4d77906897f69eb42010e6611f434bc422c2ab9ce29ee79002098b79c20d8"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/MATRIZ_ELETRICA_V04.csv",
+      "bytes": 650,
+      "sha256": "7ba0c6a31d67d5bdb2cd04a2754578c5ab44d04fc9f8e68b92d268bd5f388372"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/MEMORIAL_E_VISTAS_3D_V04.pdf",
+      "bytes": 3375576,
+      "sha256": "0c09b3176ee981774d6068af23f8484c7c7b3bc014232aeb1c1ff0100f0be72d"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/PREVIA_PLANTA_MOBILIADA.png",
+      "bytes": 289432,
+      "sha256": "a541a4a21c67ea87085eef9bdd9bc2dd6aee06a655fd4914c0d6c9870017aada"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/RELATORIO_MOBILIARIO_V04.md",
+      "bytes": 3484,
+      "sha256": "bd7feb3a793b137cd9fe9670c6caf36b8de052e110f75e261a4019b8b34b32d8"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/RELATORIO_USO_MOBILIARIO.md",
+      "bytes": 3414,
+      "sha256": "afaa3266d752615349e758f12cf1f2c22de73079275fba0683226ae9fdbe6cdb"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/RESUMO_PROGRAMA_V04.csv",
+      "bytes": 12319,
+      "sha256": "26cbca34118f2084ef1e746d8391c15bda6f081f759fd97eed25785e39a97734"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/REVISAO_AULAS_8_9.md",
+      "bytes": 3013,
+      "sha256": "cf1eac04215983bc0a9194a6357a56a34b17f7a1d00d9aa5c503094c220ec956"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/REVISAO_AULA_10.md",
+      "bytes": 6792,
+      "sha256": "93721ccf0bb0ec75ec54fc477b4939f13353246105ef1fbcc6d9824ea53730fc"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/VALIDACAO_REABERTURA_V04.json",
+      "bytes": 4130,
+      "sha256": "c05a5f11ae65670da2714cec710437b7e0638e9b3916110ed0bcd268974c3340"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/VERIFICACAO_PACOTE_V04.json",
+      "bytes": 2428,
+      "sha256": "5cb7b1ee3329d5cc73a5e0690f7cc3d5f7bd3db4a1131e4a72afff699901ad87"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/assentos_retirados.json",
+      "bytes": 291,
+      "sha256": "23d2aa032bc64ce42fdbe5f95e4afad95f5c51b2e7e22e34a7e870ce4ab1ccff"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/01_APS_CONSULTORIOS.png",
+      "bytes": 367443,
+      "sha256": "5e8e644c2c71387c13d75c9342974b9b5cac14a364bfb0b76d5830d407402df1"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/02_RECEPCAO_FARMACIA.png",
+      "bytes": 293275,
+      "sha256": "3c6fe80290bec2c589c4ce1de6ffbc2d99016df9fdd487d7c5dd94fe24e70b55"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/03_GRUPO_COPA_EQUIPE.png",
+      "bytes": 308413,
+      "sha256": "4459547c30c24c2648c3d7dd7c8812cd9b85696311aec92e778aeb93792b379b"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/04_RPA_CIRURGIA.png",
+      "bytes": 374866,
+      "sha256": "12b0fac5f035662e4b97a4a70f4beb01c4222a8b5d26f5844d436a7ae09bc366"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/05_CME_RESERVAS.png",
+      "bytes": 331782,
+      "sha256": "5ca72822a6efc47864acf585e8b7e68734c57600b30d8b7fda99673e3a5a3060"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/06_PLANTA_MOBILIADA.png",
+      "bytes": 204226,
+      "sha256": "12a8d0e62b25542243f83cc23e4eecf42af6270184a41d1e6275a5fea3f11eb9"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/07_RESERVAS_ELETRICAS.png",
+      "bytes": 260812,
+      "sha256": "c3e95c2559e2451e7e3a4562a1d0e212553590b1fc23156e5a0bf90f9339ed56"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/08_ESPERA_APS_CORRIGIDA.png",
+      "bytes": 270210,
+      "sha256": "978e252213a7dbff44efc2cc54f6e40a5ffecd273eeaa2f1f0132cced7e57cc2"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/capturas/09_ESPERA_CIRURGICA_CORRIGIDA.png",
+      "bytes": 279619,
+      "sha256": "6d019682f7d4ce63df5a948dcde751263cf2ecdc7dc90a2d09ac52a2df60af37"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/gerar_condutores.mjs",
+      "bytes": 7665,
+      "sha256": "f54f4355da65ceae05955acfaa234ad528658bc08ef22f83e183157d54fe72cf"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/inventario_lido.json",
+      "bytes": 15952,
+      "sha256": "78cf0cc9252a97f853e66802e872439bee82c99bb9e527ee2a78900e40d814de"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/layout_esperas_corrigido.json",
+      "bytes": 7420,
+      "sha256": "c181685b5491b7b2f43900f99e79a6cbe7ee182e53e54b59708cf0a9c84179aa"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/modelo/UNIDADE_SAUDE_HA1_REVISAO_V04_2017.skp",
+      "bytes": 15626189,
+      "sha256": "c3964099cbef9f38f58172023d9add16965fcb83ad239a5f544101e03842a1fd"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/novos_objetos.json",
+      "bytes": 7839,
+      "sha256": "0911e7e6849d7e67c52c7a7b8d0bde41400d66b9e28aec2170eaadd212b077f9"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/postos_consulta.json",
+      "bytes": 6335,
+      "sha256": "927e578a3d5980ac0d55d853edc9d2705173ca576a50046f035460b0ecdcd066"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/BASE_EDITAVEL.dxf",
+      "bytes": 69987,
+      "sha256": "c135f5dbf14cfecea81828cfa364a769c51f864f9e6bd9683f80f696e3f5c565"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/CADERNO_PRANCHAS.pdf",
+      "bytes": 306219,
+      "sha256": "25862227e83e7a557ed9dc51ce855e048b9efdc96d2f3efce8af5b486ca37104"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P01_IMPLANTACAO.pdf",
+      "bytes": 71563,
+      "sha256": "0739c2ac60513626afe7ebca79bc86e3fe628162e1456c4bc6b3668bd4de47db"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P01_IMPLANTACAO.png",
+      "bytes": 166900,
+      "sha256": "9ae122385849d105df47470d231ebe84bf93be088221e1a210ca042ddcc4a9b4"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P01_IMPLANTACAO.svg",
+      "bytes": 237345,
+      "sha256": "009a1d8892205e4697b5b594091364c9724cbc300fa3a1274e3caee1543ac48f"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P01_IMPLANTACAO_mini.png",
+      "bytes": 30834,
+      "sha256": "a35eb20812ec503660fde74185da4b36b5003a1809514fc059fb3a2b06628d20"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS.pdf",
+      "bytes": 132292,
+      "sha256": "9e237a69dea9abcd903308c42103b6cf98dd8fcc18b1b79133a73a185c703593"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_A.pdf",
+      "bytes": 67030,
+      "sha256": "23538a97869811eabd3dbac3c3374dbf8b37628c3e3fa27a027c95fdc000daa3"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_A.png",
+      "bytes": 113317,
+      "sha256": "d952523edfccc8d203bb43e8bdcc2b101b649ba00298459cdeefcaa99ad4f30a"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_A.svg",
+      "bytes": 206265,
+      "sha256": "3d1a2fc1ebe717d7755cb3dee6f154345a39837d8e9c7a782007b050f89c1297"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_A_mini.png",
+      "bytes": 22242,
+      "sha256": "f6855bb0bbca1809d1d2de167f95089082d62a4c8a210761c6a7e1e8b6ae857a"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_B.pdf",
+      "bytes": 66647,
+      "sha256": "b3f274034f4d1930a9281e3c0be60976b3ecb9e59a4ed4d4f19a31723cd22abf"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_B.png",
+      "bytes": 112110,
+      "sha256": "071f1f3c4545406d5584dd9d09b752805e854f26879d93069aaad894058bcae1"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_B.svg",
+      "bytes": 206125,
+      "sha256": "4ea66268680157edcd9b822da85010eb0b22052ba91904fd4966c931a92575c7"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P02_FLUXOS_B_mini.png",
+      "bytes": 21964,
+      "sha256": "538a7542b0ad4816079d0b2ffa340095b1274b6ef2a2fbc4b5c34829db2ab3f1"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P03_CC_CME.pdf",
+      "bytes": 59803,
+      "sha256": "d4ec818a9f657006362243aa7b916ad7c2040e811c3853ce5fb0d2bc000139b7"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P03_CC_CME.png",
+      "bytes": 132729,
+      "sha256": "5d9e7261008392dc2c88ed7e19ea3b371d9df64e9f407ab1631b17af6b74f324"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P03_CC_CME.svg",
+      "bytes": 129350,
+      "sha256": "b1c440da9100edd41803160d7b2fc5bbaf9b6a417280903fe1115039e228d485"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P03_CC_CME_mini.png",
+      "bytes": 23041,
+      "sha256": "2b1966e072cbaf914e4c1ed5957678693a2225e6ce673ee9a62524d90e13da6c"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P04_PARTIDOS_ADJACENCIAS.pdf",
+      "bytes": 45208,
+      "sha256": "d1be9fb6cf9122dee95cf746532bcb11183a75c1962351e5d8e837d006cba344"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P04_PARTIDOS_ADJACENCIAS.png",
+      "bytes": 90214,
+      "sha256": "9d8da6e02fadebc0883878e97d274b2bc5766e5983e7b84689ba55beb1f8dc3d"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P04_PARTIDOS_ADJACENCIAS.svg",
+      "bytes": 8411,
+      "sha256": "1d23b440ef5e08ef29b6f9c88d46c3b23834b294164d84f31c274060fe8566dc"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/pranchas/P04_PARTIDOS_ADJACENCIAS_mini.png",
+      "bytes": 11214,
+      "sha256": "430c6a4cbfcd41941c1bbd64210fd0fb1ac38f511edddff89cd756693ea59d09"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_circuitos.png",
+      "bytes": 47710,
+      "sha256": "b8825ada6970b8c86f414614377fb598b9478216ca3fcbf5683ad2c5e0d10d24"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_fontes.png",
+      "bytes": 87438,
+      "sha256": "7f5e724b90515ae40cafadc6dee35e2f8b3fcabab181006935f9a4028332dd4c"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_pdf_1.png",
+      "bytes": 75000,
+      "sha256": "f1c2f54fef1a6797874b0428d2e093f578054c169dc62948e91a931c89f4bad8"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_pdf_10.png",
+      "bytes": 276591,
+      "sha256": "d05029fcb335609e23a65e2e728a048a2a6c55560e3dbd390c59836ad0fcea26"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_pdf_9.png",
+      "bytes": 272641,
+      "sha256": "5c6eb532ed13d54addb8760d9d3179d6cf7507248531e5b753507b07de8f0c07"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/previa_pendencias.png",
+      "bytes": 52839,
+      "sha256": "b0569352fe22f61cf321adb043cd59140d973f2520972843833bc29a60e752bf"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/programa_geometria_v04.json",
+      "bytes": 532305,
+      "sha256": "0b735bc8881caf1f261d710a6f382d3b4e141fc8f8ebeddfa1e32f5ee9917e5d"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/ajustar_aparencia_v04.rb",
+      "bytes": 1657,
+      "sha256": "71c0718cf42088306b7583f1143c817d35690d93f76f188d28ca39ddd8e32029"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/alinhamento_admin_final.rb",
+      "bytes": 1509,
+      "sha256": "e5c352e8994fd2b671cb303cc80fba4ea72d1683604b35b8dec99e7ca338dfa7"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/corrigir_esperas.rb",
+      "bytes": 9240,
+      "sha256": "80a158ea2775437e7f8024e32be149efd910c5e51101e3b242d98ec8c2898831"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/eletrica_v04.rb",
+      "bytes": 2850,
+      "sha256": "10070ae22c64f6b6dd3fb784c2bda60b4daa9e5763df86b539e01e27ce86fc0c"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/fechar_entrega_v04.py",
+      "bytes": 14709,
+      "sha256": "58e0c4c096feb49f48a2316b7391cc3c2b0f7578b3c882c8326a3281737d66a5"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/finalizar_layout_v04.rb",
+      "bytes": 2269,
+      "sha256": "7a498cf26d314a7411a823d4d38fa32465d2f3976fd11dcd399d62f7f2993de4"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/finalizar_postos_v04.rb",
+      "bytes": 1416,
+      "sha256": "c1cf7aa481c0c2daf25a104a238727145e804664eec1d1e39497b5c563ded7c7"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/gerar_layout_esperas.py",
+      "bytes": 9895,
+      "sha256": "04a3c5ae9a6326e73cb50ba4751514c0a52c63b3c18ce4ec435d4dcf3998ff13"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/gerar_mobiliario_v04.py",
+      "bytes": 8896,
+      "sha256": "53643835253d8c0c0e280831abc8713612ddc4401aee6977c844af3a37e2d2a9"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/gerar_postos_consulta.py",
+      "bytes": 8402,
+      "sha256": "3d93a5f1e36093270fc84edddc1b311ac569499e9bdb9beef3017aad56ac7f01"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/integrar_v04.rb",
+      "bytes": 3992,
+      "sha256": "45925e52954579c88b46735845c55673f23e978c474a5dea129ae3282b112684"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/mobiliario_v04.rb",
+      "bytes": 8130,
+      "sha256": "245641a8257f888fe345ddae1d18c08a9e07ed5118d67b1fa82af0cbb4ff521d"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/postos_consulta.rb",
+      "bytes": 6537,
+      "sha256": "95d7642ff8fcec45ed7a219e287053fab9dbe01bd945e212b8ddb14bc9817e30"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/pranchas_v04.py",
+      "bytes": 14935,
+      "sha256": "35de764d9cffc59d23420e22a95da3d2947e74bb0bc620035cbb7a8d3f9d7325"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/scripts/preparar_pranchas.py",
+      "bytes": 2809,
+      "sha256": "058a1465251fe0ab44f25cb4c90db0cb01c8c648da3e7d0bedef4501594d4027"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/verificacao_formulas.json",
+      "bytes": 164,
+      "sha256": "0687ac020a68857562ee45cdfc2adcce2184191a523387c760447140b8935b5f"
+    },
+    {
+      "arquivo": "SAIDA_REVISAO_AULAS_8_A_10/verificacao_reabertura.json",
+      "bytes": 324,
+      "sha256": "466b5d292f03687eca12503aafb79724305710930cc0c44fd2a97a3acb4e912d"
+    },
+    {
+      "arquivo": "ene_open_newer_version_v1.0.8.rbz",
+      "bytes": 2819,
+      "sha256": "ae62d4a8006e5de0a100dd6f36afffa3b5536dd9c2f07b6b1663e0f294486d05"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/AULA 1_aprsentacao_do_curso_CV_2026_N.pdf",
+      "bytes": 2379863,
+      "sha256": "24b2f05710648d4874e2ee798a3a8831f40495001bd0ce440e02a76f39b6f457"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/AULA1_2_Introducao_RDC_50_CV_2026.pdf",
+      "bytes": 1596484,
+      "sha256": "28e226e132afa8be171b4c7554f71426472e80a4eb3bc9728bbde0e7769970b2"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula3_1_Arquitetura_hospitalar_3Q_2026_v01.pdf",
+      "bytes": 1935843,
+      "sha256": "c0b23226dd70d68621d62c0878220b09271100c054ad98a418d1665099067e56"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula4_Distribuicao_Espacial_3Q_2026_v01b.pdf",
+      "bytes": 1552278,
+      "sha256": "08f3aebfb8b7daf73285a245ef7884dbd19d499bbdf8b509996822f342ea6081"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula7_1_Introducao_Circuitos_eletricos_3Q_2026_v03.pdf",
+      "bytes": 4160048,
+      "sha256": "eac113e3c95584edfe14a0fd44d62c679500ef988f87d6cd26ea4fa3508025e2"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula_09_IT_medico_3Q_2026.pdf",
+      "bytes": 3409115,
+      "sha256": "08b544469e84471d636acf311b77fd78bc84e10e5fb749d0b3d0a12e8917c33c"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula_10_Dimensionamento_Condutores_3Q_2026.pdf",
+      "bytes": 3981877,
+      "sha256": "bf7ac0226023102a8f0b5decaa8ca6a4632b8ce9a1424ab27b8ff8eef8aa4954"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula_5_Custos_geometria_projeto_hospitalar.pdf",
+      "bytes": 666770,
+      "sha256": "ae7868ed5efd0429bbf18f4d34e4b37737d19911648e87515853f04e2f369932"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula_6_Custos_Decisoes_Arquitetonicas_v01.pdf",
+      "bytes": 1824866,
+      "sha256": "f032c734b5182bfe6e44cf0330be0a19488e52ae795b7dead7388bbd8f373dcd"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/Aula_8_Seguranca_eletrica_ambientes_saude.pdf",
+      "bytes": 648265,
+      "sha256": "6f73a7ff427b2aa414949f5253b826e7dfaa1acbc2a0fde9fbfdae12602850f8"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Aulas/CRONOGRAMA Q3_2026.pdf",
+      "bytes": 299293,
+      "sha256": "2e26f0055dfe26739eae947f3fbc1dbb2fa0c9183d562fe5c38ed2eb8751d82e"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Estabelecimentos CNES.pdf",
+      "bytes": 702318,
+      "sha256": "79978778c0b4223df407f27170fd9ac4b0b974de55385073e76dcd60bbcee6ef"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Matriz de Adjacência + Equipo. e Consumo.xlsx",
+      "bytes": 11566,
+      "sha256": "3ea53ef4ffbbdb45c74b82840c0f5e937b83319ed0e1e3a9b809521509e02d06"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Planta UPA Bauru.pdf",
+      "bytes": 583029,
+      "sha256": "a9e7099a5541fd9f3c2d4b715b59ff00722e241f88d8240f233d0700a38ad9ac"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Quadro de Cargas.png",
+      "bytes": 236570,
+      "sha256": "9ac10c4b6cf141f47d15fa74fb54f5afff8103fc368b076b2cc3b82b4264087f"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/RDC_50.pdf",
+      "bytes": 958037,
+      "sha256": "ef65f1b419a25703b9ed02da91cfc4f2ed644a7fed64cbdaf22a675bf10cb8e3"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Setorização Estratégica.docx",
+      "bytes": 1292735,
+      "sha256": "725faa742621c9ecdc4ab70f06301a3cfeedab07063f85c64f757abd5411823b"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/TABELA DE INSTALAÇÕES ELETRICAS.xlsx",
+      "bytes": 128599,
+      "sha256": "6bd12390d8c55f938b5016d1b55dfb5ff57897079ebe4e9808d17694881e9c6e"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/Template Projeto EAS RDC50.docx",
+      "bytes": 32618,
+      "sha256": "8902508f0f62f51ad156efe2b7e97b0002a7bf399ddce1378ab3ea1569778256"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/MS_UBS1_PE_AQ 02.12_R01 PLANTA DE LAYOUT.pdf",
+      "bytes": 3397665,
+      "sha256": "c284cb673215a6667af2b1509438f0613df9b91a6e04d16169fe7405f9fd291f"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/MS_UBS1_PE_AQ 03.12_R01 PLANTA TECNICA.pdf",
+      "bytes": 3488928,
+      "sha256": "ce381d24376e12093b01980d97edce936eed8dc696d821dd9d3c43203a6ab076"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/MS_UBS1_PE_AQ 06.12_R01 CORTES.pdf",
+      "bytes": 735444,
+      "sha256": "253b7dc28e00bee9de1c3525297f6c7cbd29daafd80512be6bf62e87b182eb6d"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/MS_UBS1_PE_AQ 07.12_R01 FACHADAS.pdf",
+      "bytes": 1658790,
+      "sha256": "0beb74035450cdd187befcdcce9e256e2b0b6ea94f688224249cf865c762ba0f"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/MS_UBS1_PE_AQ_01.12_R00_IMPLANTACAO_E_COBERTURA.pdf",
+      "bytes": 2833905,
+      "sha256": "1860232a3fbf6a3ab7ebad3d1934ed8cfab40ce865fab625edc4195409ade303"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UBS Porte I/RELATÓRIO_TÉCNICO_UBS_TIPO I-REV_ TMA_00.pdf",
+      "bytes": 1298901,
+      "sha256": "b457e8b651bda8f7ecdcd495af5959f867353a59f4ef5ec13820d63e0b74a10a"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UPA_24H/PROGRAMA ARQUITETÔNICO MÍNIMO UPA 24 H VERSÃO 3.0_2021.pdf",
+      "bytes": 1555744,
+      "sha256": "3f020f3c25d6f0c0428ddf55f1e1b37be59e2f11b9d8158ced65d232ff0b7912"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UPA_24H/layout_UPA.pdf",
+      "bytes": 1220558,
+      "sha256": "ba8a7b29dcab1c2c7fb3f45fa317e4a0f6a0dcf7f4a6bdacfe84046dd4c9dace"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/UPA_24H/programa-arquitetonico-upa.pdf",
+      "bytes": 1069883,
+      "sha256": "e946fabbed4e7284f522f5cb79d82a0c0e1e14c9b074850f6eb09ef22763d724"
+    },
+    {
+      "arquivo": "🏥 Instalações Hospitalares/🔗links.docx",
+      "bytes": 2304358,
+      "sha256": "241f565d379047ae54e9f80a1d0480224e5a430abb0f91bb474b6ac56fe49e9a"
+    }
+  ]
+}

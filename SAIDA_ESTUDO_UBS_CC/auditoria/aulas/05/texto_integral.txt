@@ -1,0 +1,614 @@
+
+===== PAGINA 1 =====
+ENGENHARIA BIOMÉDICA
+Instalações elétricas
+hospitalares
+Aplicações à Engenharia Biomédica
+01
+Instalações Hospitalares · Engenharia Biomédica
+Prof. Tiago Ribeiro de Oliveira
+Aula 7 · 3Q / 2026
+
+===== PAGINA 2 =====
+Motivação
+02
+Trabalhador morre após acidente com rede 
+elétrica em hospital de Santa Maria (28/03/2026)
+17/08/2026
+04/02/2026
+
+===== PAGINA 3 =====
+Motivação
+03
+23/04/2026
+30/01/2026
+InCor - curto-circuito em um dos geradores
+Um princípio de incêndio registrado no quadro 
+elétrico do Hospital Regional Dr. Mário Dourado 
+Sobrinho, em Irecê.
+
+===== PAGINA 4 =====
+Introdução – Efeito Joule
+𝑅= 𝜌𝐿
+𝐴
+Resistência depende da geometria do condutor (espessura e comprimento) e do material de 
+que ele é feito.
+ρ = Resistividade do condutor..
+L = Comprimento do Condutor.
+A = A é a área de sua secção reta.
+http://www.geocities.ws/saladefisica8/eletrodinamica/efeitos.html
+O Efeito Joule consiste na dissipação de energia elétrica sob forma de energia térmica em 
+um condutor, no qual se estabelece uma corrente.
+𝑄= 𝐼2𝑅𝑡
+𝑃𝑑= 𝐼2𝑅
+(Watts)
+ou
+04
+
+===== PAGINA 5 =====
+Introdução – Exemplos Efeito Joule
+05
+
+===== PAGINA 6 =====
+Energia:
+Definições Iniciais
+Energia na Física está associado à capacidade de qualquer 
+corpo produzir trabalho, ação ou movimento.
+A energia elétrica é a capacidade de um sistema de cargas 
+elétricas de realizar trabalho.
+Energia Elétrica:
+Corrente Elétrica: 
+É o fluxo "ordenado" de partículas portadoras de carga elétrica.
+06
+
+===== PAGINA 7 =====
+Fonte: PRISMYAN (2006)
+INTRODUÇÃO
+Para que serve a potência ativa [W] ?
+Energia 
+mecânica
+Energia 
+Elétrica
+Energia 
+Térmica
+Energia 
+Luminosa
+07
+
+===== PAGINA 8 =====
+Fonte: PRISMYAN (2006)
+INTRODUÇÃO
+Para que serve a potência reativa [var] ?
+Energia 
+Elétrica
+Campo 
+Magnético
+Campo 
+Elétrico
+08
+
+===== PAGINA 9 =====
+Definições Iniciais
+Circuitos Elétricos: Constitui-se de um 
+circuito composto majoritariamente por 
+dispositivos elétricos. 
+Circuitos Eletrônicos: Constitui-se de um 
+circuito composto majoritariamente por 
+dispositivos eletrônicos.
+Dipositivos Elétricos = São todos os 
+componente em que a condução da 
+corrente elétrica não é feita pelo vácuo 
+nem através de semicondutores.
+Dipositivos Eletrônicos = São todos os 
+componente em que a condução da 
+corrente elétrica é feita pelo vácuo ou em 
+semicondutores.
+09
+
+===== PAGINA 10 =====
+Tensão elétrica
+Tensão é a diferença de potencial 
+entre dois pontos.
+Símbolo: V. Unidade: volt (V).
+A tensão de alimentação precisa ser 
+compatível com o equipamento.
+10
+
+===== PAGINA 11 =====
+Corrente elétrica
+Corrente é a taxa de passagem de 
+carga elétrica.
+Símbolo: I. Unidade: ampere (A).
+Em um circuito fechado, a fonte e a 
+carga determinam a corrente.
+11
+
+===== PAGINA 12 =====
+Resistência elétrica
+Resistência expressa oposição à 
+passagem de corrente.
+Símbolo: R. Unidade: ohm (Ω).
+Um resistor transforma energia elétrica 
+em calor.
+12
+
+===== PAGINA 13 =====
+Definições Iniciais
+Circuito de Corrente Contínua 
+(CC):
+Circuito de Corrente Alternada 
+(CA):
+https://www.youtube.com/watch?v=vN9aR2wKv0U
+https://www.youtube.com/watch?v=_61mqHOsMtw
+Possui o fluxo ordenado 
+de elétrons sempre em uma direção.
+Possui fluxo Bidirecional de elétrons.
+13
+
+===== PAGINA 14 =====
+Introdução - AC x DC
+A Guerra das Correntes (ou Batalha das Correntes) foi uma disputa entre George 
+Westinghouse e Thomas Edison que ocorreu nas duas últimas décadas do século XIX. Os 
+dois tornaram-se adversários devido à campanha publicitária de Edison pela utilização da 
+corrente contínua para distribuição de eletricidade, em contraposição à corrente alternada, 
+defendida por Westinghouse e Nikola Tesla.
+➢Todo o sistema operava à mesma tensão.
+➢Usinas geradoras tinham que se localizar 
+dentro de 2 km dos centros de consumo.
+➢Não podia ser facilmente alterada para 
+uma tensão menor ou maior.
+DC
+➢Permite utilização de transformadores.
+➢Usinas geradoras podem estar 
+localizadas distantes do ponto de 
+consumo.
+AC
+14
+
+===== PAGINA 15 =====
+Sistemas de Corrente Contínua
+Transistores
+TI
+15
+
+===== PAGINA 16 =====
+Circuito fechado
+Modelo didático de baixa tensão
+16
+
+===== PAGINA 17 =====
+Circuito aberto
+Chave aberta
+Modelo didático de baixa tensão
+17
+
+===== PAGINA 18 =====
+Desenho esquemático do quadro de distribuição
+18
+
+===== PAGINA 19 =====
+Lei de Ohm
+V = R × I
+Para um resistor de 6 Ω alimentado com 
+12 V:
+I = V / R = 12 / 6 = 2 A
+A relação vale para o modelo ôhmico.
+19
+
+===== PAGINA 20 =====
+Introdução – Sistema de Transmissão Energia Elétrica
+20
+
+===== PAGINA 21 =====
+Introdução – Sistema de Transmissão Energia Elétrica
+21
+
+===== PAGINA 22 =====
+PARTE II
+Segurança elétrica
+no ambiente hospitalar
+Proteção do paciente e continuidade de energia
+22
+
+===== PAGINA 23 =====
+Sistema de Distribuição de Energia Elétrica 
+13.8 KV
+110/220 V
+Circuito AT
+Circuito BT
+BT = 1.000 V em corrente alternada, com frequências inferiores a 400 Hz, ou a 1.500 V em 
+corrente contínua.
+23
+
+===== PAGINA 24 =====
+Responsabilidades na interface hospitalar
+24
+Engenharia elétrica
+Projeto e coordenação das proteções.
+Distribuição, aterramento e fontes de 
+segurança.
+Engenharia biomédica
+Requisitos dos equipamentos e 
+impacto clínico da falha.
+Aceitação, ensaios e gestão do parque.
+A assistência define o uso clínico. A atuação técnica respeita as atribuições profissionais.
+
+===== PAGINA 25 =====
+Introdução – Sistema de Transmissão Energia Elétrica
+25
+
+===== PAGINA 26 =====
+Sistema de Distribuição de Energia Elétrica 
+Subestação de transformação
+26
+
+===== PAGINA 27 =====
+Introdução – Transformadores Monofásicos
+Lei de Ampère-Maxwell
+Lei da Indução ou Lei de 
+Faraday
+𝐵= 𝜇𝑁
+𝐿𝐼
+µ = permeabilidade magnética do 
+meio
+N = número de espirias
+𝑉= −𝑁𝑑𝜙
+𝑑𝑡
+27
+
+===== PAGINA 28 =====
+Introdução – Transformadores Monofásicos
+https://www.youtube.com/watch?v=nLxfWdGCiuY
+28
+
+===== PAGINA 29 =====
+Sistema de Fornecimento
+Ligação Triângulo
+Ligação Estrela
+29
+
+===== PAGINA 30 =====
+https://www.youtube.com/watch?v=tiKH48EMgKE
+Geradores de Energia Sincrono
+Pólos Salientes
+Baixa velocidade – 50 a 300 rpm
+Estator
+Rotor
+30
+
+===== PAGINA 31 =====
+Sistema de Geração de Energia
+Estator
+Itaipu
+Rotor
+31
+
+===== PAGINA 32 =====
+Caracterísitcas ditada pela frequência de rotação e pelo número de polos.
+Sistema de Geração de Energia
+32
+
+===== PAGINA 33 =====
+Tensão de linha e tensão de fase
+Ligação estrela (Y) equilibrada, com tensões senoidais
+Tensão de linha (VL)
+Entre duas fases: A–B, B–C ou C–A.
+Tensão de fase (Vf)
+Em cada enrolamento. Na estrela:
+entre fase e neutro, como A–N.
+𝑉𝑓= 𝑉𝐿
+3
+Tensão de linha (V)
+220
+380
+440
+208
+Tensão de fase ≈ (V)
+127
+219
+254
+120
+Vₗ e Vf: valores eficazes (RMS). O índice “pico” indica o valor máximo da senoide.
+A relação √3 vale para estrela equilibrada. Em triângulo (Δ), Vₗ = Vf.
+𝑉𝑓,𝑝𝑖𝑐𝑜=
+2 · 𝑉𝑓
+𝑉𝐿,𝑝𝑖𝑐𝑜=
+2 · 𝑉𝐿=
+3 · 𝑉𝑓,𝑝𝑖𝑐𝑜
+33
+
+===== PAGINA 34 =====
+Fase, neutro e proteção
+Condutor
+Função introdutória
+Fase
+Condutor ativo da alimentação
+Neutro (N)
+Pode conduzir corrente de funcionamento
+Proteção (PE)
+Conecta massas ao sistema de proteção
+Atenção
+O neutro pode apresentar tensão perigosa
+34
+Ilustração conceitual
+
+===== PAGINA 35 =====
+Caminho da energia no hospital
+Entrada de
+energia
+Quadro de
+distribuição
+Circuito
+identificado
+Tomada ou
+ponto de uso
+Equipamento
+hospitalar
+Esquema funcional simplificado
+35
+01
+02
+03
+04
+05
+
+===== PAGINA 36 =====
+A decisão elétrica começa no procedimento
+36
+O mesmo ambiente pode exigir outra 
+instalação quando o uso clínico muda.
+Procedimento previsto
+Partes aplicadas ao paciente
+Consequência da interrupção
+A classificação depende do uso previsto e da avaliação conjunta com a equipe assistencial.
+
+===== PAGINA 37 =====
+Mapa normativo brasileiro
+37
+Referência
+Objeto principal
+ABNT NBR 5410 + NBR 13534
+Instalações de baixa tensão e requisitos de locais médicos
+RDC 50/2002 e alterações
+Planejamento e avaliação de projetos físicos de saúde
+NR-10
+Segurança dos trabalhadores em serviços com eletricidade
+Série ABNT NBR IEC 60601
+Segurança e desempenho de equipamentos eletromédicos
+ABNT NBR IEC 62353
+Ensaios recorrentes e após reparo de equipamentos
+Consultar os textos oficiais vigentes. Requisitos da instalação e do equipamento têm escopos diferentes.
+
+===== PAGINA 38 =====
+Corrente, trajeto e condição do paciente
+38
+Contato pela superfície
+O risco depende da corrente, do tempo 
+de contato e do trajeto pelo corpo.
+A pele e as condições de contato 
+influenciam a impedância.
+Conexão invasiva
+Procedimentos podem reduzir a 
+proteção natural da pele.
+O paciente pode não conseguir se 
+afastar do contato elétrico.
+Uma corrente pequena na escala da instalação pode ser relevante na interface com o paciente.
+
+===== PAGINA 39 =====
+Choque elétrico no ambiente assistencial
+Choque ocorre quando corrente atravessa 
+o corpo.
+O risco depende do caminho, do tempo e 
+das condições de contato.
+Um paciente pode ter conexões invasivas e 
+menor capacidade de reação.
+Cabos danificados, umidade e falhas de 
+isolamento exigem atenção.
+39
+
+===== PAGINA 40 =====
+Corrente contínua e alternada
+Aspecto
+Contínua (CC)
+Alternada (CA)
+Sentido
+Mantém a polaridade
+Inverte periodicamente
+Exemplo
+Bateria
+Rede elétrica
+No equipamento
+Circuitos e baterias
+Entrada pela rede
+Dado importante
+Tensão e polaridade
+Tensão e frequência
+40
+
+===== PAGINA 41 =====
+Sistemas de Corrente Contínua
+Circuitos Retificadores
+41
+
+===== PAGINA 42 =====
+Equipamentos em paralelo
+Cada ramo recebe 12 V. Corrente total: 3 A.
+42
+Itotal = I₁ + I₂ = 1 A + 2 A = 3 A
+
+===== PAGINA 43 =====
+Potência elétrica
+Potência é a taxa de transformação de 
+energia. Unidade: watt (W).
+Em CC: 𝑃= 𝑉× 𝐼.
+Exemplo: 12 V × 2 A = 24 W.
+Maior potência pode exigir maior 
+corrente na mesma tensão.
+43
+
+===== PAGINA 44 =====
+Potência e energia
+Potência indica a taxa de consumo. 
+Energia inclui o tempo de uso.
+𝐸= 𝑃× 𝑡
+600 W × 2 h = 1.200 Wh = 1,2 kWh
+Para planejar autonomia, também 
+precisamos conhecer o tempo 
+necessário.
+44
+No-Break
+
+===== PAGINA 45 =====
+Leitura de uma placa de alimentação
+Campo fictício
+Como interpretar
+Entrada: 100–240 V~
+Faixa de tensão CA admitida
+50/60 Hz
+Frequências de alimentação admitidas
+Máximo: 150 VA
+Potência aparente máxima de entrada
+Documentação técnica
+Condições e acessórios permitidos
+EXEMPLO FICTÍCIO
+45
+
+===== PAGINA 46 =====
+Fator de Potência
+O fator de potência (FP) é a razão entre a potência ativa (P)
+e a potência aparente (S) de uma carga em corrente alternada.
+𝐹𝑃= 𝑃/ 𝑆
+𝑆= 𝑉𝑟𝑚𝑠· 𝐼𝑟𝑚𝑠
+Para tensão e corrente senoidais
+𝑃= 𝑉𝑟𝑚𝑠· 𝐼𝑟𝑚𝑠· 𝑐𝑜𝑠𝜑
+𝐹𝑃= 𝑐𝑜𝑠𝜑
+P: potência ativa (W)     S: potência aparente (VA)     FP: adimensional
+RMS: valor eficaz de tensão ou corrente     φ: defasagem entre tensão e corrente
+Com harmônicas, use FP = P/S. Em geral, FP ≠ cos φ.
+46
+
+===== PAGINA 47 =====
+Watt e volt-ampere
+Em CA monofásica: S = V × I. Unidade: VA.
+Potência ativa: P = S × FP. Unidade: W.
+FP é o fator de potência.
+Exemplo: 220 V × 2 A = 440 VA.
+Se FP = 0,8, então P = 352 W.
+44–48 min
+47
+Potência aparente: 440 VA
+Potência ativa: 352 W
+Exemplo ilustrativo com FP = 0,8
+
+===== PAGINA 48 =====
+Exercício 1: carga de uma bancada simulada
+48
+Carga fictícia
+Quantidade
+Potência por unidade
+Monitor
+2
+80 W
+Bomba de 
+infusão
+4
+30 W
+Ventilador
+1
+200 W
+220 V monofásico, FP agregado = 0,80 e reserva de potência = 25%. Calcule P, S, I e S com reserva.
+
+===== PAGINA 49 =====
+Solução: 0,75 kVA com a reserva proposta
+49
+P = 480 W      S = 600 VA
+P = 2 × 80 + 4 × 30 + 200 = 480 W
+S = P / FP = 480 / 0,80 = 600 VA
+Corrente de regime
+I = S / V = 600 / 220 = 2,73 A
+Reserva didática
+Sreserva = 600 × 1,25 = 750 VA
+Limite da conclusão
+0,75 kVA é estimativa, não seleção final de UPS.
+Ainda faltam transitórios, potência ativa nominal, autonomia, condutores e coordenação das proteções.
+
+===== PAGINA 50 =====
+Autonomia: energia disponível e perdas
+50
+𝑡 ≈
+𝐸útil  ×  𝜂
+𝑃
+Exemplo fictício: Eútil = 600 Wh, η = 0,90 e P = 480 W.
+t ≈ 600 × 0,90 / 480 = 1,125 h ≈ 68 min
+Eútil
+Energia DC utilizável nas condições consideradas.
+η
+Eficiência da conversão até a carga.
+Aplicação real
+Validar curva do fabricante, temperatura e envelhecimento.
+Wh mede energia. W mede potência. A conta simplificada não garante a autonomia de uma UPS real.
+
+===== PAGINA 51 =====
+Exercício 2: carga e autonomia de uma bancada
+51
+Carga fictícia
+Quantidade
+Potência por unidade
+Monitor
+3
+100 W
+Bomba de 
+infusão
+6
+25 W
+Ventilador
+1
+270 W
+220 V monofásico. FP agregado = 0,90. Reserva de potência = 30%.
+Eútil = 800 Wh e η = 0,90. Autonomia desejada: 45 min.
+Calcule P, S, I e S com reserva. A energia atende à autonomia desejada?
+
+===== PAGINA 52 =====
+Solução 2: 1,04 kVA com a reserva proposta
+52
+P = 720 W      S = 800 VA
+P = 3 × 100 + 6 × 25 + 270 = 720 W
+S = P / FP = 720 / 0,90 = 800 VA
+Corrente de regime
+I = S / V = 800 / 220 ≈ 3,64 A
+Reserva didática
+Sreserva = 800 × 1,30 = 1.040 VA
+Limite da conclusão
+1,04 kVA é estimativa, não seleção final de UPS.
+Com reserva: P = 936 W. Verificar transitórios, autonomia, condutores e coordenação das proteções.
+
+===== PAGINA 53 =====
+Autonomia do exercício 2: cerca de 60 min
+53
+𝑡 ≈
+𝐸útil  ×  𝜂
+𝑃
+Dados fictícios: Eútil = 800 Wh, η = 0,90 e P = 720 W.
+t ≈ 800 × 0,90 / 720 = 1 h = 60 min
+Meta de 45 min
+60 min > 45 min: atende no modelo simplificado.
+Carga com reserva
+Se a carga subir a 936 W, t ≈ 46 min no modelo.
+Aplicação real
+Validar curva do fabricante, temperatura e envelhecimento.
+A reserva de potência não aumenta a energia da bateria. A estimativa não garante a autonomia real.
+
+===== PAGINA 54 =====
+Referências e limites de aplicação
+54
+Brasil
+ABNT NBR 5410 e NBR 13534
+Anvisa RDC 50/2002 e alterações
+NR-10, redação aplicável à data
+Complementares
+IEC 60364-7-710:2021
+Série ABNT NBR IEC 60601 e IEC 
+62353
+IET e documentação técnica Bender
+Fontes completas nas notas. Acesso em 07/10/2026. Consultar as normas integrais antes de aplicar requisitos em 
+projeto.

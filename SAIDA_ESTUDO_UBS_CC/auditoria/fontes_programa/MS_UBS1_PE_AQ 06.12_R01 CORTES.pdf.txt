@@ -1,0 +1,278 @@
+
+=== PÁGINA 1 ===
+GSPublisherVersion 6.0.99.95
+DIREITOS AUTORAIS RESERVADOR CONFORME LEGISLAÇÃO NACIONAL E INTERNACIONAL
+FOLHA A1 ESTEND.
+97,10 x 59,40
+PROPRIETÁRIO
+MINISTÉRIO DA SAÚDE
+ESCALA
+INDICADA
+UNIDADE
+METROS
+DATA
+03/09/2024
+DESCRIÇÃO DA ETAPA
+PROJETO EXECUTIVO
+TÍTULO DO PROJETO
+UNIDADE BÁSICA DE SAÚDE - PORTE 1
+SECRETARIA DE ATENÇÃO PRIMÁRIA À SAÚDE
+REVISÃO
+ R01
+Secretaria de Atenção Primária à Saúde
+Esplanada dos Ministérios Bloco G Edifício Sede - Ministério da Saúde
+CEP 70. 058-900 - Brasília- DF
+TÍTULO DA PRANCHA
+CORTES
+ENDEREÇO
+00.394.544/0108-14
+CNPJ
+NOME: PRANCHA - ARQUIVO
+MS_UBS1_PE_AQ 06.12_R01
+2,85
+0,01
+0,49
+0,15
+1,20
+2,85
+0,01
+0,49
+0,15
+1,20
+4,50
+0,60
+5,12
+4,70
+3,35
+0,15
+0,87
+0,33
+3,50
++0,15
++0,13
++0,13
++0,13
++0,15
++0,13
++3,65
++3,65
+PA90a
+PAD200a-A
+JC250a-A
+FORRO DE GESSO
+ACARTONADO
+CALHA 1
+Rufo
+CUMEEIRA EM
+TERMOACÚSTICA
+CALHA 2
+Sala de Práticas Coletivas
+Sala de atendimento individuaizado/
+Acolhimento
+FORRO DE GESSO
+ACARTONADO
+Recepção
+FORRO DE GESSO
+ACARTONADO
+Resíduos
+Contaminado
+(Grupos A e E)
+1,20
+3,37
+0,15
+2,85
+1,20
+0,01
+0,49
+0,15
+3,52
+1,00
+0,60
+1,20
+2,85
+0,01
+0,49
+0,15
+0,15
+4,52
+0,60
+2,70
+0,15
+3,35
+0,15
++0,15
++0,13
++0,15
++3,65
++0,15
++0,13
++3,65
+4,72
+2,50
+3,35
+0,15
+2,85
+1,20
+0,01
+0,49
+0,15
+2,85
+0,01
+0,49
++0,15
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+PC80b
+PA90a
+PA80a
+Espera
+Farmácia - Dispensação
+externa
+Farmácia - Armazenamento
+Educação em
+Saúde Bucal
+(Escovário)
+Consultório
+Odontológico
+Sala de Recepção
+e Limpeza (suja)
+Sala de Preparo e
+Esterilização
+(Limpa)
+Banh. Func. Mac.
+Almoxarifado
+Recepção
+PA80a
+TELHA DE
+FIBROCIMENTO
++0,15
++0,15
++0,15
++0,15
++0,13
++3,65
+0,15
+1,20
+3,90
+3,35
+0,15
+1,20
+2,85
+0,01
+0,49
+0,15
+1,20
+2,85
+0,01
+2,85
+0,01
+0,49
+4,72
+0,52
+4,00
++3,65
+PA90a
+PC90a
+PA90a
+Consultório Indiferenciado
+Consultório
+Diferenciado
+(Ginecologia)
+Acessível
+Consultório e Multi/Sala
+Lilás
+Sanitário PCD
+Masc.
+Farmácia -
+Armazenamento
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+TELHA DE
+FIBROCIMENTO
+CUMEEIRA EM
+TERMOACÚSTICA
+TELHA DE
+FIBROCIMENTO
+CALHA 3
+TELHA EM
+POLICARBONATO
+TRANSPARENTE
+Sanit. PCD Cons.
+Diferenciado
+2,58
+3,37
+0,15
+1,20
+0,40
+5,12
+4,70
+2,85
+0,01
+0,49
+0,15
+1,20
+2,85
+0,01
+0,49
+0,15
+1,20
+4,70
+4,52
+0,60
+4,51
+5,12
+2,85
+0,01
+0,49
+0,15
++0,15
++0,15
++0,13
++0,15
++0,15
++0,13
++0,13
++3,65
+PA90c
+PC80a
+JC250b-A
+JC220b-A
+TELHA DE
+FIBROCIMENTO
+Rufo
+CALHA 4
+CALHA 5
+TELHA DE
+FIBROCIMENTO
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+FORRO DE GESSO
+ACARTONADO
+Sala de Medicação,
+Reidratação e Coleta
+de Exames
+Consultório
+Diferenciado
+(Ginecologia)
+Acessível
+Sala de Amamentação
+A Corte AA
+Escala:1:50
+B Corte BB
+Escala:1:50
+C Corte CC
+Escala:1:50
+D Corte DD
+Escala:1:50

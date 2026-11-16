@@ -1,0 +1,854 @@
+
+===== PAGINA 1 =====
+ESZB031-17 - INSTALAÇÕES HOSPITALARES
+(Curso: Engenharia Biomédica)
+Prof. Tiago Ribeiro de Oliveira
+Aula 10 – Dimensionamento dos Condutores 
+3o Quad.- 2016
+1
+
+===== PAGINA 2 =====
+2
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS
+COMPONENTES DE UM CIRCUITO
+Fonte: Baseado em  PRISMYAN (2006); NISKIER e MACINTYRE (2008), NERY e KANASHIRO (2014)
+a)
+Pontos de Tomadas (TUG´s e TUE´s) e Pontos de Iluminação
+b)
+Condutores
+c)
+Circuito terminal
+d)
+Dispositivos de Proteção
+e)
+Quadro de Distribuição
+
+===== PAGINA 3 =====
+3
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Fonte: Baseado em  PRISMYAN (2006); NISKIER e MACINTYRE (2008), NERY e 
+KANASHIRO (2014)
+c) Circuito terminal
+É o conjunto formado pelas cargas que são alimentadas pelos mesmos condutores, e que por sua 
+vez, são protegidos pelo mesmo dispositivo de proteção. O dispositivo de proteção pode ser 
+fusível ou disjuntor.
+Por que dividir a instalação em vários circuitos????
+Limitar as consequências de uma falha na 
+instalação, para que a proteção mantenha 
+desenergizada somente as cargas do 
+circuito defeituoso.
+Facilitar as verificações: ensaios e 
+manutenções.
+Evitar os perigos que possam resultar da 
+falta de energia em toda a instalação.
+Assegurar equilíbrio entre os valores das 
+correntes nos condutores de alimentação 
+dos quadros de distribuição, e portanto, no 
+seu dimensionamento.
+É possível dimensionar:
+Condutores com menor seção nominal
+Dispositivos de proteção com menor capacidade nominal.
+
+===== PAGINA 4 =====
+4
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Fonte: PRISMYAN (2006)
+Figura 1 – Exemplo de Circuitos Terminais
+
+===== PAGINA 5 =====
+5
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Fonte: PRISMYAN (2006)
+e) Quadro de Distribuição (QD)
+É o centro de distribuição de toda a instalação elétrica de uma residência.
+Ele é o centro de distribuição, pois: 
+recebe os fios que vêm do medidor.
+No quadro de distribuição que se encontram 
+os dispositivos de proteção e é deles que 
+partem os circuitos terminais que vão 
+alimentar diretamente as lâmpadas, tomadas 
+e aparelhos elétricos.
+As partes componentes de um quadro de distribuição são:
+1
+Disjuntor Geral
+2
+Disjuntores dos Circuitos 
+Terminais
+3
+Barramento de Proteção
+4
+Barramento de Interligação 
+das Fases
+5
+Barramento de Neutro
+6
+Estrutura: Composta de caixa 
+metálica, chapa de montagem 
+dos componentes, isoladores, 
+tampa e sobretampa.
+
+===== PAGINA 6 =====
+Desenho esquemático do quadro de distribuição
+6
+
+===== PAGINA 7 =====
+7
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Fonte: PRISMYAN (2006)
+Figura 13 – Recomendações para localização do Quadro de Distribuição 
+Recomendação para Localização do Quadro de Distribuição
+local de fácil 
+acesso
+local visível e 
+seguro
+mais próximo do 
+medidor
+
+===== PAGINA 8 =====
+8
+▪
+Critérios Estabelecidos pela NBR 5410(2004)
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Prever circuitos de iluminação separados dos circuitos de tomadas de uso geral (TUG’s).
+Prever circuitos independentes, exclusivo para cada 
+equipamento com corrente nominal superior a 10 A.
+Exemplo
+equipamentos ligados em 127V com 
+potências acima de 1270 VA (127 x 10 
+A) devem ter um circuito exclusivo para 
+si.
+Considerar as dificuldades de execução e instalação do 
+projeto.
+Se os circuitos ficarem carregados, os fios adequados para 
+suas ligações irão resultar numa seção nominal (bitola) 
+muito grande, dificultando:
+1º) a instalação dos fios nos eletrodutos.
+2º) as ligações terminais (interruptores e 
+tomadas).
+
+===== PAGINA 9 =====
+9
+▪
+Restrições a serem atendidas em unidades residenciais:
+DISTRIBUIÇÃO DA CARGA ELÉTRICA EM CIRCUITOS 
+Circuitos independentes devem ser 
+previstos para os aparelhos de potência 
+=> a 1500 VA (aquecedores de água, 
+fogões e fornos elétricos, máquinas de 
+lavar, aparelhos de aquecimento etc.)
+As proteções dos circuitos de 
+aquecimento ou condicionamento de ar 
+de uma residência podem ser agrupadas 
+no quadro de distribuição da instalação 
+elétrica geral ou num quadro separado.
+Vários ar condicionados – proteção junto 
+ao aparelho, sendo permitida a 
+alimentação de mais de um aparelho 
+iguais em um só circuito.
+Cada circuito deve ter seu próprio 
+condutor neutro.
+Prescrições Mínimas:
+1 – residência (1 circuito para cada 60 m2
+ou fração). 
+2 – Lojas e escritórios (1 circuito para 
+cada 50 m2 ou fração)
+
+===== PAGINA 10 =====
+10
+MATERIAIS E DISPOSITIVOS UTILIZADOS EM INSTALAÇÕES 
+ELÉTRICAS DE BAIXA TENSÃO 
+Figura 2 – Representação Gráfica dos Condutores
+Figura 1 – Cores de Identificação dos Condutores
+Fonte: PIRELLI e ELEKTRO (2006)
+CONDUTORES
+De acordo com Prysmian (2006), o termo condutor elétrico é usado para designar um produto 
+destinado a transportar corrente (energia) elétrica, sendo que os fios e os cabos elétricos são os 
+tipos mais comuns de condutores. O cobre é o metal mais utilizado na fabricação de condutores 
+elétricos para instalações residenciais, comerciais e industriais.
+Um fio é um condutor sólido, maciço, provido de isolação, usado diretamente como condutor de 
+energia elétrica. Por sua vez, a palavra cabo é utilizada quando um conjunto de fios é reunido 
+para formar um condutor elétrico.
+
+===== PAGINA 11 =====
+11
+Fonte: SIL (2012), COTRIM (2009)
+CONDUTORES
+Figura 3 – Exemplo de Fio Sólido
+Não Propagam Chamas
+Tensão Nominal
+450/750 V
+Temperatura Máxima
+70oC
+Resistência a Impactos
+AG1 (Regular)
+Condutor
+cobre
+Resistência à água: AD1 e AD2
+AD1 – Probabilidade da presenças de água é remota
+AD2 – Possibilidade de gotejamento na vertical
+Tipo de isolação:
+Composto termoplástico polivinílico (PVC) tipo BWF 
+(Resistente à propagação de chamas). Nas seções nominais 
+até 10mm² a isolação é feita em Dupla Camada sendo que a 
+camada externa possui característica extra deslizante 
+facilitando a aplicação do produto em eletrodutos.
+Segundo o fabricante (SIL,2012), este cabo é recomendado para instalações em circuitos de força, luz, 
+comandos, sinalizações em construções residenciais, comerciais, industriais etc.
+Dever ser checado também os parâmetros elétricos do condutor.
+
+===== PAGINA 12 =====
+12
+Fonte: SIL (2012)
+CONDUTORES
+Tabela 1 – Descrição do Fio Sólido Encontrados no Mercado Para este Fabricante
+Rolos
+Encartelados
+
+===== PAGINA 13 =====
+13
+Fonte: SIL (2012), COTRIM (2009)
+CONDUTORES
+Figura 4 – Exemplo de Cabo Flexível
+Não Propagam Chamas
+Flexível
+Tensão Nominal
+450/750 V
+Temperatura Máxima
+70oC
+Resistência a Impactos
+AG1 (Regular)
+Condutor
+Cobre
+Resistência à água: AD1 e AD2
+AD1 – Probabilidade da presenças de água é remota
+AD2 – Possibilidade de gotejamento na vertical
+Tipo de isolação:
+Composto termoplástico polivinílico (PVC) tipo BWF 
+(Resistente à propagação de chamas). Nas seções nominais 
+até 10mm² a isolação é feita em Dupla Camada sendo que a 
+camada externa possui característica extra deslizante 
+facilitando a aplicação do produto em eletrodutos.
+Segundo o fabricante (SIL,2012), este cabo é recomendado para instalações em circuitos de força, luz, 
+comandos, sinalizações em construções residenciais, comerciais, industriais, etc.
+Dever ser checado também os parâmetros elétricos do condutor.
+
+===== PAGINA 14 =====
+14
+Fonte: SIL (2012)
+CONDUTORES
+Tabela 2 – Descrição do Cabo Flexível Encontrados no Mercado Para este Fabricante
+Rolos
+Encartelados
+Carretéis
+OBS.: 
+-
+Para bobinas, o comprimento depende de consulta prévia.
+-
+Os rolos possuem 100 metros.
+
+===== PAGINA 15 =====
+15
+Fonte: SIL (2012), COTRIM (2009)
+CONDUTORES
+Figura 5 – Exemplo de Cabo Rígido
+Não Propagam Chamas
+Tensão Nominal
+450/750 V
+Temperatura Máxima
+70oC
+Resistência a Impactos
+AG1 (Regular)
+Condutor
+cobre
+Resistência à água: AD1 e AD2
+AD1 – Probabilidade da presenças de água é remota
+AD2 – Possibilidade de gotejamento na vertical
+Tipo de isolação:
+Composto termoplástico polivinílico (PVC) tipo BWF 
+(Resistente à propagação de chamas). Nas seções nominais 
+até 10mm² a isolação é feita em Dupla Camada sendo que a 
+camada externa possui característica extra deslizante 
+facilitando a aplicação do produto em eletrodutos.
+Segundo o fabricante (SIL,2012), este cabo é recomendado para instalações em circuitos de força, luz, 
+comandos, sinalizações em construções residenciais, comerciais, industriais etc.
+Dever ser checado também os parâmetros elétricos do condutor.
+
+===== PAGINA 16 =====
+16
+Fonte: SIL (2012), COTRIM (2009)
+CONDUTORES
+Figura 6 – Exemplo de Cabo Flexível
+Não Propagam Chamas
+Flexível
+Tensão Nominal
+0,6/1 kV
+Temperatura Máxima
+70oC
+Resistência a Impactos
+AG2 (Moderada)
+Condutor
+cobre
+Resistência à água: AD1 e AD5
+AD1 – Probabilidade da presenças de água é remota
+AD5 – Possibilidade de jatos de água sob pressão, em 
+qualquer direção
+Tipo de isolação:
+Composto termoplástico polivinílico (PVC) atendendo a norma 
+NBR 6251
+Cobertura:
+Composto termoplástico polivinílico (PVC) atendendo a norma 
+NBR 6251
+Segundo o fabricante (SIL,2012), este cabo é recomendado para circuitos de alimentação e distribuição de energia 
+elétrica em prédios residenciais, comerciais, subestações transformadoras e em redes subterrâneas que exijam cabos 
+com maior flexibilidade. É destinado às instalações fixas, podendo ser instalado em bandejas, canaletas, eletrodutos ou 
+dutos subterrâneos, proporcionando, com as características de autoextinção do fogo, maior segurança.
+Dever ser checado também os parâmetros elétricos do condutor.
+
+===== PAGINA 17 =====
+17
+SIMBOLOGIA
+Tabela 3 – Quadros de distribuição
+
+===== PAGINA 18 =====
+18
+SIMBOLOGIA
+Tabela 4 – Interruptores
+
+===== PAGINA 19 =====
+19
+SIMBOLOGIA
+Tabela 5 – Luminárias, refletores, lâmpadas
+
+===== PAGINA 20 =====
+20
+SIMBOLOGIA
+Tabela 5 – Luminárias, refletores, lâmpadas (continuação)
+
+===== PAGINA 21 =====
+21
+SIMBOLOGIA
+Tabela 5 – Luminárias, refletores, lâmpadas (continuação)
+
+===== PAGINA 22 =====
+22
+INTERRUPTORES
+Interruptor é um dispositivo de manobra, com corpo termoplástico com furos para fixação, e 
+com uma tecla (alavanca) que fecha e abre o circuito elétrico. 
+Para instalações elétricas residenciais os interruptores mais comuns são de 5A – 250V.
+Isso equivale 
+comandar até
+550 W
+(em 110 V)
+ou
+635 W
+(em 127 V)
+ou
+1100 W
+(em 220 V)
+O interruptor NUNCA deve interromper o 
+condutor neutro.
+Devem ter sempre capacidade (A) para 
+suportar as correntes que transportam, por 
+tempo indeterminado.
+Tipos:
+a
+Interruptor de uma seção (simples) –possui dois bornes para ligação dos condutores. 
+b
+Interruptor de duas seções –quatro bornes de ligação dos condutores e duas teclas ou alavancas que fecham e 
+abrem os circuitos elétricos.
+c
+Interruptor paralelo (Three-Way) – apresenta três bornes para ligação dos condutores. 
+d
+Interruptor intermediário (Four-Way) – apresenta quatro bornes para ligação dos condutores. 
+e
+Interruptor bifásico – apresenta quatro bornes para ligação dos condutores. 
+
+===== PAGINA 23 =====
+23
+Figura – Ligação de Tomadas de Uso Geral (TUG) - 
+monofásica
+Figura – Esquema de Ligação de Tomadas de 
+Uso Geral (TUG) - monofásica
+TOMADAS
+Figura– Esquema de Ligação de Tomadas de 
+Uso Específico (TUE) - bifásica
+Fonte: PIRELLI e ELEKTRO (2006)
+
+===== PAGINA 24 =====
+24
+Figura 7 – Ligação de uma Lâmpada Comandada por 
+Interruptor Simples.
+INTERRUPTORES
+Figura 8 – Diagrama Unifilar da Ligação 
+de uma lâmpada Comandada por 
+Interruptor Simples.
+a) Interruptor Simples
+Vem do quadro de 
+distribuição (QL)
+Fonte: PIRELLI e ELEKTRO (2006)
+
+===== PAGINA 25 =====
+25
+Fonte: PRYSMIAN (2010)
+ELETRODUTOS
+Figura 23 – Eletrodutos
+Figura 25 – Eletrodutos Isolantes
+Figura 26 – Eletrodutos Flexíveis Metálicos
+(b) Flexíveis Corrugados de PVC 
+(a) Rígidos 
+Figura 24 – Eletrodutos Metálicos
+
+===== PAGINA 26 =====
+26
+B) CANALETAS E CALHAS
+Fonte: MAMEDE FILHO (2010); NISKIER e  MACINTYRE (2000)
+Figura 27 – Calha de Concreto com Tampa de 
+Concreto
+Figura 28 – Calha de Concreto com Tampa 
+Metálica
+B.1) CANALETA DE SOLO
+Sua construção é feita normalmente ao nível 
+do solo, têm paredes de tijolo revestidas de 
+massa de alvenaria ou podem ser 
+construídas de concreto.
+Nas instalações em canaletas de solo deve-se 
+evitar a penetração de líquidos. Quando isso 
+não for possível, os cabos devem ser 
+instalados no interior de eletrodutos 
+estanques.
+
+===== PAGINA 27 =====
+27
+Fonte: NISKIER e  MACINTYRE (2000)
+Figura 29 – Canaletas de Piso com Caixas de Saída simples para 
+Tomadas de Piso
+B.2) CANALETA DE PISO
+CANALETAS E CALHAS
+
+===== PAGINA 28 =====
+28
+B.3) CANALETAS E PERFILADOS
+Fonte: MAMEDE FILHO (2010)
+Figura 30 – Canaleta de Material Sintético
+Figura 31 – Perfilado Metálico
+CANALETAS E CALHAS
+São assim consideradas as canaletas constituídas de materiais sintéticos ou metálicos.
+
+===== PAGINA 29 =====
+29
+B.4) ELETROCALHAS
+Fonte: MAMEDE FILHO (2010)
+Figura 32 – Eletrocalha Aberta Não Perfurada
+Figura 33 – Eletrocalha Aberta Perfurada Sem 
+Tampa
+CANALETAS E CALHAS
+As bandejas são também conhecidas como eletrocalhas, e são muito utilizadas em instalações 
+comerciais e industriais.
+
+===== PAGINA 30 =====
+30
+Fonte: MAMEDE FILHO (2010)
+Figura 34 – Instalação De Eletrocalhas E Canaletas 
+No Solo
+Figura 35 – Leito (ou escada) para Cabos
+CANALETAS E CALHAS
+
+===== PAGINA 31 =====
+31
+Fonte: CARVALHO JÚNIOR (2014)
+Figura 41 – Detalhe de Instalação de Eletroduto 
+Aparente
+Figura 42 – Instalação Aparente com Eletroduto  
+Rígido
+DETALHES DAS  INSTALAÇÕES
+
+===== PAGINA 32 =====
+32
+DIMENSIONAMENTO DOS CONDUTORES E PROTEÇÕES DOS CIRCUITOS
+Fonte: PRISMYAN (2006)
+Para se efetuar o dimensionamento dos fios e dos 
+disjuntores do circuito, algumas etapas devem ser seguidas:
+1ª
+Etapa
+1ª. Etapa:
+Consultar a planta com a representação gráfica da fiação e 
+seguir o caminho que cada circuito percorre, observando 
+neste trajeto qual o maior número de circuitos que se 
+agrupa com ele.
+
+===== PAGINA 33 =====
+33
+DIMENSIONAMENTO DOS CONDUTORES E PROTEÇÕES DOS CIRCUITOS
+Fonte: PRISMYAN (2006)
+O maior número de circuitos agrupados para cada circuito do 
+projeto está relacionado abaixo:
+
+===== PAGINA 34 =====
+34
+4.1 – RESUMO DAS ATIVIDADES 
+DESENVOLVIDAS
+1) Desenhar plantas baixas
+2) Estabelecer a 
+quantidade mínima 
+de TUG´s e TUE´s
+3) Prevendo as cargas 
+de TUG´s e TUE´s 
+(ajustes)
+Fonte: PRISMYAN (2006)
+
+===== PAGINA 35 =====
+35
+4) Lançar os pontos de 
+iluminação + 
+interruptores, TUG´s e 
+TUE´s nas plantas baixas
+RESUMO DAS ATIVIDADES DESENVOLVIDAS
+
+===== PAGINA 36 =====
+CAPACIDADE DE CONDUÇÃO DE CORRENTE
+36
+Calculo da corrente de projeto:
+𝐼𝑝𝑟𝑜𝑗𝑒𝑡𝑜=
+𝑃𝑝𝑟𝑜𝑗𝑒𝑡𝑜
+𝑉𝑛
+ 
+𝑉𝑛  é a tensão de alimentação (127 ou 220V);
+❑ temperatura;
+❑ condutores acoplados.
+𝐼𝑟𝑒𝑎𝑙=
+𝐼𝑝𝑟𝑜𝑗𝑒𝑡𝑜
+𝐹𝐶
+ 
+Correção pelos fatores de correção (FC) por:
+
+===== PAGINA 37 =====
+TENSÃO
+CARGA 
+ILUMINAÇÃO
+CARGA 
+TUG
+CARGA 
+TUE
+CARGA TOTAL 
+INSTALADA
+FASE A
+FASE B
+FASE C
+CORRENTE DE 
+PROJETO
+CORRENTE 
+CORRIGIDA
+CONDUTORES 
+VIVOS
+CONDUTOR DE 
+PROTEÇÃO
+No.
+TIPO
+(V)
+(VA)
+(VA)
+(W)
+(W)
+(W)
+(W)
+(W)
+(A)
+(A)
+(mm2)
+(mm2)
+TIPO
+No. 
+PÓLOS
+corrente 
+Nominal 
+(A)
+Sala
+1 x 100
+Dorm. 1
+1 x 160
+dorm. 2
+1 x 160
+Banheiro
+1 x 100
+Hall
+1 x 100
+Copa
+1 x 100
+Cozinha
+1 x 160
+Área de Serviço
+1 x 100
+Área Externa
+1 x 100
+Sala
+4 x 100
+Dorm. 1
+4 x 100
+Hall
+1 x 100
+Banheiro
+1 x 600
+Dorm. 2
+4 x 100
+5
+TUG´s
+127
+Copa
+-
+2 x 600
+-
+960
+-
+960
+-
+7,56
+1 x 100
+1 x 600
+7
+TUG`s
+127
+Cozinha
+-
+2 x 600
+-
+960
+-
+960
+-
+7,56
+1 x 100
+1 x 600
+9
+TUG`s
+127
+Área de Serviço
+-
+2 x 600
+-
+960
+-
+960
+-
+7,56
+10
+TUE`s
+127
+Área de Serviço
+-
+1 x 1000
+-
+1000
+1000
+-
+-
+7,87
+11
+TUE
+220
+Chuveiro
+-
+-
+1 x 5600
+5600
+2800
+2800
+-
+25,45
+12
+TUE
+220
+Torneira
+-
+-
+1 x 5000
+5000
+2500
+2500
+-
+22,73
+QUADRO DE DISTRIBUIÇÃO
+18700
+9240
+8900
+-
+QUADRO MEDIDOR
+-
+-
+4,41
+8,35
+1060
+-
+-
+560
+Cozinha
+-
+1 x 500
+1060
+6
+Copa
+8
+TUG´s + TUE´s
+127
+-
+127
+TUG´s
+-
+-
+-
+4
+TUG`s
+127
+-
+800
+TUG`s
+-
+-
+-
+800
+6,30
+-
+-
+-
+3
+4,88
+3,62
+7,09
+-
+-
+127
+720
+720
+-
+-
+-
+620
+Iluminação Serviço
+TOTAL
+PROTEÇÃO
+CIRCUITO
+LOCAL
+1
+Iluminação Social
+127
+620
+-
+127
+2
+-
+460
+460
+-
+37
+5) Fazer a distribuição dos circuitos em uma tabela
+Observar balanceamento de carga entre as fases.
+É recomendável que a diferença entre as fases de maior e menor potência 
+seja no máximo de 10%. 
+4.2 – RESUMO DAS ATIVIDADES SEREM 
+DESENVOLVIDAS NA AULA
+▪
+Readaptação do Quadro de Cargas – item 4
+Estes números devem ser lançados na 
+planta baixa (ver item 7)
+Fator de Potência:
+Iluminação = 1,0
+TUG´s = 0,8
+TUE´s = 1,0
+3,68%
+
+===== PAGINA 38 =====
+38
+6) Colocar o número dos circuitos nas plantas 
+baixas 
+7) Fazer a locação dos Quadros de Distribuição e  
+representar  a tubulação (eletrodutos) nas 
+plantas baixas
+RESUMO DAS ATIVIDADES A SEREM DESENVOLVIDAS NA AULA
+Fonte: PRISMYAN (2006)
+
+===== PAGINA 39 =====
+39
+•Fator de demanda representa uma 
+porcentagem do quanto das potências 
+previstas serão utilizadas 
+simultaneamente.
+•Isto é feito para não 
+superdimensionar os componentes 
+dos circuitos de distribuição.
+CÁLCULO DA POTÊNCIA DO CIRCUITO DE DISTRIBUIÇÃO
+Fonte: PRISMYAN (2006)
+1
+Somam-se os valores das potências ativas de iluminação e tomadas de uso geral 
+(TUG’s).
+Potência ativa de iluminação:
+1080W
+Potência ativa de TUG’s:
+5520W
+Total =
+6600W
+2
+Multiplica-se o valor calculado (6600W) pelo fator de demanda correspondente a 
+esta potência
+
+===== PAGINA 40 =====
+40
+Multiplicam-se as potências de tomadas de uso específico (TUE’s) pelo fator de 
+demanda correspondente.
+O fator de demanda para as TUE’s é 
+obtido em função do número de 
+circuitos de TUE’s previstos no 
+projeto.
+Fonte: PRISMYAN (2006)
+CÁLCULO DA POTÊNCIA DO CIRCUITO DE DISTRIBUIÇÃO
+3
+
+===== PAGINA 41 =====
+41
+VA
+SCD
+459
+.
+12
+95
+,0
+836
+.
+11
+=
+=
+V
+S
+I
+CD
+CD =
+A
+ICD
+6,
+56
+220
+459
+.
+12
+=
+=
+→
+CÁLCULO DA POTÊNCIA DO CIRCUITO DE DISTRIBUIÇÃO
+4
+Somam-se os valores das potências ativas de iluminação, tomadas de uso geral (TUG’s) e 
+de TUE’s já corrigidos pelos respectivos fatores de demanda.
+Potência ativa de iluminação e TUG’s:
+2.640 W
+Potência ativa de TUE’s:
+9.196 W
+Total =
+11.836 W
+5
+Divide-se o valor obtido da potência ativa total pelo fator de potência médio de 0,95 , 
+obtendo-se assim o valor do circuito de distribuição:
+(potência aparente do circuito de distribuição)
+6
+Uma vez obtida a potência do circuito de distribuição, pode-se efetuar o cálculo da 
+corrente do circuito de distribuição:
+
+===== PAGINA 42 =====
+Atividade
+42
