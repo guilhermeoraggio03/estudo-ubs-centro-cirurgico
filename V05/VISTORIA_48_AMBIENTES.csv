@@ -1,0 +1,49 @@
+﻿ambiente;nome;area_calculada_m2;area_informada_m2;portas;itens_contados;itens_direcionais;frentes_em_planta;rotas_que_atravessam_o_recinto;projecoes_fora_do_recinto;pares_com_projecao_comum;teste_frontal_loucas_60cm;colisoes_com_abertura_das_folhas;ressalvas
+U01;Espera e recepção APS;17.38;17.38;D02 D03 D04 D05 D06;5;5;U01-A1 L | U01-A2 L | U01-A3 L | U01-BAL O | U01-M01 O;F01;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U02;Vestíbulo de acesso APS;6.24;6.24;D01 D05;0;0;;F01;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U03;Sanitário público acessível 1;6.63;6.63;D03;5;2;U03-B N | U03-L N;;;;U03-B livre | U03-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U04;Sanitário público acessível 2;6.63;6.63;D04;5;2;U04-B N | U04-L N;;;;U04-B livre | U04-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U05;Consultório clínico 1;18.02;18.02;D22;7;4;U05-S0 S | U05-S1 S | U05-L S | U05-M02 N;;;;U05-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U06;Consultório clínico 2;19.08;19.08;D23;7;4;U06-S0 S | U06-S1 S | U06-L S | U06-M02 N;;;;U06-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U07;Guarda de insumos de medicação;5.76;5.76;D17;1;0;;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U08;Utilidades APS;6.48;6.48;D12;2;2;U08-BC N | U08-DS S;F10 F14;;;U08-DS livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U09;Consultório multiprofissional Lilás;18.02;18.02;D13;7;4;U09-S0 S | U09-S1 S | U09-L S | U09-M02 N;;;;U09-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U10;Consultório clínico 3;21.2;21.2;D14;7;4;U10-S0 S | U10-S1 S | U10-L S | U10-M02 N;;;;U10-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U11;Atividades coletivas;15.9;15.9;D15;5;4;U11-M01 N | U11-M02 N | U11-M03 S | U11-M04 S;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U12;Acolhimento e escuta;16.96;16.96;D21;7;4;U12-S0 S | U12-S1 S | U12-L S | U12-M02 O;;;;U12-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U13;Vacinação e rede de frio;18.02;18.02;D20;6;4;U13-BC N | U13-LV S | U13-(P) S | U13-(E) N;F01;;;U13-LV livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U14;Curativos e procedimentos APS;18.02;18.02;D10;7;4;U14-S0 S | U14-S1 S | U14-L S | U14-M02 N;;;;U14-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U15;Medicação e coleta;19.08;19.08;D11 D17;3;1;U15-BC N;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U16;Administração e equipe;18.02;18.02;D24;4;3;U16-BAL S | U16-M01 L | U16-M02 S;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U17;Vestiário e sanitário equipe APS;13.78;13.78;D25 D-U17S;7;2;U17-B S | U17-L S;;;;U17-B livre | U17-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U18;Copa de funcionários;13.78;13.78;D26;4;3;U18-BC N | U18-M01 L | U18-M02 O;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U19;Farmácia e dispensação;26.5;26.5;D06;3;1;U19-BC N;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U20;DML APS;5.76;5.76;D29;1;1;U20-TQ N;;;;U20-TQ livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+U21;Almoxarifado APS;6.48;6.48;D-ALM;2;0;;F11;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+UC;Circulação APS;56.16;56.16;D02 D10 D11 D12 D13 D14 D15 D20 D21 D22 D23 D24 D25 D26 D28 D29;0;0;;F01 F10 F14;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C01;Recepção e espera cirúrgica;34.96;34.96;D30 D31;10;10;C01-A1 L | C01-A2 L | C01-A3 L | C01-A4 L | C01-A5 L | C01-A6 S | C01-A7 S | C01-A8 S | C01-BAL S | C01-M01 S;F02 F12 F15;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C02;Avaliação pré-anestésica;23.0;23.0;D32;7;4;C02-S0 S | C02-S1 S | C02-L S | C02-M02 N;;;;C02-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C03;Sanitário acessível pacientes;11.96;11.96;D33;5;2;C03-B N | C03-L N;;;;C03-B livre | C03-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C04;Registros e coordenação;11.96;11.96;D34;3;2;C04-BAL S | C04-M01 S;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+CP;Circulação de admissão;44.16;44.16;D31 D32 D33 D34 D35 D45;0;0;;F02 F08 F13 F15;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C05;Troca e preparo do paciente;22.04;22.04;D40 D41;3;1;C05-L S;F02 F15;;;C05-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C06;Apoio e descanso da equipe;8.64;8.64;D43 D44;4;1;C06-AS N;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C07;Sanitário da equipe;4.84;4.84;D44;5;2;C07-B S | C07-L S;;;;C07-B livre | C07-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+CX;Transversal restrita;15.2;15.2;D43 D46 D64;0;0;;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+CR;Circulação restrita;37.44;37.44;D40 D45 D46 D48 D50 D56 D60N D63;0;0;;F02 F03 F04 F05 F08 F13 F15;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C08;Apoio anestesia e equipamentos;15.2;15.2;D64;3;1;C08-BC S;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C09;Antecâmara de transferência e escovação;12.76;12.76;D41 D48 D49N;2;1;C09-ESC S;F02 F03 F04 F05;;;C09-ESC livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C10;Sala cirúrgica 01;34.8;34.8;D53 D49N;7;0;;F02 F03 F04 F05 F06;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C11;RPA e posto de enfermagem;47.12;47.12;D50;8;2;C11-L S | C11-AP S;F03 F08 F15;;;C11-L livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C12;Utilidades e expurgo CC;20.88;20.88;D54;4;3;C12-BC S | C12-DS S | C12-LM N;F07;;;C12-DS livre | C12-LM livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C13;DML bloco cirúrgico;11.6;11.6;D55;3;2;C13-BC S | C13-TQ N;;;;C13-TQ livre;;Recebimento, operação e acessibilidade requerem conferência profissional.
+C14;Sala técnica e reservas;15.08;15.08;D60N;2;0;;F13;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+CS;Circulação contaminados contidos;42.4;42.4;D53 D54 D55 D59;0;0;;F06 F07;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+M01;CME armazenamento e distribuição;21.28;21.28;D56 D65 D67;2;1;M01-BC S;F05 F09 F11;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+M02;CME preparo e esterilização;15.6;15.6;D67;4;1;M02-BC S;F09;M02-AUT;;;;Recebimento, operação e acessibilidade requerem conferência profissional. Verificar passantes e vínculos nas divisórias.
+M03;CME recepção e limpeza;15.6;15.6;D58;5;3;M03-BC S | M03-LP S | M03-LM S;F06 F09 F10;M03-LAV;;M03-LP livre | M03-LM livre;;Recebimento, operação e acessibilidade requerem conferência profissional. Verificar passantes e vínculos nas divisórias.
+T01;Apoio de manutenção APS;7.04;7.04;D-T01;1;0;;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+T02;Abrigo resíduos segregados;12.0;12.0;D-T02;3;0;;F07 F14;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+T03;Reserva central gases medicinais;10.0;10.0;D-T03;1;0;;;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+CB;Vestiário de barreira da equipe;12.96;12.96;D61 D63;2;0;;F04;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.
+ML;Galeria de distribuição limpa;7.56;7.56;D65 D66;0;0;;F11;;;;;Recebimento, operação e acessibilidade requerem conferência profissional.

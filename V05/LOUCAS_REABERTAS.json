@@ -1,0 +1,198 @@
+[
+  {
+    "codigo": "U05-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U06-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U09-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U12-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U14-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C02-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U03-B",
+    "tipo": "toilet",
+    "orientacao": 180,
+    "z_min_m": 0.0,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U03-L",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.51,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U04-B",
+    "tipo": "toilet",
+    "orientacao": 180,
+    "z_min_m": 0.0,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U04-L",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.51,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C03-B",
+    "tipo": "toilet",
+    "orientacao": 180,
+    "z_min_m": 0.0,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C03-L",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.51,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C07-B",
+    "tipo": "toilet",
+    "orientacao": 0,
+    "z_min_m": 0.0,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C07-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.51,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U17-B",
+    "tipo": "toilet",
+    "orientacao": 0,
+    "z_min_m": 0.0,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U17-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.51,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C05-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C09-ESC",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.61,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C11-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U20-TQ",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.42,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C13-TQ",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.42,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U08-DS",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.42,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C12-DS",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.42,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U10-L",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "U13-LV",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "C12-LM",
+    "tipo": "sink",
+    "orientacao": 180,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "M03-LP",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.61,
+    "apoio_modelado": true
+  },
+  {
+    "codigo": "M03-LM",
+    "tipo": "sink",
+    "orientacao": 0,
+    "z_min_m": 0.56,
+    "apoio_modelado": true
+  }
+]

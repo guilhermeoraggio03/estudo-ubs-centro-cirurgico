@@ -1,8 +1,20 @@
 # Estudo arquitetônico — atenção primária e bloco cirúrgico complementar
 
-Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes, rastreabilidade e revisões das aulas. A versão mais recente deste envio é a **V04**, de 16/11/2026. Ainda há melhorias e validações pendentes.
+Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes, rastreabilidade e revisões das aulas. A versão mais recente é a **V05**, de 18/11/2026. Ainda há melhorias e validações pendentes.
 
-## Comece pela V04
+## Revisão V05 de acessos e fluxos
+
+A vacinação ocupa a primeira porta clínica. O preparo e a antecâmara conduzem à cirurgia no fundo do pavilhão. A equipe dispõe de entrada e vestiário próprios ao norte, e o embarque assistido ocupa a lateral leste. O jardim entre pavilhões permanece contemplativo.
+
+- [Modelo V05 para SketchUp 2017](V05/UBS_CC_V05_2017.skp)
+- [Caderno das sete pranchas](V05/pranchas/CADERNO_PRANCHAS_V05.pdf)
+- [Memorial de decisões e pendências](V05/MEMORIAL.md)
+- [Programa dos ambientes](V05/PROGRAMA_V05.csv)
+- [Verificação geométrica](V05/VERIFICACAO_GEOMETRICA_PRANCHAS.json)
+- [Vistoria dos 48 ambientes](V05/VISTORIA_48_AMBIENTES.csv)
+- [Verificação das louças no modelo reaberto](V05/LOUCAS_REABERTAS.json)
+
+## Versão anterior V04
 
 - [Modelo SketchUp 2017](SAIDA_REVISAO_AULAS_8_A_10/modelo/UNIDADE_SAUDE_HA1_REVISAO_V04_2017.skp)
 - [Memorial e vistas 3D](SAIDA_REVISAO_AULAS_8_A_10/MEMORIAL_E_VISTAS_3D_V04.pdf)
@@ -38,3 +50,4 @@ O repositório é privado. Inclui entregas, versões anteriores e referências d
 ## Direitos
 
 Nenhuma licença de redistribuição pública é concedida por este repositório. Materiais didáticos, normas, plugins e referências de terceiros permanecem sujeitos aos direitos e licenças de seus respectivos titulares. Consulte [LICENSE](LICENSE).
+
