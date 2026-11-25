@@ -1,0 +1,42 @@
+{
+  "modelo": "UBS_CC_V06_2017.skp",
+  "sha256_skp": "9bafeaf1b015b016fcedca7a412838643362c3c067b7f5f1838d1841a904533d",
+  "versao_sketchup_reabertura": "17.2.2555",
+  "abas_e_linhas": {
+    "Pontos": 131,
+    "Circuitos": 126,
+    "Inventário": 182,
+    "Fontes tabela grupo": 15
+  },
+  "pontos_por_tipo": {
+    "eletrica": 120,
+    "gas": 11
+  },
+  "ambientes": 53,
+  "itinerarios": 18,
+  "vistas_modelo": 13,
+  "png_reabertos": 30,
+  "svg_lidos": 17,
+  "pdf_e_paginas": {
+    "MEMORIAL_E_VISTAS_3D_V06.pdf": 6,
+    "01_IMPLANTACAO.pdf": 1,
+    "02_ATENCAO_PRIMARIA.pdf": 1,
+    "03_BLOCO_CIRURGICO.pdf": 1,
+    "04_FLUXOS.pdf": 1,
+    "05_FLUXOS.pdf": 1,
+    "06_FLUXOS.pdf": 1,
+    "07_SANITARIOS.pdf": 1,
+    "08_ITINERARIOS_APS.pdf": 1,
+    "09_ITINERARIOS_CIRURGICOS.pdf": 1,
+    "10_DIAGRAMA_FUNCIONAL.pdf": 1,
+    "11_ELETRICA_APS_01.pdf": 1,
+    "11_ELETRICA_APS_02.pdf": 1,
+    "11_ELETRICA_CC_01.pdf": 1,
+    "11_ELETRICA_CC_02.pdf": 1,
+    "12_GASES_CC_01.pdf": 1,
+    "13_VINCULOS_INSTALACOES.pdf": 1,
+    "14_ESCOVACAO_TRANSFERENCIA.pdf": 1,
+    "CADERNO_PRANCHAS_V06.pdf": 17
+  },
+  "identificadores_comuns_modelo_planilha_caderno": 131
+}

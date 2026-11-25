@@ -1,0 +1,53 @@
+{
+  "maca_m": [
+    0.7,
+    2.0
+  ],
+  "margem_m": 0.07,
+  "translacao_max_m": 0.04,
+  "rotacao_graus": 5,
+  "resultados": [
+    {
+      "fluxo": "F02",
+      "passou": true,
+      "centros": 191,
+      "inicio": [
+        28.12,
+        18.1
+      ],
+      "fim": [
+        28.38,
+        25.4
+      ],
+      "primeiro_bloqueio": null
+    },
+    {
+      "fluxo": "F03",
+      "passou": true,
+      "centros": 414,
+      "inicio": [
+        28.38,
+        25.4
+      ],
+      "fim": [
+        21.4,
+        16
+      ],
+      "primeiro_bloqueio": null
+    },
+    {
+      "fluxo": "F08",
+      "passou": true,
+      "centros": 632,
+      "inicio": [
+        21.4,
+        16
+      ],
+      "fim": [
+        36.8,
+        6.2
+      ],
+      "primeiro_bloqueio": null
+    }
+  ]
+}

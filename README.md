@@ -1,6 +1,17 @@
 # Estudo arquitetônico — atenção primária e bloco cirúrgico complementar
 
-Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes, rastreabilidade e revisões das aulas. A versão mais recente é a **V05**, de 18/11/2026. Ainda há melhorias e validações pendentes.
+Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes, rastreabilidade e revisões das aulas. A versão mais recente é a **V06**, de 25/11/2026.
+
+## Revisão V06 do centro cirúrgico e das instalações
+
+A divisória entre o preparo de pacientes e a escovação organiza duas entradas independentes na sala cirúrgica. As pranchas mostram a alta e a transferência assistida a partir da recuperação. O modelo, as pranchas e a planilha compartilham os identificadores de 120 pontos elétricos e 11 terminais de gases propostos.
+
+- [Baixar a entrega V06 completa](ENTREGA_UBS_CC_V06.zip)
+- [Abrir o modelo no SketchUp 2017](V06/UBS_CC_V06_2017.skp)
+- [Consultar as 17 pranchas](V06/pranchas/CADERNO_PRANCHAS_V06.pdf)
+- [Ler o memorial ilustrado](V06/MEMORIAL_E_VISTAS_3D_V06.pdf)
+- [Consultar a planilha de pontos, circuitos e equipamentos](V06/CADASTRO_INSTALACOES_V06.xlsx)
+- [Abrir o guia de arquivos e verificações](V06/LEIA-ME.md)
 
 ## Revisão V05 de acessos e fluxos
 

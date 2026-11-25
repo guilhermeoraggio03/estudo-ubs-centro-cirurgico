@@ -1,0 +1,11 @@
+# Revisão do bloco cirúrgico a partir dos croquis
+
+A divisória longitudinal separa duas sequências contíguas até a sala de cirurgia. Na faixa oeste, com 3,15 m livres de largura, o paciente entra em C05 pela circulação restrita, prepara-se e segue de maca por C09. Os vãos D41 e D49N têm 1,60 m. O retorno à recuperação sai pela lateral oeste da antecâmara em D48. Na faixa leste, com 2,45 m livres, a equipe chega à paramentação CE5 e passa por CE9, equipada com dois lavatórios de escovação junto à parede leste. Os vãos D70 e D71, de 1,15 m, ligam as duas etapas à cirurgia. A parede entre as faixas é contínua. O encontro assistencial ocorre na sala cirúrgica.
+
+A abertura lateral inferior indicada no croqui é D72. O profissional entra pela barreira norte CB e segue internamente por CR, CE e CL. A formação de CL exigiu dividir o antigo corredor leste. Duas paredes transversais separam o vestíbulo da equipe, a circulação que atende ao expurgo e o apoio técnico. A manutenção entra em C14 pelo pátio norte. O expurgo e o DML utilizam a parte sul do corredor de serviço, com saída própria para a periferia leste.
+
+O fechamento assinalado com X elimina D53 e completa a parede leste da cirurgia. Para permitir a coleta de material usado acondicionado, a sala tem uma interface ao norte com CT. Um carro entra em CT por D75 e a coleta ocorre em D76, na face oeste da câmara, voltada para a CME. A solução usa 6,40 m² internos e acrescenta 7,92 m² de área bruta sob a cobertura norte. Controle de abertura, procedimento de transferência e higienização entre ciclos precisam de definição sanitária. O trajeto no pátio norte intercepta a chegada do pessoal à barreira, exigindo segregação operacional durante os horários de coleta.
+
+O eixo de maca termina ao lado da mesa e prossegue pela antecâmara do paciente no retorno. A entrega de material estéril utiliza essa antecâmara sob controle da equipe, em janela distinta da transferência do paciente. O trajeto de resíduos da APS contorna o abrigo pelo norte e leste para manter folga de transporte no pátio.
+
+Os desenhos registram o arranjo acadêmico recomendado pelo grupo. Desempenho da climatização, acondicionamento do material usado, tempo entre ciclos, esforço e curso de abertura das portas e manobra de maca com equipe exigem validação do serviço e dos projetistas responsáveis.

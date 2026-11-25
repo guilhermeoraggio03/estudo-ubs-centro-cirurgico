@@ -1,0 +1,27 @@
+{
+  "sketchup": "17.2.2555",
+  "bytes": 17869326,
+  "contagens": {
+    "Ambiente": 53,
+    "Equipamento": 182,
+    "Porta": 61,
+    "Janela": 19,
+    "Infraestrutura": 88,
+    "Pontos eletricos e gases": 131
+  },
+  "cenas": [
+    "01 Planta geral",
+    "02 APS",
+    "03 Centro cirurgico",
+    "04 Fluxos",
+    "05 Reservas",
+    "06 Axonometria",
+    "07 Exterior",
+    "08 Sanitarios APS",
+    "09 Uso da sala de vacina",
+    "10 Centro cirurgico interno",
+    "11 Tomadas e circuitos",
+    "12 Terminais de gases",
+    "13 Preparo e escovação"
+  ]
+}

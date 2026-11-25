@@ -1,0 +1,28 @@
+﻿origem,destino,peso,fonte,status,justificativa
+EMERGENCIA,CENTRO CIRURGICO,3.0,Matriz C3:J10 D3,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+EMERGENCIA,UTI,3.0,Matriz C3:J10 E3,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+EMERGENCIA,CME,3.0,Matriz C3:J10 F3,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+CENTRO CIRURGICO,UTI,3.0,Matriz C3:J10 E4,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+CENTRO CIRURGICO,CME,3.0,Matriz C3:J10 F4,aplicável como hipótese funcional,Conectar processamento e cirurgia sem definir corredor duplo
+CENTRO CIRURGICO,SND / COPA,0.0,Matriz C3:J10 I4,aplicável como hipótese funcional,Segregar apoio alimentar e processamento/área restrita
+UTI,INTERNAÇÃO,3.0,Matriz C3:J10 H5,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+CME,INTERNAÇÃO,3.0,Matriz C3:J10 H6,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+CME,SND / COPA,0.0,Matriz C3:J10 I6,aplicável como hipótese funcional,Segregar apoio alimentar e processamento/área restrita
+CME,MORGUE,0.0,Matriz C3:J10 J6,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+IMAGEM,SND / COPA,0.0,Matriz C3:J10 I7,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+IMAGEM,MORGUE,0.0,Matriz C3:J10 J7,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+INTERNAÇÃO,MORGUE,0.0,Matriz C3:J10 J8,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+SND / COPA,MORGUE,0.0,Matriz C3:J10 J9,inaplicável: setor ausente,Setor ausente do escopo A; retaguarda remota não é adjacência
+U01,U02,3,Proposta H-A1: D01/D05,proposta a validar,Vestíbulo U02 conduz à espera e recepção U01; D01 é acesso exterior
+U01,U12,3,Proposta H-A1: D02/UC/D20,proposta a validar,acolhimento alcançável a partir da espera
+U06,U07,3,Proposta H-A1: D17,proposta a validar,sanitário vinculado à ginecologia
+U10,T01,2,Proposta H-A1: reserva técnica,proposta a validar,apoio de ar e vácuo odontológico: traçado pendente
+U13,rede de frio,3,Proposta H-A1: U13,proposta a validar,armazenagem de vacinas e energia a confirmar
+U14,U08,2,Proposta H-A1: UC/D22/D12,proposta a validar,utilidades acessíveis; distância e fluxo a validar
+C10,C11,3,Proposta H-A1: D49/CR/D50,proposta a validar,"recuperação próxima, sem comunicação direta"
+C09,C10,3,Proposta H-A1: D48/CR/D49,proposta a validar,escovação próxima da sala
+C06,CR,3,Proposta H-A1: D43/CX/D46,proposta a validar,acesso controlado de equipe pela barreira
+C10,M01,3,Proposta H-A1: D49/CR/D56,proposta a validar,"Entrega esterilizada por D56/CR/D49; D62 é pass-box para volumes, sem acesso humano"
+C10,M03,3,Proposta H-A1: D53/CS/D59/exterior/D58,proposta a validar,retorno contaminado contido por exterior
+U01,M03,0,Proposta H-A1: separação operacional,proposta a validar,Segregar público e contaminado; F10 e F14 dependem de janelas operacionais e proteção
+U18,M03,0,Proposta H-A1: separação operacional,proposta a validar,segregar copa e processamento sujo

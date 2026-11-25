@@ -1,0 +1,127 @@
+﻿id;ambiente;servico;fonte;classificacao;cargas;referencia_origem
+C-01;U01;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U01-N?
+C-02;U01;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U01?
+C-03;U02;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U02-N?
+C-04;U02;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U02?
+C-05;U03;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U03-N?
+C-06;U03;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U03?
+C-07;U04;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U04-N?
+C-08;U04;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U04?
+C-09;U05;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U05-N?
+C-10;U05;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U05?
+C-11;U06;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U06-N?
+C-12;U06;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U06?
+C-13;U07;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U07-N?
+C-14;U07;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U07?
+C-15;U08;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U08-N?
+C-16;U08;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U08?
+C-17;U09;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U09-N?
+C-18;U09;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U09?
+C-19;U10;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U10-N?
+C-20;U10;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U10?
+C-21;U11;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U11-N?
+C-22;U11;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U11?
+C-23;U12;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U12-N?
+C-24;U12;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U12?
+C-25;U13;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U13-N?
+C-26;U13;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U13?
+C-27;U14;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U14-N?
+C-28;U14;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U14?
+C-29;U15;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U15-N?
+C-30;U15;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U15?
+C-31;U16;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U16-N?
+C-32;U16;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U16?
+C-33;U17;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U17-N?
+C-34;U17;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U17?
+C-35;U18;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U18-N?
+C-36;U18;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U18?
+C-37;U19;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U19-N?
+C-38;U19;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U19?
+C-39;U20;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U20-N?
+C-40;U20;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U20?
+C-41;U21;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-U21-N?
+C-42;U21;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-U21?
+C-43;UC;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-UC-N?
+C-44;UC;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-UC?
+C-45;C01;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C01-N?
+C-46;C01;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C01?
+C-47;C02;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C02-N?
+C-48;C02;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C02?
+C-49;C03;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C03-N?
+C-50;C03;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C03?
+C-51;C04;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C04-N?
+C-52;C04;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C04?
+C-53;CP;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CP-N?
+C-54;CP;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CP?
+C-55;C05;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C05-N?
+C-56;C05;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C05?
+C-57;C06;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C06-N?
+C-58;C06;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C06?
+C-59;C07;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C07-N?
+C-60;C07;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C07?
+C-61;CX;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CX-N?
+C-62;CX;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CX?
+C-63;CR;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CR-N?
+C-64;CR;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CR?
+C-65;C08;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C08-N?
+C-66;C08;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C08?
+C-67;C09;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C09-N?
+C-68;C09;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C09?
+C-69;C10;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C10-N?
+C-70;C10;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C10?
+C-71;C11;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C11-N?
+C-72;C11;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C11?
+C-73;C12;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C12-N?
+C-74;C12;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C12?
+C-75;C13;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C13-N?
+C-76;C13;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C13?
+C-77;C14;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-C14-N?
+C-78;C14;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-C14?
+C-79;CS;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CS-N?
+C-80;CS;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CS?
+C-81;M01;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-M01-N?
+C-82;M01;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-M01?
+C-83;M02;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-M02-N?
+C-84;M02;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-M02?
+C-85;M03;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-M03-N?
+C-86;M03;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-M03?
+C-87;T01;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-T01-N?
+C-88;T01;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-T01?
+C-89;T02;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-T02-N?
+C-90;T02;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-T02?
+C-91;T03;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-T03-N?
+C-92;T03;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-T03?
+C-93;CB;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CB-N?
+C-94;CB;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CB?
+C-95;ML;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-ML-N?
+C-96;ML;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-ML?
+C-97;CE5;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CE5-N?
+C-98;CE5;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CE5?
+C-99;CE9;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CE9-N?
+C-100;CE9;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CE9?
+C-101;CE;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CE-N?
+C-102;CE;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CE?
+C-103;CL;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CL-N?
+C-104;CL;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CL?
+C-105;CT;normal hipotética;origem e proteção a definir;pendente;inventário e simultaneidade pendentes;EL-CT-N?
+C-106;CT;iluminação hipotética;normal/segurança e comando por função a definir;pendente;luminárias, potência e emergência pendentes;IL-CT?
+C-107;U13;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-U13-F?
+C-108;C09;normal;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C09-DP?
+C-109;C10;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-MESA?
+C-110;C10;IT?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-AN?
+C-111;C10;IT?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-MON?
+C-112;C10;avaliar circuito dedicado;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-BIS?
+C-113;C10;IT?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-BOM?
+C-114;C10;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C10-FOCO?
+C-115;C11;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C11-EM?
+C-116;C11;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C11-M01?
+C-117;C11;seguranca?;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-C11-M02?
+C-118;M02;avaliar circuito dedicado;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-M02-AUT?
+C-119;M02;avaliar circuito dedicado;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-M02-SEL?
+C-120;M03;avaliar circuito dedicado;normal/segurança/IT e origem a decidir por função;pendente por uso e função;tensão, fases, W/VA, FP, partida, simultaneidade e manual pendentes;EL-M03-LAV?
+GM-C10-O2?;C10;O2 hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C10-O2?
+GM-C10-AM?;C10;AM hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C10-AM?
+GM-C10-VAC?;C10;VAC hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C10-VAC?
+GM-C11-O2?;C11;O2 hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C11-O2?
+GM-C11-AM?;C11;AM hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C11-AM?
+GM-C11-VAC?;C11;VAC hipótese;central/rede e setorização pendentes;gás medicinal: verificar requisitos;vazão, pressão, simultaneidade e autonomia pendentes;GM-C11-VAC?

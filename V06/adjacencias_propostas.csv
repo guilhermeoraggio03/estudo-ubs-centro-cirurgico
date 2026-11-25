@@ -1,0 +1,72 @@
+﻿origem;destino;vão ou fluxo;relação V06;motivo
+U02;EXTERIOR;D01;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U01;UC;D02;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U03;U01;D03;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U04;U01;D04;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U01;U02;D05;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U01;U19;D06;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U14;UC;D10;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U15;UC;D11;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U08;UC;D12;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U09;UC;D13;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U10;UC;D14;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U11;UC;D15;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U15;U07;D17;ligação física;Acesso reservado à equipe da medicação
+U13;UC;D20;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U12;UC;D21;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U05;UC;D22;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U06;UC;D23;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U16;UC;D24;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U17;UC;D25;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U18;UC;D26;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+UC;EXTERIOR;D28;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U20;UC;D29;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U21;EXTERIOR;D-ALM;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C01;EXTERIOR;D30;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C01;CP;D31;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C02;CP;D32;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C03;CP;D33;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C04;CP;D34;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+CP;EXTERIOR;D35;ligação física;Remoção assistida para embarque lateral
+CR;C05;D40;ligação física;Transferência assistida
+C05;C09;D41;ligação física;Porta do paciente
+C06;CX;D43;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C06;C07;D44;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+CR;CP;D45;ligação física;Transferência assistida sob controle de admissão
+CX;CR;D46;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+CR;C09;D48;ligação física;Retorno assistido à RPA
+CR;C11;D50;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+CS;C12;D54;ligação física;Acesso controlado
+CS;C13;D55;ligação física;Acesso controlado
+CR;M01;D56;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+M03;EXTERIOR;D58;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+CS;EXTERIOR;D59;ligação física;Saída de serviço para transporte contido
+CB;EXTERIOR;D61;ligação física;Acesso controlado
+T01;EXTERIOR;D-T01;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+T02;EXTERIOR;D-T02;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+T03;EXTERIOR;D-T03;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+U17;U17;D-U17S;ligação física;"a definir; controle e auto-fechamento no bloco restrito"
+C09;C10;D49N;ligação física;Porta do paciente
+CR;CE;D60N;ligação física;Ligação restrita da equipe
+CB;CR;D63;ligação física;Acesso controlado
+CX;C08;D64;ligação física;Acesso controlado
+M01;ML;D65;ligação física;Acesso controlado
+ML;EXTERIOR;D66;ligação física;Acesso controlado
+M01;M02;D67;ligação física;Somente equipe CME conforme procedimento validado
+CE5;CE9;D70;ligação física;Passagem de equipe
+CE9;C10;D71;ligação física;Entrada de equipe escovada
+CL;CE5;D72;ligação física;Entrada lateral da equipe
+CE;CL;D73;ligação física;Entrada no vestíbulo lateral
+C14;EXTERIOR;D74;ligação física;Manutenção pelo pátio técnico
+C10;CT;D75;ligação física;Transferência de carga contida para câmara fechada
+CT;EXTERIOR;D76;ligação física;Coleta controlada no pátio de serviço
+C05;C09;D41;3 · direta;Transferência da maca entre preparo e antecâmara
+C09;C10;D49N;3 · direta;Chegada da maca à cirurgia
+CE5;CE9;D70;3 · direta;Paramentação seguida de escovação
+CE9;C10;D71;3 · direta;Equipe escovada acessa a cirurgia
+C10;C11;F03;3 · essencial por circulação;Recuperação da anestesia
+C10;CT;D75;3 · direta e controlada;Retirada de instrumental acondicionado
+C10;CS;parede leste;0 · segregar;Excluir entrada direta pelo corredor de serviço
+C05;CE5;divisória;0 · segregar;Preparo de paciente separado da paramentação
+C09;CE9;divisória;0 · segregar;Maca fora da faixa de escovação
+sala de espera;C10;barreiras;0 · segregar;Acompanhante permanece na espera
