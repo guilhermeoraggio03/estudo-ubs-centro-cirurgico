@@ -1,0 +1,54 @@
+﻿codigo;nome;setor;area_poligono_m2;area_nos_circulaveis_m2;area_divisoria_m2;subnos;portas_fisicas;portas_declaradas;confere_lista_acessos;acesso_fisico
+U01;Espera e recepção APS;UBS;17.38;17.38;0.0;U01;D02, D03, D04, D05, D06;D02, D03, D04, D05, D06;True;True
+U02;Vestíbulo de acesso APS;UBS;6.24;6.24;0.0;U02;D01, D05;D01, D05;True;True
+U03;Sanitário público acessível 1;UBS;6.63;6.63;0.0;U03;D03;D03;True;True
+U04;Sanitário público acessível 2;UBS;6.63;6.63;0.0;U04;D04;D04;True;True
+U05;Consultório clínico 1;UBS;18.02;18.02;0.0;U05;D22;D22;True;True
+U06;Consultório clínico 2;UBS;19.08;19.08;0.0;U06;D23;D23;True;True
+U07;Guarda de insumos de medicação;UBS;5.76;5.76;0.0;U07;D17;D17;True;True
+U08;Utilidades APS;Servico;6.48;6.48;0.0;U08;D12;D12;True;True
+U09;Consultório multiprofissional Lilás;UBS;18.02;18.02;0.0;U09;D13;D13;True;True
+U10;Consultório clínico 3;UBS;21.2;21.2;0.0;U10;D14;D14;True;True
+U11;Atividades coletivas;UBS;15.9;15.9;0.0;U11;D15;D15;True;True
+U12;Acolhimento e escuta;UBS;16.96;16.96;0.0;U12;D21;D21;True;True
+U13;Vacinação e rede de frio;UBS;18.02;18.02;0.0;U13;D20;D20;True;True
+U14;Curativos e procedimentos APS;UBS;18.02;18.02;0.0;U14;D10;D10;True;True
+U15;Medicação e coleta;UBS;19.08;19.08;0.0;U15;D11, D17;D11, D17;True;True
+U16;Administração e equipe;UBS;18.02;18.02;0.0;U16;D24;D24;True;True
+U17;Vestiário e sanitário equipe APS;UBS;13.78;13.26;0.52;U17, U17-S;D-U17S, D25;D-U17S, D25;True;True
+U18;Copa de funcionários;UBS;13.78;13.78;0.0;U18;D26;D26;True;True
+U19;Farmácia e dispensação;UBS;26.5;26.5;0.0;U19;D06;D06;True;True
+U20;DML APS;Servico;5.76;5.76;0.0;U20;D29;D29;True;True
+U21;Almoxarifado APS;UBS;6.48;6.48;0.0;U21;D-ALM;D-ALM;True;True
+UC;Circulação APS;Circulacao;56.16;56.16;0.0;UC;D02, D10, D11, D12, D13, D14, D15, D20, D21, D22, D23, D24, D25, D26, D28, D29;D02, D10, D11, D12, D13, D14, D15, D20, D21, D22, D23, D24, D25, D26, D28, D29;True;True
+C01;Recepção e espera cirúrgica;CC_publico;34.96;34.96;0.0;C01;D30, D31;D30, D31;True;True
+C02;Avaliação pré-anestésica;CC_publico;23.0;23.0;0.0;C02;D32;D32;True;True
+C03;Sanitário acessível pacientes;CC_publico;11.96;11.96;0.0;C03;D33;D33;True;True
+C04;Registros e coordenação;CC_publico;11.96;11.96;0.0;C04;D34;D34;True;True
+CP;Circulação de admissão;Circulacao;44.16;44.16;0.0;CP;D31, D32, D33, D34, D35, D45;D31, D32, D33, D34, D35, D45;True;True
+C05;Preparo do paciente;CC;11.97;11.97;0.0;C05;D40, D41;D40, D41;True;True
+C06;Apoio e descanso da equipe;CC;8.64;8.64;0.0;C06;D43, D44;D43, D44;True;True
+C07;Sanitário da equipe;CC;4.84;4.84;0.0;C07;D44;D44;True;True
+CX;Transversal restrita;Circulacao;15.2;15.2;0.0;CX;D43, D46, D64;D43, D46, D64;True;True
+CR;Circulação restrita;Circulacao;37.44;37.44;0.0;CR;D40, D45, D46, D48, D50, D56, D60N, D63;D40, D45, D46, D48, D50, D56, D60N, D63;True;True
+C08;Apoio anestesia e equipamentos;CC;15.2;15.2;0.0;C08;D64;D64;True;True
+C09;Antecâmara do paciente;CC;6.93;6.93;0.0;C09;D41, D48, D49N;D41, D48, D49N;True;True
+C10;Sala cirúrgica 01;CC;34.8;34.8;0.0;C10;D49N, D71, D75;D49N, D71, D75;True;True
+C11;RPA e posto de enfermagem;CC;47.12;47.12;0.0;C11;D50;D50;True;True
+C12;Utilidades e expurgo CC;Servico;20.88;20.88;0.0;C12;D54;D54;True;True
+C13;DML bloco cirúrgico;Servico;11.6;11.6;0.0;C13;D55;D55;True;True
+C14;Apoio técnico independente;Tecnico;16.8;16.8;0.0;C14;D74;D74;True;True
+CS;Circulação de serviço sul;Circulacao;11.6;11.6;0.0;CS;D54, D55, D59;D54, D55, D59;True;True
+M01;CME armazenamento e distribuição;CME;21.28;21.28;0.0;M01;D56, D65, D67;D56, D65, D67;True;True
+M02;CME preparo e esterilização;CME;15.6;15.6;0.0;M02;D67;D67;True;True
+M03;CME recepção e limpeza;CME;15.6;15.6;0.0;M03;D58;D58;True;True
+T01;Apoio de manutenção APS;Tecnico;7.04;7.04;0.0;T01;D-T01;D-T01;True;True
+T02;Abrigo resíduos segregados;Tecnico;12.0;12.0;0.0;T02;D-T02;D-T02;True;True
+T03;Reserva central gases medicinais;Tecnico;10.0;10.0;0.0;T03;D-T03;D-T03;True;True
+CB;Vestiário de barreira da equipe;CC;12.96;12.96;0.0;CB;D61, D63;D61, D63;True;True
+ML;Galeria de distribuição limpa;Circulacao;7.56;7.56;0.0;ML;D65, D66;D65, D66;True;True
+CE5;Preparo da equipe;CC;9.31;9.31;0.0;CE5;D70, D72;D70, D72;True;True
+CE9;Escovação da equipe;CC;5.39;5.39;0.0;CE9;D70, D71;D70, D71;True;True
+CE;Ligação interna da equipe;Circulacao;15.08;15.08;0.0;CE;D60N, D73;D60N, D73;True;True
+CL;Vestíbulo lateral da equipe;Circulacao;13.2;13.2;0.0;CL;D72, D73;D72, D73;True;True
+CT;Transferência de material usado;Servico;6.4;6.4;0.0;CT;D75, D76;D75, D76;True;True

@@ -1,0 +1,32 @@
+{
+  "modelo": "UBS_CC_V07_2017.skp",
+  "sha256_modelo": "e8f576c61ecff18e9e8a323fd45a18f4d2f1acf0db99b01956c66593517b187c",
+  "sketchup": "17.2.2555",
+  "cenas": 38,
+  "ambientes": 53,
+  "portas": 61,
+  "testes_de_perfil": 25,
+  "percursos": 26,
+  "contatos_por_risco": {
+    "biossegurança": 18,
+    "circulação compatível": 21,
+    "circulação clínica": 13,
+    "circulação técnica": 3,
+    "prioridade clínica": 7,
+    "controle de acesso": 3,
+    "privacidade": 8,
+    "logística suja": 3
+  },
+  "ensaios_continuos": [
+    "PREPARO_MESA_RPA1",
+    "RPA1_EMBARQUE",
+    "PREPARO_MESA_RPA2",
+    "RPA2_EMBARQUE"
+  ],
+  "atlas_paginas": 32,
+  "caderno_paginas": 42,
+  "pontos_conferidos": 131,
+  "pdfs_reabertos": 43,
+  "pngs_reabertos": 67,
+  "arquivos_svg": 6
+}

@@ -1,0 +1,3621 @@
+{
+  "type": "FeatureCollection",
+  "coordenadas": "Sistema cartesiano local em metros, norte +Y. Não é WGS84.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.6000000000000005,
+              6.95
+            ],
+            [
+              6.601444581998341,
+              6.9794051420988685
+            ],
+            [
+              6.605764415879031,
+              7.008527096604839
+            ],
+            [
+              6.612917899280338,
+              7.037085403176339
+            ],
+            [
+              6.622836140246615,
+              7.064805029709527
+            ],
+            [
+              6.6354236206954935,
+              7.091419021047799
+            ],
+            [
+              6.650559116309236,
+              7.11667106990588
+            ],
+            [
+              6.668096863991179,
+              7.1403179852490934
+            ],
+            [
+              6.6878679656440365,
+              7.162132034355964
+            ],
+            [
+              6.709682014750907,
+              7.181903136008821
+            ],
+            [
+              6.73332893009412,
+              7.199440883690764
+            ],
+            [
+              6.758580978952201,
+              7.214576379304507
+            ],
+            [
+              6.7851949702904735,
+              7.227163859753386
+            ],
+            [
+              6.812914596823662,
+              7.237082100719663
+            ],
+            [
+              6.841472903395162,
+              7.244235584120969
+            ],
+            [
+              6.870594857901132,
+              7.24855541800166
+            ],
+            [
+              6.9,
+              7.25
+            ],
+            [
+              7.2,
+              7.25
+            ],
+            [
+              7.2,
+              7.23
+            ],
+            [
+              7.19855541800166,
+              7.200594857901132
+            ],
+            [
+              7.194235584120969,
+              7.171472903395162
+            ],
+            [
+              7.187082100719663,
+              7.142914596823662
+            ],
+            [
+              7.177163859753386,
+              7.1151949702904735
+            ],
+            [
+              7.164576379304507,
+              7.088580978952201
+            ],
+            [
+              7.1494408836907635,
+              7.063328930094119
+            ],
+            [
+              7.131903136008821,
+              7.039682014750907
+            ],
+            [
+              7.112132034355964,
+              7.017867965644037
+            ],
+            [
+              7.090317985249094,
+              6.998096863991179
+            ],
+            [
+              7.0666710699058815,
+              6.980559116309237
+            ],
+            [
+              7.041419021047799,
+              6.965423620695494
+            ],
+            [
+              7.014805029709527,
+              6.952836140246615
+            ],
+            [
+              6.987085403176339,
+              6.942917899280338
+            ],
+            [
+              6.958527096604839,
+              6.9357644158790315
+            ],
+            [
+              6.929405142098869,
+              6.931444581998341
+            ],
+            [
+              6.9,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F10",
+        "tipo": "Proximidade de envelopes",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.153,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.09,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.6000000000000005,
+              6.95
+            ],
+            [
+              6.601444581998341,
+              6.9794051420988685
+            ],
+            [
+              6.605764415879031,
+              7.008527096604839
+            ],
+            [
+              6.612917899280338,
+              7.037085403176339
+            ],
+            [
+              6.622836140246615,
+              7.064805029709527
+            ],
+            [
+              6.6354236206954935,
+              7.091419021047799
+            ],
+            [
+              6.650559116309236,
+              7.11667106990588
+            ],
+            [
+              6.668096863991179,
+              7.1403179852490934
+            ],
+            [
+              6.6878679656440365,
+              7.162132034355964
+            ],
+            [
+              6.709682014750907,
+              7.181903136008821
+            ],
+            [
+              6.73332893009412,
+              7.199440883690764
+            ],
+            [
+              6.758580978952201,
+              7.214576379304507
+            ],
+            [
+              6.7851949702904735,
+              7.227163859753386
+            ],
+            [
+              6.812914596823662,
+              7.237082100719663
+            ],
+            [
+              6.841472903395162,
+              7.244235584120969
+            ],
+            [
+              6.870594857901132,
+              7.24855541800166
+            ],
+            [
+              6.9,
+              7.25
+            ],
+            [
+              7.2,
+              7.25
+            ],
+            [
+              7.2,
+              7.23
+            ],
+            [
+              7.19855541800166,
+              7.200594857901132
+            ],
+            [
+              7.194235584120969,
+              7.171472903395162
+            ],
+            [
+              7.187082100719663,
+              7.142914596823662
+            ],
+            [
+              7.177163859753386,
+              7.1151949702904735
+            ],
+            [
+              7.164576379304507,
+              7.088580978952201
+            ],
+            [
+              7.1494408836907635,
+              7.063328930094119
+            ],
+            [
+              7.131903136008821,
+              7.039682014750907
+            ],
+            [
+              7.112132034355964,
+              7.017867965644037
+            ],
+            [
+              7.090317985249094,
+              6.998096863991179
+            ],
+            [
+              7.0666710699058815,
+              6.980559116309237
+            ],
+            [
+              7.041419021047799,
+              6.965423620695494
+            ],
+            [
+              7.014805029709527,
+              6.952836140246615
+            ],
+            [
+              6.987085403176339,
+              6.942917899280338
+            ],
+            [
+              6.958527096604839,
+              6.9357644158790315
+            ],
+            [
+              6.929405142098869,
+              6.931444581998341
+            ],
+            [
+              6.9,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F14",
+        "tipo": "Proximidade de envelopes",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.153,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.09,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F16",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 11.83,
+        "area_envelope_comum_m2": 7.22,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F17",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.95,
+        "area_envelope_comum_m2": 6.131,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ],
+          [
+            [
+              6.9,
+              6.95
+            ],
+            [
+              9.7,
+              6.95
+            ]
+          ],
+          [
+            [
+              9.7,
+              6.95
+            ],
+            [
+              9.7,
+              7.72
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F18",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 13.52,
+        "area_envelope_comum_m2": 8.073,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              4.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F20",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 8.98,
+        "area_envelope_comum_m2": 5.51,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 11.83,
+        "area_envelope_comum_m2": 7.22,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F01",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 11.83,
+        "area_envelope_comum_m2": 7.22,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [
+          {
+            "type": "LineString",
+            "coordinates": [
+              [
+                25.2,
+                16.0
+              ],
+              [
+                25.2,
+                18.1
+              ]
+            ]
+          },
+          {
+            "type": "LineString",
+            "coordinates": [
+              [
+                28.12,
+                21.45
+              ],
+              [
+                28.12,
+                23.7
+              ]
+            ]
+          },
+          {
+            "type": "Point",
+            "coordinates": [
+              28.38,
+              25.4
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F03",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 4.35,
+        "area_envelope_comum_m2": 3.728,
+        "pontos_cruzamento_xy": [
+          [
+            28.38,
+            25.4
+          ]
+        ],
+        "x_m": 28.12,
+        "y_m": 21.45,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            15.0
+          ],
+          [
+            25.2,
+            18.1
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F04",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.1,
+        "area_envelope_comum_m2": 2.181,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 15.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.12,
+            21.45
+          ],
+          [
+            28.12,
+            23.7
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F05",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 2.25,
+        "area_envelope_comum_m2": 1.54,
+        "pontos_cruzamento_xy": [],
+        "x_m": 28.12,
+        "y_m": 21.45,
+        "risco": "circulação técnica",
+        "controle": "Priorizar o paciente/atividade clínica e programar a entrega de material estéril fechado."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            6.2
+          ],
+          [
+            25.2,
+            16.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F08",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.8,
+        "area_envelope_comum_m2": 6.182,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 6.2,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              19.7,
+              -2.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F12",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.5,
+        "area_envelope_comum_m2": 3.441,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.7,
+        "y_m": 1.8,
+        "risco": "controle de acesso",
+        "controle": "Acompanhante permanece em C01; transição a CP liberada apenas pela equipe."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              19.7,
+              -2.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              19.7,
+              3.0
+            ]
+          ],
+          [
+            [
+              19.7,
+              3.0
+            ],
+            [
+              20.0,
+              3.0
+            ]
+          ],
+          [
+            [
+              20.0,
+              3.0
+            ],
+            [
+              20.0,
+              6.2
+            ]
+          ],
+          [
+            [
+              20.0,
+              6.2
+            ],
+            [
+              25.2,
+              6.2
+            ]
+          ],
+          [
+            [
+              25.2,
+              6.2
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              25.2,
+              18.1
+            ]
+          ],
+          [
+            [
+              25.2,
+              18.1
+            ],
+            [
+              28.12,
+              18.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F15",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 30.22,
+        "area_envelope_comum_m2": 18.137,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 6.2,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            6.2
+          ],
+          [
+            25.2,
+            16.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F19",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.8,
+        "area_envelope_comum_m2": 6.182,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 6.2,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              19.7,
+              -2.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              19.7,
+              3.0
+            ]
+          ],
+          [
+            [
+              19.7,
+              3.0
+            ],
+            [
+              20.0,
+              3.0
+            ]
+          ],
+          [
+            [
+              20.0,
+              3.0
+            ],
+            [
+              20.0,
+              6.2
+            ]
+          ],
+          [
+            [
+              20.0,
+              6.2
+            ],
+            [
+              25.2,
+              6.2
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F02",
+        "fluxo_b": "F23",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 15.4,
+        "area_envelope_comum_m2": 9.303,
+        "pontos_cruzamento_xy": [],
+        "x_m": 20.0,
+        "y_m": 3.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F03A",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.037,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F03B",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.05,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            21.45
+          ],
+          [
+            25.2,
+            16.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F04",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.45,
+        "area_envelope_comum_m2": 3.591,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 21.45,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              28.12,
+              23.75
+            ],
+            [
+              28.12,
+              21.45
+            ]
+          ],
+          [
+            [
+              28.12,
+              21.45
+            ],
+            [
+              25.2,
+              21.45
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F05",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.22,
+        "area_envelope_comum_m2": 3.254,
+        "pontos_cruzamento_xy": [],
+        "x_m": 28.12,
+        "y_m": 21.45,
+        "risco": "circulação técnica",
+        "controle": "Priorizar o paciente/atividade clínica e programar a entrega de material estéril fechado."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            16.0
+          ],
+          [
+            21.4,
+            16.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F08",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.8,
+        "area_envelope_comum_m2": 2.421,
+        "pontos_cruzamento_xy": [],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              25.2,
+              18.1
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              21.4,
+              16.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F15",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.9,
+        "area_envelope_comum_m2": 3.681,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            16.0
+          ],
+          [
+            21.4,
+            16.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03",
+        "fluxo_b": "F19",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.8,
+        "area_envelope_comum_m2": 2.421,
+        "pontos_cruzamento_xy": [],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03A",
+        "fluxo_b": "F03B",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.074,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03A",
+        "fluxo_b": "F08",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.037,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03A",
+        "fluxo_b": "F15",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.037,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03A",
+        "fluxo_b": "F19",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.037,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03B",
+        "fluxo_b": "F08",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.05,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03B",
+        "fluxo_b": "F15",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.05,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4,
+          16.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F03B",
+        "fluxo_b": "F19",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.05,
+        "pontos_cruzamento_xy": [
+          [
+            21.4,
+            16.0
+          ]
+        ],
+        "x_m": 21.4,
+        "y_m": 16.0,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            21.8
+          ],
+          [
+            25.2,
+            21.45
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F04",
+        "fluxo_b": "F05",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 0.35,
+        "area_envelope_comum_m2": 0.531,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 21.8,
+        "risco": "circulação técnica",
+        "controle": "Priorizar o paciente/atividade clínica e programar a entrega de material estéril fechado."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2,
+          30.0
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F04",
+        "fluxo_b": "F06",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.36,
+        "pontos_cruzamento_xy": [
+          [
+            25.2,
+            30.0
+          ]
+        ],
+        "x_m": 25.2,
+        "y_m": 30.0,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            16.0
+          ],
+          [
+            25.2,
+            15.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F04",
+        "fluxo_b": "F08",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 1.0,
+        "area_envelope_comum_m2": 0.921,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              25.2,
+              18.1
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              25.2,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F04",
+        "fluxo_b": "F15",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.1,
+        "area_envelope_comum_m2": 2.181,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            16.0
+          ],
+          [
+            25.2,
+            15.0
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F04",
+        "fluxo_b": "F19",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 1.0,
+        "area_envelope_comum_m2": 0.921,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.0,
+            30.0
+          ],
+          [
+            19.0,
+            27.5
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F06",
+        "fluxo_b": "F10",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 2.5,
+        "area_envelope_comum_m2": 1.661,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.0,
+        "y_m": 30.0,
+        "risco": "logística suja",
+        "controle": "Acondicionar cargas separadamente e coordenar uso do abrigo e portais de recebimento."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.0,
+            30.0
+          ],
+          [
+            19.0,
+            27.5
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F06",
+        "fluxo_b": "F24",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 2.5,
+        "area_envelope_comum_m2": 1.661,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.0,
+        "y_m": 30.0,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3,
+          30.22
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F07",
+        "fluxo_b": "F13",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.36,
+        "pontos_cruzamento_xy": [
+          [
+            35.3,
+            30.22
+          ]
+        ],
+        "x_m": 35.3,
+        "y_m": 30.22,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              35.3,
+              31.15
+            ],
+            [
+              32.0,
+              31.15
+            ]
+          ],
+          [
+            [
+              32.0,
+              31.15
+            ],
+            [
+              32.0,
+              33.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F07",
+        "fluxo_b": "F14",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.15,
+        "area_envelope_comum_m2": 3.231,
+        "pontos_cruzamento_xy": [],
+        "x_m": 32.0,
+        "y_m": 31.15,
+        "risco": "logística suja",
+        "controle": "Acondicionar cargas separadamente e coordenar uso do abrigo e portais de recebimento."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              21.4,
+              16.0
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              25.2,
+              6.2
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F08",
+        "fluxo_b": "F15",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 13.6,
+        "area_envelope_comum_m2": 8.282,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              21.4,
+              16.0
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              25.2,
+              6.2
+            ]
+          ],
+          [
+            [
+              25.2,
+              6.2
+            ],
+            [
+              36.8,
+              6.2
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F08",
+        "fluxo_b": "F19",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 25.2,
+        "area_envelope_comum_m2": 15.081,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 6.2,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            6.2
+          ],
+          [
+            26.5,
+            6.2
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F08",
+        "fluxo_b": "F23",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 1.3,
+        "area_envelope_comum_m2": 1.101,
+        "pontos_cruzamento_xy": [],
+        "x_m": 26.5,
+        "y_m": 6.2,
+        "risco": "prioridade clínica",
+        "controle": "Bloquear o trecho compartilhado para a maca assistida até a saída pelo embarque leste."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9,
+          30.53
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F11",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 2.142,
+        "pontos_cruzamento_xy": [
+          [
+            16.9,
+            30.53
+          ]
+        ],
+        "x_m": 16.9,
+        "y_m": 30.53,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              4.18,
+              7.78
+            ],
+            [
+              4.96,
+              7.78
+            ]
+          ],
+          [
+            [
+              4.96,
+              7.78
+            ],
+            [
+              5.31,
+              7.34
+            ]
+          ],
+          [
+            [
+              5.31,
+              7.34
+            ],
+            [
+              5.66,
+              7.23
+            ]
+          ],
+          [
+            [
+              5.66,
+              7.23
+            ],
+            [
+              6.9,
+              7.23
+            ]
+          ],
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              4.25,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              6.9,
+              30.53
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F14",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 28.899,
+        "area_envelope_comum_m2": 17.438,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 14.0,
+        "risco": "logística suja",
+        "controle": "Acondicionar cargas separadamente e coordenar uso do abrigo e portais de recebimento."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              10.73
+            ]
+          ],
+          [
+            [
+              6.9,
+              10.73
+            ],
+            [
+              6.9,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              6.9,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F16",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.77,
+        "area_envelope_comum_m2": 4.983,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 10.73,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              6.9,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F17",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.77,
+        "area_envelope_comum_m2": 4.983,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 14.0,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.2,
+              7.23
+            ],
+            [
+              7.19855541800166,
+              7.200594857901132
+            ],
+            [
+              7.194235584120969,
+              7.171472903395162
+            ],
+            [
+              7.187082100719663,
+              7.142914596823662
+            ],
+            [
+              7.177163859753386,
+              7.1151949702904735
+            ],
+            [
+              7.164576379304507,
+              7.088580978952201
+            ],
+            [
+              7.1494408836907635,
+              7.063328930094119
+            ],
+            [
+              7.131903136008821,
+              7.039682014750907
+            ],
+            [
+              7.112132034355964,
+              7.017867965644037
+            ],
+            [
+              7.090317985249094,
+              6.998096863991179
+            ],
+            [
+              7.0666710699058815,
+              6.980559116309237
+            ],
+            [
+              7.041419021047799,
+              6.965423620695494
+            ],
+            [
+              7.014805029709527,
+              6.952836140246615
+            ],
+            [
+              6.987085403176339,
+              6.942917899280338
+            ],
+            [
+              6.958527096604839,
+              6.9357644158790315
+            ],
+            [
+              6.929405142098869,
+              6.931444581998341
+            ],
+            [
+              6.9,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.95
+            ],
+            [
+              6.601444581998341,
+              6.9794051420988685
+            ],
+            [
+              6.605764415879031,
+              7.008527096604839
+            ],
+            [
+              6.612917899280338,
+              7.037085403176339
+            ],
+            [
+              6.622836140246615,
+              7.064805029709527
+            ],
+            [
+              6.6354236206954935,
+              7.091419021047799
+            ],
+            [
+              6.650559116309236,
+              7.11667106990588
+            ],
+            [
+              6.668096863991179,
+              7.1403179852490934
+            ],
+            [
+              6.6878679656440365,
+              7.162132034355964
+            ],
+            [
+              6.709682014750907,
+              7.181903136008821
+            ],
+            [
+              6.73332893009412,
+              7.199440883690764
+            ],
+            [
+              6.758580978952201,
+              7.214576379304507
+            ],
+            [
+              6.7851949702904735,
+              7.227163859753386
+            ],
+            [
+              6.812914596823662,
+              7.237082100719663
+            ],
+            [
+              6.841472903395162,
+              7.244235584120969
+            ],
+            [
+              6.870594857901132,
+              7.24855541800166
+            ],
+            [
+              6.9,
+              7.25
+            ],
+            [
+              7.2,
+              7.25
+            ],
+            [
+              7.2,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F18",
+        "tipo": "Proximidade de envelopes",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.153,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.09,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              4.18,
+              7.78
+            ],
+            [
+              4.96,
+              7.78
+            ]
+          ],
+          [
+            [
+              4.96,
+              7.78
+            ],
+            [
+              5.31,
+              7.34
+            ]
+          ],
+          [
+            [
+              5.31,
+              7.34
+            ],
+            [
+              5.66,
+              7.23
+            ]
+          ],
+          [
+            [
+              5.66,
+              7.23
+            ],
+            [
+              6.9,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 2.949,
+        "area_envelope_comum_m2": 1.907,
+        "pontos_cruzamento_xy": [],
+        "x_m": 5.31,
+        "y_m": 7.34,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9,
+            7.23
+          ],
+          [
+            6.9,
+            10.5
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.27,
+        "area_envelope_comum_m2": 2.283,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.23,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.0,
+            30.53
+          ],
+          [
+            19.0,
+            27.5
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F10",
+        "fluxo_b": "F24",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.03,
+        "area_envelope_comum_m2": 1.979,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.0,
+        "y_m": 30.53,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9,
+          30.95
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F11",
+        "fluxo_b": "F14",
+        "tipo": "Cruzamento/toque de eixo",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.36,
+        "pontos_cruzamento_xy": [
+          [
+            6.9,
+            30.95
+          ]
+        ],
+        "x_m": 6.9,
+        "y_m": 30.95,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              19.7,
+              -2.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F12",
+        "fluxo_b": "F15",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.5,
+        "area_envelope_comum_m2": 3.441,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.7,
+        "y_m": 1.8,
+        "risco": "controle de acesso",
+        "controle": "Acompanhante permanece em C01; transição a CP liberada apenas pela equipe."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              19.7,
+              -2.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F12",
+        "fluxo_b": "F23",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 5.5,
+        "area_envelope_comum_m2": 3.441,
+        "pontos_cruzamento_xy": [],
+        "x_m": 19.7,
+        "y_m": 1.8,
+        "risco": "controle de acesso",
+        "controle": "Acompanhante permanece em C01; transição a CP liberada apenas pela equipe."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              10.73
+            ]
+          ],
+          [
+            [
+              6.9,
+              10.73
+            ],
+            [
+              6.9,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              6.9,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F14",
+        "fluxo_b": "F16",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.77,
+        "area_envelope_comum_m2": 4.983,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 10.73,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              14.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              14.0
+            ],
+            [
+              6.9,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F14",
+        "fluxo_b": "F17",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.77,
+        "area_envelope_comum_m2": 4.983,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 14.0,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.2,
+              7.23
+            ],
+            [
+              7.19855541800166,
+              7.200594857901132
+            ],
+            [
+              7.194235584120969,
+              7.171472903395162
+            ],
+            [
+              7.187082100719663,
+              7.142914596823662
+            ],
+            [
+              7.177163859753386,
+              7.1151949702904735
+            ],
+            [
+              7.164576379304507,
+              7.088580978952201
+            ],
+            [
+              7.1494408836907635,
+              7.063328930094119
+            ],
+            [
+              7.131903136008821,
+              7.039682014750907
+            ],
+            [
+              7.112132034355964,
+              7.017867965644037
+            ],
+            [
+              7.090317985249094,
+              6.998096863991179
+            ],
+            [
+              7.0666710699058815,
+              6.980559116309237
+            ],
+            [
+              7.041419021047799,
+              6.965423620695494
+            ],
+            [
+              7.014805029709527,
+              6.952836140246615
+            ],
+            [
+              6.987085403176339,
+              6.942917899280338
+            ],
+            [
+              6.958527096604839,
+              6.9357644158790315
+            ],
+            [
+              6.929405142098869,
+              6.931444581998341
+            ],
+            [
+              6.9,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.930000000000001
+            ],
+            [
+              6.6000000000000005,
+              6.95
+            ],
+            [
+              6.601444581998341,
+              6.9794051420988685
+            ],
+            [
+              6.605764415879031,
+              7.008527096604839
+            ],
+            [
+              6.612917899280338,
+              7.037085403176339
+            ],
+            [
+              6.622836140246615,
+              7.064805029709527
+            ],
+            [
+              6.6354236206954935,
+              7.091419021047799
+            ],
+            [
+              6.650559116309236,
+              7.11667106990588
+            ],
+            [
+              6.668096863991179,
+              7.1403179852490934
+            ],
+            [
+              6.6878679656440365,
+              7.162132034355964
+            ],
+            [
+              6.709682014750907,
+              7.181903136008821
+            ],
+            [
+              6.73332893009412,
+              7.199440883690764
+            ],
+            [
+              6.758580978952201,
+              7.214576379304507
+            ],
+            [
+              6.7851949702904735,
+              7.227163859753386
+            ],
+            [
+              6.812914596823662,
+              7.237082100719663
+            ],
+            [
+              6.841472903395162,
+              7.244235584120969
+            ],
+            [
+              6.870594857901132,
+              7.24855541800166
+            ],
+            [
+              6.9,
+              7.25
+            ],
+            [
+              7.2,
+              7.25
+            ],
+            [
+              7.2,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F14",
+        "fluxo_b": "F18",
+        "tipo": "Proximidade de envelopes",
+        "eixo_comum_m": 0.0,
+        "area_envelope_comum_m2": 0.153,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.09,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              4.18,
+              7.78
+            ],
+            [
+              4.96,
+              7.78
+            ]
+          ],
+          [
+            [
+              4.96,
+              7.78
+            ],
+            [
+              5.31,
+              7.34
+            ]
+          ],
+          [
+            [
+              5.31,
+              7.34
+            ],
+            [
+              5.66,
+              7.23
+            ]
+          ],
+          [
+            [
+              5.66,
+              7.23
+            ],
+            [
+              6.9,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F14",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 2.949,
+        "area_envelope_comum_m2": 1.907,
+        "pontos_cruzamento_xy": [],
+        "x_m": 5.31,
+        "y_m": 7.34,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9,
+            7.23
+          ],
+          [
+            6.9,
+            10.5
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F14",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 3.27,
+        "area_envelope_comum_m2": 2.283,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 7.23,
+        "risco": "biossegurança",
+        "controle": "Lacrar a carga na origem, usar carro fechado e reservar o trecho em horário sem público ou material limpo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              21.4,
+              16.0
+            ],
+            [
+              25.2,
+              16.0
+            ]
+          ],
+          [
+            [
+              25.2,
+              16.0
+            ],
+            [
+              25.2,
+              6.2
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F15",
+        "fluxo_b": "F19",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 13.6,
+        "area_envelope_comum_m2": 8.282,
+        "pontos_cruzamento_xy": [],
+        "x_m": 25.2,
+        "y_m": 16.0,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              25.2,
+              6.2
+            ],
+            [
+              20.0,
+              6.2
+            ]
+          ],
+          [
+            [
+              20.0,
+              6.2
+            ],
+            [
+              20.0,
+              3.0
+            ]
+          ],
+          [
+            [
+              20.0,
+              3.0
+            ],
+            [
+              19.7,
+              3.0
+            ]
+          ],
+          [
+            [
+              19.7,
+              3.0
+            ],
+            [
+              19.7,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              21.4,
+              1.8
+            ]
+          ],
+          [
+            [
+              19.7,
+              1.8
+            ],
+            [
+              19.7,
+              -2.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F15",
+        "fluxo_b": "F23",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 15.4,
+        "area_envelope_comum_m2": 9.303,
+        "pontos_cruzamento_xy": [],
+        "x_m": 20.0,
+        "y_m": 3.0,
+        "risco": "circulação clínica",
+        "controle": "Operação assistida e acesso autorizado. Priorizar a maca e manter os portais desobstruídos."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              10.73
+            ]
+          ],
+          [
+            [
+              6.9,
+              10.73
+            ],
+            [
+              6.9,
+              15.0
+            ]
+          ],
+          [
+            [
+              6.9,
+              15.0
+            ],
+            [
+              9.3,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F16",
+        "fluxo_b": "F17",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 20.4,
+        "area_envelope_comum_m2": 12.221,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              6.95
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F16",
+        "fluxo_b": "F18",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.95,
+        "area_envelope_comum_m2": 6.131,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              4.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F16",
+        "fluxo_b": "F20",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 8.98,
+        "area_envelope_comum_m2": 5.51,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F16",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 12.11,
+        "area_envelope_comum_m2": 7.388,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              10.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F16",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 15.38,
+        "area_envelope_comum_m2": 9.35,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              6.95
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F17",
+        "fluxo_b": "F18",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.95,
+        "area_envelope_comum_m2": 6.131,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              4.1
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F17",
+        "fluxo_b": "F20",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.1,
+        "area_envelope_comum_m2": 4.421,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              7.23
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F17",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 10.23,
+        "area_envelope_comum_m2": 6.299,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              10.5
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F17",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 13.5,
+        "area_envelope_comum_m2": 8.261,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              4.1
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F18",
+        "fluxo_b": "F20",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 7.1,
+        "area_envelope_comum_m2": 4.421,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              6.95
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F18",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.95,
+        "area_envelope_comum_m2": 6.131,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              6.95
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              -3.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F18",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 9.95,
+        "area_envelope_comum_m2": 6.131,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.2,
+            6.2
+          ],
+          [
+            26.5,
+            6.2
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F19",
+        "fluxo_b": "F23",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 1.3,
+        "area_envelope_comum_m2": 1.101,
+        "pontos_cruzamento_xy": [],
+        "x_m": 26.5,
+        "y_m": 6.2,
+        "risco": "privacidade",
+        "controle": "Isolar CP/CR e embarque, usar cobertura opaca e bloquear público; liberar o itinerário somente após a remoção."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              4.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F20",
+        "fluxo_b": "F21",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 8.98,
+        "area_envelope_comum_m2": 5.51,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              4.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F20",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 8.98,
+        "area_envelope_comum_m2": 5.51,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              6.9,
+              -3.0
+            ],
+            [
+              6.9,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              5.02,
+              3.6
+            ]
+          ],
+          [
+            [
+              6.9,
+              3.6
+            ],
+            [
+              6.9,
+              7.23
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fluxo_a": "F21",
+        "fluxo_b": "F22",
+        "tipo": "Coincidência de eixo",
+        "eixo_comum_m": 12.11,
+        "area_envelope_comum_m2": 7.388,
+        "pontos_cruzamento_xy": [],
+        "x_m": 6.9,
+        "y_m": 3.6,
+        "risco": "circulação compatível",
+        "controle": "Organizar chamadas e sentidos de passagem conforme lotação e operação."
+      }
+    }
+  ]
+}

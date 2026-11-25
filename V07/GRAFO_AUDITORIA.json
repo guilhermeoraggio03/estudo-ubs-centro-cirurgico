@@ -1,0 +1,223 @@
+{
+  "fonte_geometria": "V07/dados.json",
+  "sha256_geometria": "78a2eb986fc533db31c25c2692b18d7000ed2ea6392ceafa1c8f7f7e3dfcad7a",
+  "fonte_fluxos": "fluxos.json",
+  "sha256_fluxos": "272ca7b6d9decb514235d29607eb221dd2c0243ff2090e573ddf8db337ba937d",
+  "ambientes_programaticos": 53,
+  "nos_internos": 54,
+  "portas": 61,
+  "nos_externos": 14,
+  "interfaces_equipamento": 2,
+  "sobreposicoes": [],
+  "ambiente_sem_porta": [],
+  "divergencias_cadastro_ambientes": [],
+  "divergencias_portais": [],
+  "rotas_total": 26,
+  "rotas_validas": 26,
+  "rotas_com_discrepancias": [],
+  "testes_de_alcance": [
+    {
+      "perfil": "publico_aps",
+      "origem": "EXT-D01",
+      "destino": "U13",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "publico_aps",
+      "origem": "EXT-D01",
+      "destino": "U08",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "acompanhante",
+      "origem": "EXT-D30",
+      "destino": "C01",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "acompanhante",
+      "origem": "EXT-D30",
+      "destino": "C10",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "paciente_cirurgico",
+      "origem": "EXT-D30",
+      "destino": "C10",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "paciente_cirurgico",
+      "origem": "EXT-D30",
+      "destino": "CE9",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "equipe_cirurgica",
+      "origem": "EXT-D61",
+      "destino": "CE9",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "equipe_cirurgica",
+      "origem": "CE9",
+      "destino": "C10",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_cc",
+      "origem": "C10",
+      "destino": "EXT-D76",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_cc",
+      "origem": "EXT-D76",
+      "destino": "M03",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_cc",
+      "origem": "EXT-D58",
+      "destino": "M03",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_cc",
+      "origem": "M03",
+      "destino": "M02",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "processo_cme",
+      "origem": "M03",
+      "destino": "M01",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "processo_cme",
+      "origem": "M01",
+      "destino": "M03",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "equipe_cme",
+      "origem": "EXT-D66",
+      "destino": "M02",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "equipe_cme",
+      "origem": "EXT-D66",
+      "destino": "M03",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_aps",
+      "origem": "U08",
+      "destino": "EXT-D28",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "instrumental_usado_aps",
+      "origem": "EXT-D28",
+      "destino": "EXT-D58",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "residuos_cc",
+      "origem": "C12",
+      "destino": "EXT-D59",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "residuos_cc",
+      "origem": "C12",
+      "destino": "C01",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "residuos_cc",
+      "origem": "EXT-D59",
+      "destino": "T02",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "manutencao",
+      "origem": "EXT-D74",
+      "destino": "C14",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "manutencao",
+      "origem": "C14",
+      "destino": "C10",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    },
+    {
+      "perfil": "obito",
+      "origem": "C11",
+      "destino": "EXT-D35",
+      "esperado": true,
+      "observado": true,
+      "passou": true
+    },
+    {
+      "perfil": "obito",
+      "origem": "C11",
+      "destino": "C01",
+      "esperado": false,
+      "observado": false,
+      "passou": true
+    }
+  ],
+  "criterio": "Eixo 2D, sondagem integral do vão, paredes ao piso e política operacional de estudo.",
+  "verificacao_exterior": "Um nó EXT- é criado somente no lado de fora de um vão específico. Os nós EXT- têm grau 1 no grafo físico de portas e a matriz registra cada um exclusivamente com o seu acesso. Para cada rota, os segmentos são partidos pela interseção exata com os perímetros no plano. Cada intervalo entre uma saída e uma entrada deve ser exterior aos envelopes edificados e internos ao terreno, com a passagem pelo vão correto em ambas as pontas. A continuidade decorre dos segmentos do eixo, e as coordenadas e extensões ficam registradas em \"fora\".",
+  "limite_verificacao": "Manobras, operação, controle de abertura e procedimentos requerem validação."
+}

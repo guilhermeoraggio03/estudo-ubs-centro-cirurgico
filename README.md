@@ -1,6 +1,16 @@
 # Estudo arquitetônico — atenção primária e bloco cirúrgico complementar
 
-Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes, rastreabilidade e revisões das aulas. A versão mais recente é a **V06**, de 25/11/2026.
+Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes e revisões das aulas. A versão mais recente é a **V07**, de 25/11/2026.
+
+## V07 · Fluxos por porta, ambiente e perfil de acesso
+
+O mapa interativo permite escolher um dos 26 percursos, percorrê-lo nos dois sentidos pelo controle de posição e localizar os encontros com outros fluxos. O modelo SketchUp oferece uma cena própria para cada percurso. O atlas reúne portas, origem, destino, sentido e condições de uso em cada folha.
+
+- [Pacote completo da V07](ENTREGA_UBS_CC_V07.zip)
+- [Modelo para SketchUp 2017](V07/UBS_CC_V07_2017.skp)
+- [Mapa interativo para abrir no navegador após extrair o ZIP](V07/MAPA_DOS_FLUXOS.html)
+- [Atlas de fluxos](V07/pranchas/ATLAS_FLUXOS_V07.pdf) e [caderno completo](V07/pranchas/CADERNO_PRANCHAS_V07.pdf)
+- [Guia da versão](V07/LEIA-ME.md) e [resultados dos ensaios e controles de cruzamento](V07/AUDITORIA_FLUXOS_V07.md)
 
 ## Revisão V06 do centro cirúrgico e das instalações
 

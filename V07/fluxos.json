@@ -1,0 +1,1446 @@
+[
+  {
+    "codigo": "F01",
+    "nome": "Vacinação APS pela recepção",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso público APS",
+    "destino": "U13 · lado livre do posto de vacinação",
+    "controle": "Identificação e chamada em U01. Vacinação sob orientação de equipe.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        6.9,
+        -3
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        5.02,
+        3.6
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        6.95
+      ],
+      [
+        9.7,
+        6.95
+      ],
+      [
+        9.7,
+        7.72
+      ]
+    ],
+    "ordem_ambientes": [
+      "U02",
+      "U01",
+      "UC",
+      "U13"
+    ],
+    "portais": [
+      "D01",
+      "D05",
+      "D02",
+      "D20"
+    ],
+    "comprimento_eixo_m": 17.28
+  },
+  {
+    "codigo": "F02",
+    "nome": "Admissão cirúrgica, troca e entrada em cirurgia",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "Acesso de pacientes CC",
+    "destino": "C10 · posição de transferência lateral",
+    "controle": "Caso programado com avaliação em C02 já realizada (ver F23). Identificação no C01. Troca e guarda de pertences em C05, seguida de manobra pela antecâmara C09.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        19.7,
+        -2
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        21.4,
+        1.8
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        19.7,
+        3
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        20,
+        6.2
+      ],
+      [
+        25.2,
+        6.2
+      ],
+      [
+        25.2,
+        18.1
+      ],
+      [
+        28.12,
+        18.1
+      ],
+      [
+        28.12,
+        23.7
+      ],
+      [
+        28.38,
+        23.7
+      ],
+      [
+        28.38,
+        25.4
+      ]
+    ],
+    "ordem_ambientes": [
+      "C01",
+      "CP",
+      "CR",
+      "C05",
+      "C09",
+      "C10"
+    ],
+    "portais": [
+      "D30",
+      "D31",
+      "D45",
+      "D40",
+      "D41",
+      "D49N"
+    ],
+    "comprimento_eixo_m": 39.48,
+    "inicio_maca": [
+      28.12,
+      18.1
+    ]
+  },
+  {
+    "codigo": "F03",
+    "nome": "Retorno assistido da cirurgia à RPA",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "C10 · posição de transferência lateral",
+    "destino": "C11 · baia de transferência RPA",
+    "controle": "Maca com equipe acompanhante e prioridade de passagem no trecho técnico.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        28.38,
+        25.4
+      ],
+      [
+        28.12,
+        25.4
+      ],
+      [
+        28.12,
+        21.45
+      ],
+      [
+        25.2,
+        21.45
+      ],
+      [
+        25.2,
+        16
+      ],
+      [
+        21.4,
+        16
+      ]
+    ],
+    "ordem_ambientes": [
+      "C10",
+      "C09",
+      "CR",
+      "C11"
+    ],
+    "portais": [
+      "D49N",
+      "D48",
+      "D50"
+    ],
+    "comprimento_eixo_m": 16.38,
+    "inicio_maca": [
+      28.38,
+      25.4
+    ]
+  },
+  {
+    "codigo": "F03A",
+    "nome": "Posicionamento da maca junto à cabeceira RPA 1",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "C11 · baia de transferência",
+    "destino": "C11 · lateral da maca RPA 1",
+    "controle": "Manobra complementar de F03. Transferência assistida e verificação das folgas clínicas.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        21.4,
+        16
+      ],
+      [
+        21.2,
+        15.8
+      ],
+      [
+        20.92,
+        15.8
+      ],
+      [
+        20.84,
+        15.72
+      ],
+      [
+        20.48,
+        15.72
+      ],
+      [
+        20.32,
+        15.56
+      ],
+      [
+        19,
+        15.56
+      ],
+      [
+        18.84,
+        15.72
+      ],
+      [
+        18.8,
+        15.84
+      ],
+      [
+        18.72,
+        16
+      ],
+      [
+        18.72,
+        16.28
+      ],
+      [
+        18.56,
+        17.04
+      ]
+    ],
+    "ordem_ambientes": [
+      "C11"
+    ],
+    "portais": [],
+    "comprimento_eixo_m": 4.17,
+    "inicio_maca": [
+      21.4,
+      16
+    ],
+    "angulo_final_maca": 0
+  },
+  {
+    "codigo": "F03B",
+    "nome": "Posicionamento da maca junto à cabeceira RPA 2",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "C11 · baia de transferência",
+    "destino": "C11 · lateral externa da maca RPA 2",
+    "controle": "Manobra complementar de F03. Coordenação com o posto e com as conexões clínicas.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        21.4,
+        16
+      ],
+      [
+        21.12,
+        16.45
+      ],
+      [
+        21.12,
+        17.05
+      ]
+    ],
+    "ordem_ambientes": [
+      "C11"
+    ],
+    "portais": [],
+    "comprimento_eixo_m": 1.13,
+    "inicio_maca": [
+      21.4,
+      16
+    ],
+    "angulo_final_maca": 0
+  },
+  {
+    "codigo": "F04",
+    "nome": "Equipe pela barreira, preparo e escovação",
+    "perfil": "EQP",
+    "categoria_aula": "4 — Corpo clínico e funcionários",
+    "origem": "Pátio norte · acesso técnico",
+    "destino": "C10 · entrada técnica lateral",
+    "controle": "Troca no CB, preparo no CE5 e escovação no CE9. Liberar a interseção externa com CT antes da passagem.",
+    "cor": "#865114",
+    "pontos": [
+      [
+        25.2,
+        31.35
+      ],
+      [
+        25.2,
+        27.2
+      ],
+      [
+        24.92,
+        27.2
+      ],
+      [
+        25.2,
+        27.2
+      ],
+      [
+        25.2,
+        15
+      ],
+      [
+        33.55,
+        15
+      ],
+      [
+        33.55,
+        17.9
+      ],
+      [
+        31.35,
+        17.9
+      ],
+      [
+        31.35,
+        20.965
+      ],
+      [
+        31.46,
+        20.965
+      ],
+      [
+        31.35,
+        20.965
+      ],
+      [
+        31.35,
+        24.02
+      ]
+    ],
+    "ordem_ambientes": [
+      "CB",
+      "CR",
+      "CE",
+      "CL",
+      "CE5",
+      "CE9",
+      "C10"
+    ],
+    "portais": [
+      "D61",
+      "D63",
+      "D60N",
+      "D73",
+      "D72",
+      "D70",
+      "D71"
+    ],
+    "comprimento_eixo_m": 36.7
+  },
+  {
+    "codigo": "F05",
+    "nome": "Estéril da CME à sala cirúrgica",
+    "perfil": "LIM",
+    "categoria_aula": "5 — Suprimentos e materiais limpos",
+    "origem": "M01 · frente das estantes",
+    "destino": "C10 · recebimento na entrada do paciente",
+    "controle": "Carro fechado entregue por equipe autorizada. Reservar a antecâmara e a entrada em janela sem transporte de pacientes.",
+    "cor": "#216844",
+    "pontos": [
+      [
+        22.15,
+        22.12
+      ],
+      [
+        23.1,
+        21.8
+      ],
+      [
+        25.2,
+        21.8
+      ],
+      [
+        25.2,
+        21.45
+      ],
+      [
+        28.12,
+        21.45
+      ],
+      [
+        28.12,
+        23.75
+      ]
+    ],
+    "ordem_ambientes": [
+      "M01",
+      "CR",
+      "C09",
+      "C10"
+    ],
+    "portais": [
+      "D56",
+      "D48",
+      "D49N"
+    ],
+    "comprimento_eixo_m": 8.67
+  },
+  {
+    "codigo": "F06",
+    "nome": "Instrumental usado via transferência norte",
+    "perfil": "SUJ",
+    "categoria_aula": "6 — Resíduos e materiais contaminados",
+    "origem": "C10 · lado livre da mesa cirúrgica",
+    "destino": "M03 · recepção do instrumental",
+    "controle": "Acondicionar e lacrar na origem. Usar D75/D76, manter a passagem do CB livre e entregar diretamente em M03.",
+    "cor": "#9A3B36",
+    "pontos": [
+      [
+        28.38,
+        27
+      ],
+      [
+        28.12,
+        27
+      ],
+      [
+        28.12,
+        30
+      ],
+      [
+        19,
+        30
+      ],
+      [
+        19,
+        27.5
+      ]
+    ],
+    "ordem_ambientes": [
+      "C10",
+      "CT",
+      "M03"
+    ],
+    "portais": [
+      "D75",
+      "D76",
+      "D58"
+    ],
+    "comprimento_eixo_m": 14.88
+  },
+  {
+    "codigo": "F07",
+    "nome": "Resíduos do expurgo ao abrigo",
+    "perfil": "SUJ",
+    "categoria_aula": "6 — Resíduos e materiais contaminados",
+    "origem": "C12 · ponto de coleta junto ao carro",
+    "destino": "T02 · abrigo de resíduos",
+    "controle": "Segregação na origem e carro fechado. Usar faixa de serviço e programar recebimento no abrigo.",
+    "cor": "#9A3B36",
+    "pontos": [
+      [
+        31.25,
+        9.8
+      ],
+      [
+        31.25,
+        9.3
+      ],
+      [
+        33.6,
+        9.3
+      ],
+      [
+        33.6,
+        10
+      ],
+      [
+        35.3,
+        10
+      ],
+      [
+        35.3,
+        31.15
+      ],
+      [
+        32,
+        31.15
+      ],
+      [
+        32,
+        33
+      ]
+    ],
+    "ordem_ambientes": [
+      "C12",
+      "CS",
+      "T02"
+    ],
+    "portais": [
+      "D54",
+      "D59",
+      "D-T02"
+    ],
+    "comprimento_eixo_m": 31.55
+  },
+  {
+    "codigo": "F08",
+    "nome": "Remoção assistida da RPA ao embarque leste",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "C11 · RPA",
+    "destino": "Embarque leste · ambulância",
+    "controle": "Evento clínico assistido prioritário. Bloquear temporariamente o cruzamento entre D31 e D35.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        21.4,
+        16
+      ],
+      [
+        25.2,
+        16
+      ],
+      [
+        25.2,
+        6.2
+      ],
+      [
+        36.8,
+        6.2
+      ]
+    ],
+    "ordem_ambientes": [
+      "C11",
+      "CR",
+      "CP"
+    ],
+    "portais": [
+      "D50",
+      "D45",
+      "D35"
+    ],
+    "comprimento_eixo_m": 25.2,
+    "inicio_maca": [
+      21.4,
+      16
+    ]
+  },
+  {
+    "codigo": "F09",
+    "nome": "Processamento unidirecional por barreiras da CME",
+    "perfil": "LIM",
+    "categoria_aula": "5 — Suprimentos e materiais limpos",
+    "origem": "M03 · carga contaminada",
+    "destino": "M01 · descarga esterilizada",
+    "controle": "Representa o transporte da carga nas barreiras LAV e AUT. Higienização, preparo/embalagem e esterilização antes da guarda.",
+    "cor": "#216844",
+    "pontos": [
+      [
+        20.2,
+        27.5
+      ],
+      [
+        20.2,
+        24.8
+      ],
+      [
+        20.2,
+        21.8
+      ]
+    ],
+    "ordem_ambientes": [
+      "M03",
+      "M02",
+      "M01"
+    ],
+    "portais": [],
+    "comprimento_eixo_m": 5.7,
+    "trajetoria": "material_barreira",
+    "equipamentos_barreira": [
+      "M03-LAV",
+      "M02-AUT"
+    ]
+  },
+  {
+    "codigo": "F10",
+    "nome": "Instrumental APS contaminado à CME",
+    "perfil": "SUJ",
+    "categoria_aula": "6 — Resíduos e materiais contaminados",
+    "origem": "U14 · curativos, via U08",
+    "destino": "M03 · recepção do instrumental",
+    "controle": "Lacrar em U14. U08 é apoio de utilidades; saída norte em janela sem tráfego público e entrega pelo D58.",
+    "cor": "#9A3B36",
+    "pontos": [
+      [
+        4.18,
+        7.78
+      ],
+      [
+        4.96,
+        7.78
+      ],
+      [
+        5.31,
+        7.34
+      ],
+      [
+        5.66,
+        7.23
+      ],
+      [
+        6.9,
+        7.23
+      ],
+      [
+        6.9,
+        14
+      ],
+      [
+        4.25,
+        14
+      ],
+      [
+        6.9,
+        14
+      ],
+      [
+        6.9,
+        30.53
+      ],
+      [
+        19,
+        30.53
+      ],
+      [
+        19,
+        27.5
+      ]
+    ],
+    "ordem_ambientes": [
+      "U14",
+      "UC",
+      "U08",
+      "UC",
+      "M03"
+    ],
+    "portais": [
+      "D10",
+      "D12",
+      "D12",
+      "D28",
+      "D58"
+    ],
+    "comprimento_eixo_m": 46.68
+  },
+  {
+    "codigo": "F11",
+    "nome": "Distribuição estéril para APS pelo norte",
+    "perfil": "LIM",
+    "categoria_aula": "5 — Suprimentos e materiais limpos",
+    "origem": "M01 · armazenamento estéril",
+    "destino": "U21 · entrega a almoxarifado APS",
+    "controle": "Transporte fechado pela galeria ML e pátio. Coordenar conflitos com coleta suja, inclusive no pátio norte.",
+    "cor": "#216844",
+    "pontos": [
+      [
+        17.3,
+        22.1
+      ],
+      [
+        16.9,
+        22.1
+      ],
+      [
+        16.9,
+        30.95
+      ],
+      [
+        1.6,
+        30.95
+      ],
+      [
+        1.6,
+        27.5
+      ]
+    ],
+    "ordem_ambientes": [
+      "M01",
+      "ML",
+      "U21"
+    ],
+    "portais": [
+      "D65",
+      "D66",
+      "D-ALM"
+    ],
+    "comprimento_eixo_m": 28.0
+  },
+  {
+    "codigo": "F12",
+    "nome": "Acompanhante da entrada à espera cirúrgica",
+    "perfil": "APO",
+    "categoria_aula": "3 — Acompanhantes e visitantes",
+    "origem": "Acesso de pacientes CC",
+    "destino": "C01 · assentos de espera",
+    "controle": "Orientação em recepção. Acompanhante permanece na espera, fora de CP e CR.",
+    "cor": "#645579",
+    "pontos": [
+      [
+        19.7,
+        -2
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        21.4,
+        1.8
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        18.3,
+        1.8
+      ],
+      [
+        18.3,
+        3.7
+      ]
+    ],
+    "ordem_ambientes": [
+      "C01"
+    ],
+    "portais": [
+      "D30"
+    ],
+    "comprimento_eixo_m": 10.5
+  },
+  {
+    "codigo": "F13",
+    "nome": "Manutenção do apoio técnico pelo norte",
+    "perfil": "APO",
+    "categoria_aula": "4 — Corpo clínico e funcionários",
+    "origem": "Pátio técnico leste/norte",
+    "destino": "C14 · frentes de inspeção de IT e QN",
+    "controle": "Acesso externo controlado. Coordenar manutenção com a coleta. Validar folgas de serviço e fabricante dos quadros.",
+    "cor": "#645579",
+    "pontos": [
+      [
+        36.8,
+        30.22
+      ],
+      [
+        33.6,
+        30.22
+      ],
+      [
+        33.6,
+        28.6
+      ],
+      [
+        33.92,
+        28.6
+      ],
+      [
+        33.92,
+        27.65
+      ],
+      [
+        33.92,
+        21.7
+      ],
+      [
+        33.5,
+        21.7
+      ]
+    ],
+    "ordem_ambientes": [
+      "C14"
+    ],
+    "portais": [
+      "D74"
+    ],
+    "comprimento_eixo_m": 12.46
+  },
+  {
+    "codigo": "F14",
+    "nome": "Resíduos APS via utilidades e pátio norte",
+    "perfil": "SUJ",
+    "categoria_aula": "6 — Resíduos e materiais contaminados",
+    "origem": "U14 · curativos, via U08",
+    "destino": "T02 · abrigo de resíduos",
+    "controle": "Segregar na origem e acondicionar antes do transporte. Janela reservada na UC e no acesso comum ao abrigo.",
+    "cor": "#9A3B36",
+    "pontos": [
+      [
+        4.18,
+        7.78
+      ],
+      [
+        4.96,
+        7.78
+      ],
+      [
+        5.31,
+        7.34
+      ],
+      [
+        5.66,
+        7.23
+      ],
+      [
+        6.9,
+        7.23
+      ],
+      [
+        6.9,
+        14
+      ],
+      [
+        4.25,
+        14
+      ],
+      [
+        6.9,
+        14
+      ],
+      [
+        6.9,
+        35.85
+      ],
+      [
+        35.6,
+        35.85
+      ],
+      [
+        35.6,
+        31.15
+      ],
+      [
+        32,
+        31.15
+      ],
+      [
+        32,
+        33
+      ]
+    ],
+    "ordem_ambientes": [
+      "U14",
+      "UC",
+      "U08",
+      "UC",
+      "T02"
+    ],
+    "portais": [
+      "D10",
+      "D12",
+      "D12",
+      "D28",
+      "D-T02"
+    ],
+    "comprimento_eixo_m": 75.72
+  },
+  {
+    "codigo": "F15",
+    "nome": "Alta assistida pela troca e recepção",
+    "perfil": "CIR",
+    "categoria_aula": "2 — Paciente interno / transporte assistido",
+    "origem": "C11 · RPA",
+    "destino": "Saída de pacientes CC",
+    "controle": "Alta após liberação clínica. Recuperar pertences em C05 e orientar saída pelo C01. Traçado ambulante assistido.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        21.4,
+        16
+      ],
+      [
+        25.2,
+        16
+      ],
+      [
+        25.2,
+        18.1
+      ],
+      [
+        28.12,
+        18.1
+      ],
+      [
+        25.2,
+        18.1
+      ],
+      [
+        25.2,
+        6.2
+      ],
+      [
+        20,
+        6.2
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        19.7,
+        3
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        21.4,
+        1.8
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        19.7,
+        -2
+      ]
+    ],
+    "ordem_ambientes": [
+      "C11",
+      "CR",
+      "C05",
+      "CR",
+      "CP",
+      "C01"
+    ],
+    "portais": [
+      "D50",
+      "D40",
+      "D40",
+      "D45",
+      "D31",
+      "D30"
+    ],
+    "comprimento_eixo_m": 40.74
+  },
+  {
+    "codigo": "F16",
+    "nome": "Consulta APS pela escuta e consultório",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso público APS",
+    "destino": "U05 · área de atendimento",
+    "controle": "Identificação em U01, escuta em U12 e chamada até o consultório U05.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        6.9,
+        -3
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        5.02,
+        3.6
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        10.73
+      ],
+      [
+        8.31,
+        10.73
+      ],
+      [
+        8.51,
+        10.87
+      ],
+      [
+        8.79,
+        11.03
+      ],
+      [
+        9.3,
+        11.08
+      ],
+      [
+        8.79,
+        11.03
+      ],
+      [
+        8.51,
+        10.87
+      ],
+      [
+        8.31,
+        10.73
+      ],
+      [
+        6.9,
+        10.73
+      ],
+      [
+        6.9,
+        15
+      ],
+      [
+        9.3,
+        15
+      ]
+    ],
+    "ordem_ambientes": [
+      "U02",
+      "U01",
+      "UC",
+      "U12",
+      "UC",
+      "U05"
+    ],
+    "portais": [
+      "D01",
+      "D05",
+      "D02",
+      "D21",
+      "D21",
+      "D22"
+    ],
+    "comprimento_eixo_m": 29.14
+  },
+  {
+    "codigo": "F17",
+    "nome": "Saída da consulta APS pela recepção",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "U05 · área de atendimento",
+    "destino": "Acesso público APS",
+    "controle": "Orientar retorno e saída por U01.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        9.3,
+        15
+      ],
+      [
+        6.9,
+        15
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        -3
+      ]
+    ],
+    "ordem_ambientes": [
+      "U05",
+      "UC",
+      "U01",
+      "U02"
+    ],
+    "portais": [
+      "D22",
+      "D02",
+      "D05",
+      "D01"
+    ],
+    "comprimento_eixo_m": 20.4
+  },
+  {
+    "codigo": "F18",
+    "nome": "Saída da vacinação pela recepção",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "U13 · posto de vacinação",
+    "destino": "Acesso público APS",
+    "controle": "Liberação após orientação; retorno por U01.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        9.7,
+        7.72
+      ],
+      [
+        9.7,
+        6.95
+      ],
+      [
+        6.9,
+        6.95
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        -3
+      ]
+    ],
+    "ordem_ambientes": [
+      "U13",
+      "UC",
+      "U01",
+      "U02"
+    ],
+    "portais": [
+      "D20",
+      "D02",
+      "D05",
+      "D01"
+    ],
+    "comprimento_eixo_m": 13.52
+  },
+  {
+    "codigo": "F19",
+    "nome": "Remoção eventual após óbito",
+    "perfil": "APO",
+    "categoria_aula": "7 — Remoção eventual após óbito",
+    "origem": "C11 · RPA",
+    "destino": "D35 · embarque leste reservado",
+    "controle": "Cenário eventual condicionado à validação institucional. Transferência coberta e acompanhada, com CP e embarque exclusivos, fechamento de visadas e bloqueio de público. Sem necrotério no programa.",
+    "cor": "#645579",
+    "pontos": [
+      [
+        21.4,
+        16
+      ],
+      [
+        25.2,
+        16
+      ],
+      [
+        25.2,
+        6.2
+      ],
+      [
+        36.8,
+        6.2
+      ]
+    ],
+    "ordem_ambientes": [
+      "C11",
+      "CR",
+      "CP"
+    ],
+    "portais": [
+      "D50",
+      "D45",
+      "D35"
+    ],
+    "comprimento_eixo_m": 25.2,
+    "contingencia": true
+  },
+  {
+    "codigo": "F20",
+    "nome": "Dispensação na farmácia APS",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso público APS",
+    "destino": "U19 · frente livre da bancada",
+    "controle": "Chamada em U01. Dispensação orientada sem acessar corredor técnico.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        6.9,
+        -3
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        5.02,
+        3.6
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        4.1
+      ],
+      [
+        9.85,
+        4.1
+      ],
+      [
+        9.85,
+        1.62
+      ]
+    ],
+    "ordem_ambientes": [
+      "U02",
+      "U01",
+      "U19"
+    ],
+    "portais": [
+      "D01",
+      "D05",
+      "D06"
+    ],
+    "comprimento_eixo_m": 16.29
+  },
+  {
+    "codigo": "F21",
+    "nome": "Curativos e procedimentos APS",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso público APS",
+    "destino": "U14 · aproximação da maca",
+    "controle": "Chamada em U01. Acesso a U14 sob orientação.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        6.9,
+        -3
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        5.02,
+        3.6
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        7.23
+      ],
+      [
+        5.66,
+        7.23
+      ],
+      [
+        5.31,
+        7.34
+      ],
+      [
+        4.96,
+        7.78
+      ],
+      [
+        4.18,
+        7.78
+      ],
+      [
+        1.98,
+        7.78
+      ]
+    ],
+    "ordem_ambientes": [
+      "U02",
+      "U01",
+      "UC",
+      "U14"
+    ],
+    "portais": [
+      "D01",
+      "D05",
+      "D02",
+      "D10"
+    ],
+    "comprimento_eixo_m": 19.14
+  },
+  {
+    "codigo": "F22",
+    "nome": "Medicação e coleta APS",
+    "perfil": "APS",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso público APS",
+    "destino": "U15 · área de atendimento",
+    "controle": "Chamada em U01. Entrada orientada e atendimento em U15.",
+    "cor": "#14647C",
+    "pontos": [
+      [
+        6.9,
+        -3
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        5.02,
+        3.6
+      ],
+      [
+        6.9,
+        3.6
+      ],
+      [
+        6.9,
+        10.5
+      ],
+      [
+        4.65,
+        10.5
+      ],
+      [
+        2.95,
+        10.5
+      ]
+    ],
+    "ordem_ambientes": [
+      "U02",
+      "U01",
+      "UC",
+      "U15"
+    ],
+    "portais": [
+      "D01",
+      "D05",
+      "D02",
+      "D11"
+    ],
+    "comprimento_eixo_m": 21.21
+  },
+  {
+    "codigo": "F23",
+    "nome": "Avaliação pré-anestésica ambulatorial",
+    "perfil": "CIR",
+    "categoria_aula": "1 — Paciente externo",
+    "origem": "Acesso de pacientes CC",
+    "destino": "C02 · área de avaliação ambulatorial",
+    "controle": "Atendimento programado e orientado em C02. Alta ambulatorial retorna por C01. Acesso D45 reservado a pacientes liberados.",
+    "cor": "#3154AE",
+    "pontos": [
+      [
+        19.7,
+        -2
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        21.4,
+        1.8
+      ],
+      [
+        19.7,
+        1.8
+      ],
+      [
+        19.7,
+        3
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        20,
+        6.2
+      ],
+      [
+        26.5,
+        6.2
+      ],
+      [
+        26.5,
+        2.35
+      ],
+      [
+        25.95,
+        2.35
+      ]
+    ],
+    "ordem_ambientes": [
+      "C01",
+      "CP",
+      "C02"
+    ],
+    "portais": [
+      "D30",
+      "D31",
+      "D32"
+    ],
+    "comprimento_eixo_m": 22.8
+  },
+  {
+    "codigo": "F24",
+    "nome": "Equipe CME à recepção e limpeza",
+    "perfil": "EQP",
+    "categoria_aula": "4 — Corpo clínico e funcionários",
+    "origem": "Pátio técnico norte",
+    "destino": "M03 · posto de recepção e limpeza",
+    "controle": "D58 atende equipe dedicada e carga usada em momentos distintos. Entrada após paramentação aprovada. Sem passagem de pessoas pelas barreiras.",
+    "cor": "#865114",
+    "pontos": [
+      [
+        20.7,
+        31.4
+      ],
+      [
+        19,
+        31.4
+      ],
+      [
+        19,
+        27.5
+      ],
+      [
+        20.5,
+        27.5
+      ]
+    ],
+    "ordem_ambientes": [
+      "M03"
+    ],
+    "portais": [
+      "D58"
+    ],
+    "comprimento_eixo_m": 7.1
+  }
+]

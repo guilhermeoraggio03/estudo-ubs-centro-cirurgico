@@ -1,0 +1,275 @@
+{
+  "sketchup": "17.2.2555",
+  "bytes": 18628034,
+  "contagens": {
+    "Ambiente": 53,
+    "Equipamento": 182,
+    "Porta": 61,
+    "PontoV06": 131
+  },
+  "reposicionamentos": {
+    "U14-S0": {
+      "origem": [
+        4.6,
+        6.9,
+        0.45,
+        0.45
+      ],
+      "destino": [
+        4.6,
+        6.72,
+        0.45,
+        0.45
+      ],
+      "giro": 0.0,
+      "medido_em_planta_m": [
+        4.6,
+        6.72,
+        0.45,
+        0.45
+      ]
+    },
+    "C14-IT": {
+      "origem": [
+        32.78,
+        27.82,
+        1.35,
+        0.5
+      ],
+      "destino": [
+        32.78,
+        27.1,
+        0.5,
+        1.35
+      ],
+      "giro": 90.0,
+      "medido_em_planta_m": [
+        32.78,
+        27.1,
+        0.5,
+        1.35
+      ]
+    },
+    "PT-IL-C14?": {
+      "origem": [
+        32.68,
+        27.152
+      ],
+      "destino": [
+        32.68,
+        26.702
+      ]
+    }
+  },
+  "total_cenas": 38,
+  "percursos": [
+    {
+      "codigo": "F01",
+      "cena": "F01 Vacinação APS pela recepção",
+      "camada_visivel": [
+        "F01"
+      ],
+      "simbolos": 24
+    },
+    {
+      "codigo": "F02",
+      "cena": "F02 Admissão cirúrgica, troca e entrada em cirurgia",
+      "camada_visivel": [
+        "F02"
+      ],
+      "simbolos": 48
+    },
+    {
+      "codigo": "F03",
+      "cena": "F03 Retorno assistido da cirurgia à RPA",
+      "camada_visivel": [
+        "F03"
+      ],
+      "simbolos": 22
+    },
+    {
+      "codigo": "F03A",
+      "cena": "F03A Posicionamento da maca junto à cabeceira RPA 1",
+      "camada_visivel": [
+        "F03A"
+      ],
+      "simbolos": 26
+    },
+    {
+      "codigo": "F03B",
+      "cena": "F03B Posicionamento da maca junto à cabeceira RPA 2",
+      "camada_visivel": [
+        "F03B"
+      ],
+      "simbolos": 7
+    },
+    {
+      "codigo": "F04",
+      "cena": "F04 Equipe pela barreira, preparo e escovação",
+      "camada_visivel": [
+        "F04"
+      ],
+      "simbolos": 44
+    },
+    {
+      "codigo": "F05",
+      "cena": "F05 Estéril da CME à sala cirúrgica",
+      "camada_visivel": [
+        "F05"
+      ],
+      "simbolos": 18
+    },
+    {
+      "codigo": "F06",
+      "cena": "F06 Instrumental usado via transferência norte",
+      "camada_visivel": [
+        "F06"
+      ],
+      "simbolos": 19
+    },
+    {
+      "codigo": "F07",
+      "cena": "F07 Resíduos do expurgo ao abrigo",
+      "camada_visivel": [
+        "F07"
+      ],
+      "simbolos": 31
+    },
+    {
+      "codigo": "F08",
+      "cena": "F08 Remoção assistida da RPA ao embarque leste",
+      "camada_visivel": [
+        "F08"
+      ],
+      "simbolos": 21
+    },
+    {
+      "codigo": "F09",
+      "cena": "F09 Processamento unidirecional por barreiras da CME",
+      "camada_visivel": [
+        "F09"
+      ],
+      "simbolos": 11
+    },
+    {
+      "codigo": "F10",
+      "cena": "F10 Instrumental APS contaminado à CME",
+      "camada_visivel": [
+        "F10"
+      ],
+      "simbolos": 46
+    },
+    {
+      "codigo": "F11",
+      "cena": "F11 Distribuição estéril para APS pelo norte",
+      "camada_visivel": [
+        "F11"
+      ],
+      "simbolos": 24
+    },
+    {
+      "codigo": "F12",
+      "cena": "F12 Acompanhante da entrada à espera cirúrgica",
+      "camada_visivel": [
+        "F12"
+      ],
+      "simbolos": 19
+    },
+    {
+      "codigo": "F13",
+      "cena": "F13 Manutenção do apoio técnico pelo norte",
+      "camada_visivel": [
+        "F13"
+      ],
+      "simbolos": 22
+    },
+    {
+      "codigo": "F14",
+      "cena": "F14 Resíduos APS via utilidades e pátio norte",
+      "camada_visivel": [
+        "F14"
+      ],
+      "simbolos": 62
+    },
+    {
+      "codigo": "F15",
+      "cena": "F15 Alta assistida pela troca e recepção",
+      "camada_visivel": [
+        "F15"
+      ],
+      "simbolos": 49
+    },
+    {
+      "codigo": "F16",
+      "cena": "F16 Consulta APS pela escuta e consultório",
+      "camada_visivel": [
+        "F16"
+      ],
+      "simbolos": 45
+    },
+    {
+      "codigo": "F17",
+      "cena": "F17 Saída da consulta APS pela recepção",
+      "camada_visivel": [
+        "F17"
+      ],
+      "simbolos": 19
+    },
+    {
+      "codigo": "F18",
+      "cena": "F18 Saída da vacinação pela recepção",
+      "camada_visivel": [
+        "F18"
+      ],
+      "simbolos": 18
+    },
+    {
+      "codigo": "F19",
+      "cena": "F19 Remoção eventual após óbito",
+      "camada_visivel": [
+        "F19"
+      ],
+      "simbolos": 21
+    },
+    {
+      "codigo": "F20",
+      "cena": "F20 Dispensação na farmácia APS",
+      "camada_visivel": [
+        "F20"
+      ],
+      "simbolos": 24
+    },
+    {
+      "codigo": "F21",
+      "cena": "F21 Curativos e procedimentos APS",
+      "camada_visivel": [
+        "F21"
+      ],
+      "simbolos": 30
+    },
+    {
+      "codigo": "F22",
+      "cena": "F22 Medicação e coleta APS",
+      "camada_visivel": [
+        "F22"
+      ],
+      "simbolos": 25
+    },
+    {
+      "codigo": "F23",
+      "cena": "F23 Avaliação pré-anestésica ambulatorial",
+      "camada_visivel": [
+        "F23"
+      ],
+      "simbolos": 33
+    },
+    {
+      "codigo": "F24",
+      "cena": "F24 Equipe CME à recepção e limpeza",
+      "camada_visivel": [
+        "F24"
+      ],
+      "simbolos": 13
+    }
+  ]
+}

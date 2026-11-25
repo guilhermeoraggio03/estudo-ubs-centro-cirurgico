@@ -1,0 +1,2208 @@
+[
+  {
+    "codigo": "F01",
+    "nome": "Vacinação APS pela recepção",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "EXT-D01",
+      "U02",
+      "U01",
+      "UC",
+      "U13"
+    ],
+    "portas": [
+      "D01",
+      "D05",
+      "D02",
+      "D20"
+    ],
+    "travessias": [
+      {
+        "codigo": "D01",
+        "de": "EXT-D01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 3.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U02",
+        "para": "U01",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 5.9,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "U01",
+        "para": "UC",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 12.06,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D20",
+        "de": "UC",
+        "para": "U13",
+        "xy": [
+          8.2,
+          6.95
+        ],
+        "distancia_m": 15.01,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          -3.0
+        ],
+        "fim_xy": [
+          6.9,
+          -4.440892098500626e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D01"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      6.9,
+      -3
+    ],
+    "fim_xy": [
+      9.7,
+      7.72
+    ],
+    "comprimento_eixo_m": 17.28,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F02",
+    "nome": "Admissão cirúrgica, troca e entrada em cirurgia",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "EXT-D30",
+      "C01",
+      "CP",
+      "CR",
+      "C05",
+      "C09",
+      "C10"
+    ],
+    "portas": [
+      "D30",
+      "D31",
+      "D45",
+      "D40",
+      "D41",
+      "D49N"
+    ],
+    "travessias": [
+      {
+        "codigo": "D30",
+        "de": "EXT-D30",
+        "para": "C01",
+        "xy": [
+          19.7,
+          0.1
+        ],
+        "distancia_m": 2.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D31",
+        "de": "C01",
+        "para": "CP",
+        "xy": [
+          20.0,
+          4.9
+        ],
+        "distancia_m": 10.6,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D45",
+        "de": "CP",
+        "para": "CR",
+        "xy": [
+          25.2,
+          7.5
+        ],
+        "distancia_m": 18.4,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D40",
+        "de": "CR",
+        "para": "C05",
+        "xy": [
+          26.5,
+          18.1
+        ],
+        "distancia_m": 30.3,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D41",
+        "de": "C05",
+        "para": "C09",
+        "xy": [
+          28.12,
+          20.3
+        ],
+        "distancia_m": 34.12,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D49N",
+        "de": "C09",
+        "para": "C10",
+        "xy": [
+          28.12,
+          22.7
+        ],
+        "distancia_m": 36.52,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D30"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          19.7,
+          -2.0
+        ],
+        "fim_xy": [
+          19.7,
+          -2.220446049250313e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D30"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      19.7,
+      -2
+    ],
+    "fim_xy": [
+      28.38,
+      25.4
+    ],
+    "comprimento_eixo_m": 39.48,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F03",
+    "nome": "Retorno assistido da cirurgia à RPA",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "C10",
+      "C09",
+      "CR",
+      "C11"
+    ],
+    "portas": [
+      "D49N",
+      "D48",
+      "D50"
+    ],
+    "travessias": [
+      {
+        "codigo": "D49N",
+        "de": "C10",
+        "para": "C09",
+        "xy": [
+          28.12,
+          22.7
+        ],
+        "distancia_m": 2.96,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D48",
+        "de": "C09",
+        "para": "CR",
+        "xy": [
+          26.5,
+          21.45
+        ],
+        "distancia_m": 5.83,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D50",
+        "de": "CR",
+        "para": "C11",
+        "xy": [
+          23.9,
+          16.0
+        ],
+        "distancia_m": 13.88,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [],
+    "entradas_reais": [],
+    "saidas_reais": [],
+    "inicio_xy": [
+      28.38,
+      25.4
+    ],
+    "fim_xy": [
+      21.4,
+      16
+    ],
+    "comprimento_eixo_m": 16.38,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F03A",
+    "nome": "Posicionamento da maca junto à cabeceira RPA 1",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "C11"
+    ],
+    "portas": [],
+    "travessias": [],
+    "fora": [],
+    "entradas_reais": [],
+    "saidas_reais": [],
+    "inicio_xy": [
+      21.4,
+      16
+    ],
+    "fim_xy": [
+      18.56,
+      17.04
+    ],
+    "comprimento_eixo_m": 4.171,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F03B",
+    "nome": "Posicionamento da maca junto à cabeceira RPA 2",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "C11"
+    ],
+    "portas": [],
+    "travessias": [],
+    "fora": [],
+    "entradas_reais": [],
+    "saidas_reais": [],
+    "inicio_xy": [
+      21.4,
+      16
+    ],
+    "fim_xy": [
+      21.12,
+      17.05
+    ],
+    "comprimento_eixo_m": 1.13,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F04",
+    "nome": "Equipe pela barreira, preparo e escovação",
+    "perfil_grafo": "equipe_cirurgica",
+    "sequencia": [
+      "EXT-D61",
+      "CB",
+      "CR",
+      "CE",
+      "CL",
+      "CE5",
+      "CE9",
+      "C10"
+    ],
+    "portas": [
+      "D61",
+      "D63",
+      "D60N",
+      "D73",
+      "D72",
+      "D70",
+      "D71"
+    ],
+    "travessias": [
+      {
+        "codigo": "D61",
+        "de": "EXT-D61",
+        "para": "CB",
+        "xy": [
+          25.2,
+          28.9
+        ],
+        "distancia_m": 2.45,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D63",
+        "de": "CB",
+        "para": "CR",
+        "xy": [
+          25.2,
+          23.3
+        ],
+        "distancia_m": 8.61,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D60N",
+        "de": "CR",
+        "para": "CE",
+        "xy": [
+          26.5,
+          15.0
+        ],
+        "distancia_m": 18.21,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D73",
+        "de": "CE",
+        "para": "CL",
+        "xy": [
+          32.5,
+          15.0
+        ],
+        "distancia_m": 24.21,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D72",
+        "de": "CL",
+        "para": "CE5",
+        "xy": [
+          32.5,
+          17.9
+        ],
+        "distancia_m": 29.21,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D70",
+        "de": "CE5",
+        "para": "CE9",
+        "xy": [
+          31.35,
+          20.3
+        ],
+        "distancia_m": 32.76,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D71",
+        "de": "CE9",
+        "para": "C10",
+        "xy": [
+          31.35,
+          22.7
+        ],
+        "distancia_m": 35.38,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D61"
+        ],
+        "extensao_m": 2.35,
+        "inicio_xy": [
+          25.2,
+          31.35
+        ],
+        "fim_xy": [
+          25.2,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D61"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      25.2,
+      31.35
+    ],
+    "fim_xy": [
+      31.35,
+      24.02
+    ],
+    "comprimento_eixo_m": 36.7,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F05",
+    "nome": "Estéril da CME à sala cirúrgica",
+    "perfil_grafo": "limpo_cc",
+    "sequencia": [
+      "M01",
+      "CR",
+      "C09",
+      "C10"
+    ],
+    "portas": [
+      "D56",
+      "D48",
+      "D49N"
+    ],
+    "travessias": [
+      {
+        "codigo": "D56",
+        "de": "M01",
+        "para": "CR",
+        "xy": [
+          23.9,
+          21.8
+        ],
+        "distancia_m": 1.802,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D48",
+        "de": "CR",
+        "para": "C09",
+        "xy": [
+          26.5,
+          21.45
+        ],
+        "distancia_m": 4.752,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D49N",
+        "de": "C09",
+        "para": "C10",
+        "xy": [
+          28.12,
+          22.7
+        ],
+        "distancia_m": 7.622,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [],
+    "entradas_reais": [],
+    "saidas_reais": [],
+    "inicio_xy": [
+      22.15,
+      22.12
+    ],
+    "fim_xy": [
+      28.12,
+      23.75
+    ],
+    "comprimento_eixo_m": 8.672,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F06",
+    "nome": "Instrumental usado via transferência norte",
+    "perfil_grafo": "instrumental_usado_cc",
+    "sequencia": [
+      "C10",
+      "CT",
+      "EXT-D76",
+      "EXT-D58",
+      "M03"
+    ],
+    "portas": [
+      "D75",
+      "D76",
+      "D58"
+    ],
+    "travessias": [
+      {
+        "codigo": "D75",
+        "de": "C10",
+        "para": "CT",
+        "xy": [
+          28.12,
+          28.9
+        ],
+        "distancia_m": 2.16,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D76",
+        "de": "CT",
+        "para": "EXT-D76",
+        "xy": [
+          26.5,
+          30.0
+        ],
+        "distancia_m": 4.88,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D58",
+        "de": "EXT-D58",
+        "para": "M03",
+        "xy": [
+          19.0,
+          28.9
+        ],
+        "distancia_m": 13.48,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D76",
+          "EXT-D58"
+        ],
+        "extensao_m": 8.4,
+        "inicio_xy": [
+          26.4,
+          30.0
+        ],
+        "fim_xy": [
+          19.0,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D58"
+    ],
+    "saidas_reais": [
+      "D76"
+    ],
+    "inicio_xy": [
+      28.38,
+      27
+    ],
+    "fim_xy": [
+      19,
+      27.5
+    ],
+    "comprimento_eixo_m": 14.88,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F07",
+    "nome": "Resíduos do expurgo ao abrigo",
+    "perfil_grafo": "residuos_cc",
+    "sequencia": [
+      "C12",
+      "CS",
+      "EXT-D59",
+      "EXT-D-T02",
+      "T02"
+    ],
+    "portas": [
+      "D54",
+      "D59",
+      "D-T02"
+    ],
+    "travessias": [
+      {
+        "codigo": "D54",
+        "de": "C12",
+        "para": "CS",
+        "xy": [
+          32.5,
+          9.3
+        ],
+        "distancia_m": 1.75,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D59",
+        "de": "CS",
+        "para": "EXT-D59",
+        "xy": [
+          34.7,
+          10.0
+        ],
+        "distancia_m": 4.65,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D-T02",
+        "de": "EXT-D-T02",
+        "para": "T02",
+        "xy": [
+          32.0,
+          31.9
+        ],
+        "distancia_m": 30.45,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D59",
+          "EXT-D-T02"
+        ],
+        "extensao_m": 25.6,
+        "inicio_xy": [
+          34.800000000000004,
+          10.0
+        ],
+        "fim_xy": [
+          32.0,
+          31.799999999999997
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D-T02"
+    ],
+    "saidas_reais": [
+      "D59"
+    ],
+    "inicio_xy": [
+      31.25,
+      9.8
+    ],
+    "fim_xy": [
+      32,
+      33
+    ],
+    "comprimento_eixo_m": 31.55,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F08",
+    "nome": "Remoção assistida da RPA ao embarque leste",
+    "perfil_grafo": "remocao",
+    "sequencia": [
+      "C11",
+      "CR",
+      "CP",
+      "EXT-D35"
+    ],
+    "portas": [
+      "D50",
+      "D45",
+      "D35"
+    ],
+    "travessias": [
+      {
+        "codigo": "D50",
+        "de": "C11",
+        "para": "CR",
+        "xy": [
+          23.9,
+          16.0
+        ],
+        "distancia_m": 2.5,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D45",
+        "de": "CR",
+        "para": "CP",
+        "xy": [
+          25.2,
+          7.5
+        ],
+        "distancia_m": 12.3,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D35",
+        "de": "CP",
+        "para": "EXT-D35",
+        "xy": [
+          34.7,
+          6.2
+        ],
+        "distancia_m": 23.1,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D35"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          34.800000000000004,
+          6.2
+        ],
+        "fim_xy": [
+          36.8,
+          6.2
+        ]
+      }
+    ],
+    "entradas_reais": [],
+    "saidas_reais": [
+      "D35"
+    ],
+    "inicio_xy": [
+      21.4,
+      16
+    ],
+    "fim_xy": [
+      36.8,
+      6.2
+    ],
+    "comprimento_eixo_m": 25.2,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F09",
+    "nome": "Processamento unidirecional por barreiras da CME",
+    "perfil_grafo": "processo_cme",
+    "sequencia": [
+      "M03",
+      "M02",
+      "M01"
+    ],
+    "portas": [
+      "M03-LAV",
+      "M02-AUT"
+    ],
+    "travessias": [
+      {
+        "codigo": "M03-LAV",
+        "de": "M03",
+        "para": "M02",
+        "xy": [
+          20.2,
+          26.1
+        ],
+        "distancia_m": 1.4,
+        "tipo": "equipamento_barreira"
+      },
+      {
+        "codigo": "M02-AUT",
+        "de": "M02",
+        "para": "M01",
+        "xy": [
+          20.2,
+          23.3
+        ],
+        "distancia_m": 4.2,
+        "tipo": "equipamento_barreira"
+      }
+    ],
+    "fora": [],
+    "entradas_reais": [],
+    "saidas_reais": [],
+    "inicio_xy": [
+      20.2,
+      27.5
+    ],
+    "fim_xy": [
+      20.2,
+      21.8
+    ],
+    "comprimento_eixo_m": 5.7,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F10",
+    "nome": "Instrumental APS contaminado à CME",
+    "perfil_grafo": "instrumental_usado_aps",
+    "sequencia": [
+      "U14",
+      "UC",
+      "U08",
+      "UC",
+      "EXT-D28",
+      "EXT-D58",
+      "M03"
+    ],
+    "portas": [
+      "D10",
+      "D12",
+      "D12",
+      "D28",
+      "D58"
+    ],
+    "travessias": [
+      {
+        "codigo": "D10",
+        "de": "U14",
+        "para": "UC",
+        "xy": [
+          5.5991,
+          7.2491
+        ],
+        "distancia_m": 1.645,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D12",
+        "de": "UC",
+        "para": "U08",
+        "xy": [
+          5.6,
+          14.0
+        ],
+        "distancia_m": 11.019,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D12",
+        "de": "U08",
+        "para": "UC",
+        "xy": [
+          5.6,
+          14.0
+        ],
+        "distancia_m": 13.719,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D28",
+        "de": "UC",
+        "para": "EXT-D28",
+        "xy": [
+          6.9,
+          28.9
+        ],
+        "distancia_m": 29.919,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D58",
+        "de": "EXT-D58",
+        "para": "M03",
+        "xy": [
+          19.0,
+          28.9
+        ],
+        "distancia_m": 45.279,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D28",
+          "EXT-D58"
+        ],
+        "extensao_m": 15.16,
+        "inicio_xy": [
+          6.9,
+          29.0
+        ],
+        "fim_xy": [
+          19.0,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D58"
+    ],
+    "saidas_reais": [
+      "D28"
+    ],
+    "inicio_xy": [
+      4.18,
+      7.78
+    ],
+    "fim_xy": [
+      19,
+      27.5
+    ],
+    "comprimento_eixo_m": 46.679,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F11",
+    "nome": "Distribuição estéril para APS pelo norte",
+    "perfil_grafo": "limpo_aps",
+    "sequencia": [
+      "M01",
+      "ML",
+      "EXT-D66",
+      "EXT-D-ALM",
+      "U21"
+    ],
+    "portas": [
+      "D65",
+      "D66",
+      "D-ALM"
+    ],
+    "travessias": [
+      {
+        "codigo": "D65",
+        "de": "M01",
+        "para": "ML",
+        "xy": [
+          16.9,
+          23.3
+        ],
+        "distancia_m": 1.6,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D66",
+        "de": "ML",
+        "para": "EXT-D66",
+        "xy": [
+          16.9,
+          28.9
+        ],
+        "distancia_m": 7.2,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D-ALM",
+        "de": "EXT-D-ALM",
+        "para": "U21",
+        "xy": [
+          1.6,
+          28.9
+        ],
+        "distancia_m": 26.6,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D66",
+          "EXT-D-ALM"
+        ],
+        "extensao_m": 19.2,
+        "inicio_xy": [
+          16.9,
+          29.0
+        ],
+        "fim_xy": [
+          1.6,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D-ALM"
+    ],
+    "saidas_reais": [
+      "D66"
+    ],
+    "inicio_xy": [
+      17.3,
+      22.1
+    ],
+    "fim_xy": [
+      1.6,
+      27.5
+    ],
+    "comprimento_eixo_m": 28.0,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F12",
+    "nome": "Acompanhante da entrada à espera cirúrgica",
+    "perfil_grafo": "acompanhante",
+    "sequencia": [
+      "EXT-D30",
+      "C01"
+    ],
+    "portas": [
+      "D30"
+    ],
+    "travessias": [
+      {
+        "codigo": "D30",
+        "de": "EXT-D30",
+        "para": "C01",
+        "xy": [
+          19.7,
+          0.1
+        ],
+        "distancia_m": 2.1,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D30"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          19.7,
+          -2.0
+        ],
+        "fim_xy": [
+          19.7,
+          -2.220446049250313e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D30"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      19.7,
+      -2
+    ],
+    "fim_xy": [
+      18.3,
+      3.7
+    ],
+    "comprimento_eixo_m": 10.5,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F13",
+    "nome": "Manutenção do apoio técnico pelo norte",
+    "perfil_grafo": "manutencao",
+    "sequencia": [
+      "EXT-D74",
+      "C14"
+    ],
+    "portas": [
+      "D74"
+    ],
+    "travessias": [
+      {
+        "codigo": "D74",
+        "de": "EXT-D74",
+        "para": "C14",
+        "xy": [
+          33.6,
+          28.9
+        ],
+        "distancia_m": 4.52,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D74"
+        ],
+        "extensao_m": 4.42,
+        "inicio_xy": [
+          36.8,
+          30.22
+        ],
+        "fim_xy": [
+          33.6,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D74"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      36.8,
+      30.22
+    ],
+    "fim_xy": [
+      33.5,
+      21.7
+    ],
+    "comprimento_eixo_m": 12.46,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F14",
+    "nome": "Resíduos APS via utilidades e pátio norte",
+    "perfil_grafo": "residuos_aps",
+    "sequencia": [
+      "U14",
+      "UC",
+      "U08",
+      "UC",
+      "EXT-D28",
+      "EXT-D-T02",
+      "T02"
+    ],
+    "portas": [
+      "D10",
+      "D12",
+      "D12",
+      "D28",
+      "D-T02"
+    ],
+    "travessias": [
+      {
+        "codigo": "D10",
+        "de": "U14",
+        "para": "UC",
+        "xy": [
+          5.5991,
+          7.2491
+        ],
+        "distancia_m": 1.645,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D12",
+        "de": "UC",
+        "para": "U08",
+        "xy": [
+          5.6,
+          14.0
+        ],
+        "distancia_m": 11.019,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D12",
+        "de": "U08",
+        "para": "UC",
+        "xy": [
+          5.6,
+          14.0
+        ],
+        "distancia_m": 13.719,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D28",
+        "de": "UC",
+        "para": "EXT-D28",
+        "xy": [
+          6.9,
+          28.9
+        ],
+        "distancia_m": 29.919,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D-T02",
+        "de": "EXT-D-T02",
+        "para": "T02",
+        "xy": [
+          32.0,
+          31.9
+        ],
+        "distancia_m": 74.619,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D28",
+          "EXT-D-T02"
+        ],
+        "extensao_m": 44.5,
+        "inicio_xy": [
+          6.9,
+          29.0
+        ],
+        "fim_xy": [
+          32.0,
+          31.800000000000004
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D-T02"
+    ],
+    "saidas_reais": [
+      "D28"
+    ],
+    "inicio_xy": [
+      4.18,
+      7.78
+    ],
+    "fim_xy": [
+      32,
+      33
+    ],
+    "comprimento_eixo_m": 75.719,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F15",
+    "nome": "Alta assistida pela troca e recepção",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "C11",
+      "CR",
+      "C05",
+      "CR",
+      "CP",
+      "C01",
+      "EXT-D30"
+    ],
+    "portas": [
+      "D50",
+      "D40",
+      "D40",
+      "D45",
+      "D31",
+      "D30"
+    ],
+    "travessias": [
+      {
+        "codigo": "D50",
+        "de": "C11",
+        "para": "CR",
+        "xy": [
+          23.9,
+          16.0
+        ],
+        "distancia_m": 2.5,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D40",
+        "de": "CR",
+        "para": "C05",
+        "xy": [
+          26.5,
+          18.1
+        ],
+        "distancia_m": 7.2,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D40",
+        "de": "C05",
+        "para": "CR",
+        "xy": [
+          26.5,
+          18.1
+        ],
+        "distancia_m": 10.44,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D45",
+        "de": "CR",
+        "para": "CP",
+        "xy": [
+          25.2,
+          7.5
+        ],
+        "distancia_m": 22.34,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D31",
+        "de": "CP",
+        "para": "C01",
+        "xy": [
+          20.0,
+          4.9
+        ],
+        "distancia_m": 30.14,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D30",
+        "de": "C01",
+        "para": "EXT-D30",
+        "xy": [
+          19.7,
+          0.1
+        ],
+        "distancia_m": 38.64,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D30"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          19.7,
+          2.886579864025407e-15
+        ],
+        "fim_xy": [
+          19.7,
+          -2.0
+        ]
+      }
+    ],
+    "entradas_reais": [],
+    "saidas_reais": [
+      "D30"
+    ],
+    "inicio_xy": [
+      21.4,
+      16
+    ],
+    "fim_xy": [
+      19.7,
+      -2
+    ],
+    "comprimento_eixo_m": 40.74,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F16",
+    "nome": "Consulta APS pela escuta e consultório",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "EXT-D01",
+      "U02",
+      "U01",
+      "UC",
+      "U12",
+      "UC",
+      "U05"
+    ],
+    "portas": [
+      "D01",
+      "D05",
+      "D02",
+      "D21",
+      "D21",
+      "D22"
+    ],
+    "travessias": [
+      {
+        "codigo": "D01",
+        "de": "EXT-D01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 3.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U02",
+        "para": "U01",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 5.9,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "U01",
+        "para": "UC",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 12.06,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D21",
+        "de": "UC",
+        "para": "U12",
+        "xy": [
+          8.2,
+          10.73
+        ],
+        "distancia_m": 18.79,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D21",
+        "de": "U12",
+        "para": "UC",
+        "xy": [
+          8.2,
+          10.73
+        ],
+        "distancia_m": 21.168,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D22",
+        "de": "UC",
+        "para": "U05",
+        "xy": [
+          8.2,
+          15.0
+        ],
+        "distancia_m": 28.038,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          -3.0
+        ],
+        "fim_xy": [
+          6.9,
+          -4.440892098500626e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D01"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      6.9,
+      -3
+    ],
+    "fim_xy": [
+      9.3,
+      15
+    ],
+    "comprimento_eixo_m": 29.138,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F17",
+    "nome": "Saída da consulta APS pela recepção",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "U05",
+      "UC",
+      "U01",
+      "U02",
+      "EXT-D01"
+    ],
+    "portas": [
+      "D22",
+      "D02",
+      "D05",
+      "D01"
+    ],
+    "travessias": [
+      {
+        "codigo": "D22",
+        "de": "U05",
+        "para": "UC",
+        "xy": [
+          8.2,
+          15.0
+        ],
+        "distancia_m": 1.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "UC",
+        "para": "U01",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 12.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 14.5,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D01",
+        "de": "U02",
+        "para": "EXT-D01",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 17.3,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          2.220446049250313e-15
+        ],
+        "fim_xy": [
+          6.9,
+          -3.0
+        ]
+      }
+    ],
+    "entradas_reais": [],
+    "saidas_reais": [
+      "D01"
+    ],
+    "inicio_xy": [
+      9.3,
+      15
+    ],
+    "fim_xy": [
+      6.9,
+      -3
+    ],
+    "comprimento_eixo_m": 20.4,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F18",
+    "nome": "Saída da vacinação pela recepção",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "U13",
+      "UC",
+      "U01",
+      "U02",
+      "EXT-D01"
+    ],
+    "portas": [
+      "D20",
+      "D02",
+      "D05",
+      "D01"
+    ],
+    "travessias": [
+      {
+        "codigo": "D20",
+        "de": "U13",
+        "para": "UC",
+        "xy": [
+          8.2,
+          6.95
+        ],
+        "distancia_m": 2.27,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "UC",
+        "para": "U01",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 5.22,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 7.62,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D01",
+        "de": "U02",
+        "para": "EXT-D01",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 10.42,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          4.440892098500626e-16
+        ],
+        "fim_xy": [
+          6.9,
+          -3.0
+        ]
+      }
+    ],
+    "entradas_reais": [],
+    "saidas_reais": [
+      "D01"
+    ],
+    "inicio_xy": [
+      9.7,
+      7.72
+    ],
+    "fim_xy": [
+      6.9,
+      -3
+    ],
+    "comprimento_eixo_m": 13.52,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F19",
+    "nome": "Remoção eventual após óbito",
+    "perfil_grafo": "obito",
+    "sequencia": [
+      "C11",
+      "CR",
+      "CP",
+      "EXT-D35"
+    ],
+    "portas": [
+      "D50",
+      "D45",
+      "D35"
+    ],
+    "travessias": [
+      {
+        "codigo": "D50",
+        "de": "C11",
+        "para": "CR",
+        "xy": [
+          23.9,
+          16.0
+        ],
+        "distancia_m": 2.5,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D45",
+        "de": "CR",
+        "para": "CP",
+        "xy": [
+          25.2,
+          7.5
+        ],
+        "distancia_m": 12.3,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D35",
+        "de": "CP",
+        "para": "EXT-D35",
+        "xy": [
+          34.7,
+          6.2
+        ],
+        "distancia_m": 23.1,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D35"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          34.800000000000004,
+          6.2
+        ],
+        "fim_xy": [
+          36.8,
+          6.2
+        ]
+      }
+    ],
+    "entradas_reais": [],
+    "saidas_reais": [
+      "D35"
+    ],
+    "inicio_xy": [
+      21.4,
+      16
+    ],
+    "fim_xy": [
+      36.8,
+      6.2
+    ],
+    "comprimento_eixo_m": 25.2,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F20",
+    "nome": "Dispensação na farmácia APS",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "EXT-D01",
+      "U02",
+      "U01",
+      "U19"
+    ],
+    "portas": [
+      "D01",
+      "D05",
+      "D06"
+    ],
+    "travessias": [
+      {
+        "codigo": "D01",
+        "de": "EXT-D01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 3.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U02",
+        "para": "U01",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 5.9,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D06",
+        "de": "U01",
+        "para": "U19",
+        "xy": [
+          8.2,
+          4.1
+        ],
+        "distancia_m": 12.16,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          -3.0
+        ],
+        "fim_xy": [
+          6.9,
+          -4.440892098500626e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D01"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      6.9,
+      -3
+    ],
+    "fim_xy": [
+      9.85,
+      1.62
+    ],
+    "comprimento_eixo_m": 16.29,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F21",
+    "nome": "Curativos e procedimentos APS",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "EXT-D01",
+      "U02",
+      "U01",
+      "UC",
+      "U14"
+    ],
+    "portas": [
+      "D01",
+      "D05",
+      "D02",
+      "D10"
+    ],
+    "travessias": [
+      {
+        "codigo": "D01",
+        "de": "EXT-D01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 3.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U02",
+        "para": "U01",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 5.9,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "U01",
+        "para": "UC",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 12.06,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D10",
+        "de": "UC",
+        "para": "U14",
+        "xy": [
+          5.5991,
+          7.2491
+        ],
+        "distancia_m": 15.294,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          -3.0
+        ],
+        "fim_xy": [
+          6.9,
+          -4.440892098500626e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D01"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      6.9,
+      -3
+    ],
+    "fim_xy": [
+      1.98,
+      7.78
+    ],
+    "comprimento_eixo_m": 19.139,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F22",
+    "nome": "Medicação e coleta APS",
+    "perfil_grafo": "publico_aps",
+    "sequencia": [
+      "EXT-D01",
+      "U02",
+      "U01",
+      "UC",
+      "U15"
+    ],
+    "portas": [
+      "D01",
+      "D05",
+      "D02",
+      "D11"
+    ],
+    "travessias": [
+      {
+        "codigo": "D01",
+        "de": "EXT-D01",
+        "para": "U02",
+        "xy": [
+          6.9,
+          0.1
+        ],
+        "distancia_m": 3.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D05",
+        "de": "U02",
+        "para": "U01",
+        "xy": [
+          6.9,
+          2.9
+        ],
+        "distancia_m": 5.9,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D02",
+        "de": "U01",
+        "para": "UC",
+        "xy": [
+          6.9,
+          5.3
+        ],
+        "distancia_m": 12.06,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D11",
+        "de": "UC",
+        "para": "U15",
+        "xy": [
+          5.6,
+          10.5
+        ],
+        "distancia_m": 18.56,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D01"
+        ],
+        "extensao_m": 3.0,
+        "inicio_xy": [
+          6.9,
+          -3.0
+        ],
+        "fim_xy": [
+          6.9,
+          -4.440892098500626e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D01"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      6.9,
+      -3
+    ],
+    "fim_xy": [
+      2.95,
+      10.5
+    ],
+    "comprimento_eixo_m": 21.21,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F23",
+    "nome": "Avaliação pré-anestésica ambulatorial",
+    "perfil_grafo": "paciente_cirurgico",
+    "sequencia": [
+      "EXT-D30",
+      "C01",
+      "CP",
+      "C02"
+    ],
+    "portas": [
+      "D30",
+      "D31",
+      "D32"
+    ],
+    "travessias": [
+      {
+        "codigo": "D30",
+        "de": "EXT-D30",
+        "para": "C01",
+        "xy": [
+          19.7,
+          0.1
+        ],
+        "distancia_m": 2.1,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D31",
+        "de": "C01",
+        "para": "CP",
+        "xy": [
+          20.0,
+          4.9
+        ],
+        "distancia_m": 10.6,
+        "tipo": "porta"
+      },
+      {
+        "codigo": "D32",
+        "de": "CP",
+        "para": "C02",
+        "xy": [
+          26.5,
+          4.9
+        ],
+        "distancia_m": 19.7,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D30"
+        ],
+        "extensao_m": 2.0,
+        "inicio_xy": [
+          19.7,
+          -2.0
+        ],
+        "fim_xy": [
+          19.7,
+          -2.220446049250313e-16
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D30"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      19.7,
+      -2
+    ],
+    "fim_xy": [
+      25.95,
+      2.35
+    ],
+    "comprimento_eixo_m": 22.8,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  },
+  {
+    "codigo": "F24",
+    "nome": "Equipe CME à recepção e limpeza",
+    "perfil_grafo": "equipe_cme",
+    "sequencia": [
+      "EXT-D58",
+      "M03"
+    ],
+    "portas": [
+      "D58"
+    ],
+    "travessias": [
+      {
+        "codigo": "D58",
+        "de": "EXT-D58",
+        "para": "M03",
+        "xy": [
+          19.0,
+          28.9
+        ],
+        "distancia_m": 4.2,
+        "tipo": "porta"
+      }
+    ],
+    "fora": [
+      {
+        "nos": [
+          "EXT-D58"
+        ],
+        "extensao_m": 4.1,
+        "inicio_xy": [
+          20.7,
+          31.4
+        ],
+        "fim_xy": [
+          19.0,
+          29.0
+        ]
+      }
+    ],
+    "entradas_reais": [
+      "D58"
+    ],
+    "saidas_reais": [],
+    "inicio_xy": [
+      20.7,
+      31.4
+    ],
+    "fim_xy": [
+      20.5,
+      27.5
+    ],
+    "comprimento_eixo_m": 7.1,
+    "parede_m": 0.0,
+    "valido": true,
+    "discrepancias": []
+  }
+]

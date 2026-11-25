@@ -1,0 +1,67 @@
+{
+  "maca_m": [
+    0.7,
+    2.0
+  ],
+  "margem_m": 0.07,
+  "translacao_max_m": 0.04,
+  "rotacao_graus": 5,
+  "resultados": [
+    {
+      "fluxo": "PREPARO_MESA_RPA1",
+      "passou": true,
+      "centros": 714,
+      "inicio": [
+        28.12,
+        18.1
+      ],
+      "fim": [
+        18.56,
+        17.04
+      ],
+      "primeiro_bloqueio": null
+    },
+    {
+      "fluxo": "RPA1_EMBARQUE",
+      "passou": true,
+      "centros": 742,
+      "inicio": [
+        18.56,
+        17.04
+      ],
+      "fim": [
+        36.8,
+        6.2
+      ],
+      "primeiro_bloqueio": null
+    },
+    {
+      "fluxo": "PREPARO_MESA_RPA2",
+      "passou": true,
+      "centros": 634,
+      "inicio": [
+        28.12,
+        18.1
+      ],
+      "fim": [
+        21.12,
+        17.05
+      ],
+      "primeiro_bloqueio": null
+    },
+    {
+      "fluxo": "RPA2_EMBARQUE",
+      "passou": true,
+      "centros": 662,
+      "inicio": [
+        21.12,
+        17.05
+      ],
+      "fim": [
+        36.8,
+        6.2
+      ],
+      "primeiro_bloqueio": null
+    }
+  ]
+}
