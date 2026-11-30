@@ -2,8 +2,8 @@
 
 | Arquivo | Uso |
 |---|---|
-| [Apresentação final · PowerPoint](APRESENTACAO_FINAL_V08.pptx?raw=true) | Editar os slides, consultar as notas do apresentador e projetar em 16:9. |
-| [Apresentação final · PDF](APRESENTACAO_FINAL_V08.pdf) | Projetar ou compartilhar a versão de leitura. |
+| [Apresentação final · PowerPoint](apresenta%C3%A7%C3%A3o%20instala%C3%A7%C3%B5es%20hospitalares.pptx?raw=true) | Editar os slides, consultar as notas do apresentador e projetar em 16:9. |
+| [Apresentação final · PDF](apresenta%C3%A7%C3%A3o%20instala%C3%A7%C3%B5es%20hospitalares.pdf) | Projetar ou compartilhar a versão de leitura. |
 | [Caderno de pranchas](CADERNO_PRANCHAS_V08.pdf) | Consultar ou imprimir as 46 folhas. |
 | [Modelo 3D](UBS_CC_V08_2017.skp?raw=true) | Baixar e abrir pelo menu **Arquivo → Abrir** do SketchUp 2017. |
 | [Mapa dos fluxos](MAPA_DOS_FLUXOS.html?raw=true) | Salvar o HTML no computador e abrir no navegador. Em **Tipo de percurso**, escolher o perfil e clicar em **Percorrer**. |

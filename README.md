@@ -6,7 +6,7 @@
 
 | O que você quer fazer? | Arquivo |
 |---|---|
-| Apresentar o projeto em aula | [Apresentação final · PowerPoint editável](01_Entrega_atual/APRESENTACAO_FINAL_V08.pptx?raw=true) · [Slides em PDF](01_Entrega_atual/APRESENTACAO_FINAL_V08.pdf) |
+| Apresentar o projeto em aula | [Apresentação final · PowerPoint editável](01_Entrega_atual/apresenta%C3%A7%C3%A3o%20instala%C3%A7%C3%B5es%20hospitalares.pptx?raw=true) · [Slides em PDF](01_Entrega_atual/apresenta%C3%A7%C3%A3o%20instala%C3%A7%C3%B5es%20hospitalares.pdf) |
 | Ver as 46 pranchas | [Caderno de plantas e instalações · PDF](01_Entrega_atual/CADERNO_PRANCHAS_V08.pdf) |
 | Abrir e editar o 3D | [Modelo · SketchUp 2017](01_Entrega_atual/UBS_CC_V08_2017.skp?raw=true) |
 | Percorrer a planta | [Mapa interativo · baixar HTML e abrir no navegador](01_Entrega_atual/MAPA_DOS_FLUXOS.html?raw=true) |
