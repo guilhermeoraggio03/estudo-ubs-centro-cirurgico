@@ -1,0 +1,121 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fluxos assistenciais · UBS e centro cirúrgico</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#20383c;font:15px/1.45 Inter,Segoe UI,Arial,sans-serif}header{background:#173d40;color:#fff;padding:18px 4vw;display:flex;align-items:baseline;gap:22px}h1{font-weight:600;font-size:clamp(22px,3vw,31px);margin:0;letter-spacing:-.035em}header span{color:#c7ded6}main{display:grid;grid-template-columns:minmax(310px,390px) 1fr;gap:16px;max-width:1700px;margin:auto;padding:18px 2vw}aside,.sheet{background:#fff;border:1px solid #d2dcd5;border-radius:12px;padding:17px}h2{font-size:21px;line-height:1.16;margin:16px 0 6px}h3{font-size:15px;margin:16px 0 5px}label{font-weight:600;display:block;margin:0 0 5px}select,button,input{font:inherit}select{width:100%;padding:8px 5px;background:#fafbf8;border:1px solid #9fb1ad;border-radius:5px;margin-bottom:10px}button{padding:6px 11px;border:1px solid #b5c4bf;border-radius:6px;background:#fff;color:#153d3d;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #196e86}button:hover{background:#edf4f1}button:disabled{opacity:.5;cursor:default}.sheet{padding:12px;align-self:start}.controls,.legend,.playbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.controls{justify-content:space-between}.legend{color:#526560;font-size:13px;gap:16px}.playbar{border-top:1px solid #dae3de;padding-top:12px}.playbar input{flex:1;min-width:100px;accent-color:#1b6b69}.scale{font-size:13px;color:#526560}.scene{display:block;width:100%;height:min(67vh,800px);min-height:365px;background:#f7f8f2;border-radius:6px;margin:9px 0;touch-action:pan-y}.route-ui{max-height:190px;overflow:auto;padding:0 0 0 22px}.route-ui button{border:0;text-align:left;padding:3px;font-size:14px}p{margin:5px 0 10px}.soft{font-size:13px;color:#516766}.details{padding:9px 11px;background:#edf4f0;border-radius:7px}.selected{font-weight:700;color:#005950}#position{min-width:80px;text-align:right}.spot{paint-order:stroke;stroke:#fff;stroke-width:.09;font:600 .38px Arial,sans-serif;fill:#32484c;pointer-events:none}.room{cursor:pointer}.room:hover{stroke:#34655c;stroke-width:.07}summary{cursor:pointer;color:#275854;font-weight:600}.footer{font-size:12px;color:#596966;padding:0 2vw 17px}.hide{display:none}
+@media(max-width:830px){main{grid-template-columns:1fr;padding:9px;gap:9px}.scene{height:60vh}aside{padding:12px}header{padding:13px;flex-wrap:wrap;gap:5px 12px}.sheet{grid-row:2}h2{font-size:19px}#sequence{max-height:125px}}
+.door-label{display:none}.door-group.inspected .door-label{display:inline}.door-group.inspected .door-symbol{stroke:#006957;stroke-width:.095}
+</style>
+<header><h1>Fluxos assistenciais</h1><span>Atenção primária e centro cirúrgico · V08</span></header>
+<main><aside>
+<label for="profile">Tipo de percurso</label><select id="profile"></select>
+<label for="route">Percurso</label><select id="route"></select>
+<h2 id="title"></h2><p id="ends"></p><p class="soft" id="kind"></p>
+<div class="details" id="control"></div>
+<details id="conflicts" style="margin-top:12px"><summary>Comparar cruzamentos e trechos compartilhados</summary><label for="pair">Segundo percurso</label><select id="pair"></select><p class="soft" id="risk"></p></details>
+<h3>Portas e barreiras na ordem do trajeto</h3><ol id="sequence" class="route-ui"></ol>
+<details id="room-panel"><summary>Consultar qualquer ambiente</summary><label for="room">Ambiente</label><select id="room"></select><p id="room-info"></p><div id="room-routes"></div></details>
+</aside><section class="sheet" aria-label="Planta de circulação">
+<div class="controls"><div class="legend"><span>○ Origem</span><span>■ Destino</span><span>➜ Sentido</span></div>
+<div><button id="minus" aria-label="Diminuir zoom">−</button> <button id="plus" aria-label="Aumentar zoom">+</button> <button id="fit">Enquadrar rota</button> <button id="all">Planta inteira</button></div></div>
+<svg class="scene" id="map" viewBox="-6 -39 47 47" role="img" aria-label="Planta com percurso selecionado"></svg>
+<div class="playbar"><button id="play">Percorrer</button><label for="progress" class="soft">Posição</label><input type="range" id="progress" value="0" max="1000" aria-label="Avanço do percurso"><output id="position"></output></div>
+<p id="passage" class="soft" aria-live="off"></p>
+</section></main>
+<footer class="footer">Norte de projeto para cima. A distância mede o eixo desenhado. Clique em um recinto ou consulte o ambiente pelo nome. A simulação segue a ordem do deslocamento, inclusive nos trechos de ida e retorno.</footer>
+<script>
+'use strict';
+const data=/*DADOS*/null;
+const $=id=>document.getElementById(id), svg=$('map'), ns='http://www.w3.org/2000/svg';
+const rooms=new Map(data.rooms.map(a=>[a.id,a])), walks=new Map(data.walks.map(a=>[a.codigo,a]));
+const profileNames={APS:'Atenção primária',CIR:'Pacientes cirúrgicos',EQP:'Equipe',LIM:'Materiais limpos',SUJ:'Usados e resíduos',APO:'Apoio e contingência'};
+const colors={UBS:'#e5f0eb',CC:'#eae8f1',CC_publico:'#f3e9de',CME:'#e6f0e2',Servico:'#f4ebe3',Tecnico:'#e5e9e9',Circulacao:'#f5f3e6'};
+function option(el,v,t){el.add(new Option(t,v))}
+function s(tag,attrs,parent){const e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));(parent||svg).appendChild(e);return e}
+function rect(box,fill,parent){const [x,y,w,h]=box;return s('rect',{x,y:-y-h,width:w,height:h,fill},parent)}
+const roomSvg={};
+for(const a of data.rooms){
+ const cell=s('polygon',{points:a.poly.map(([x,y])=>x+','+(-y)).join(' '),fill:colors[a.sector]||'#ecf1ed',class:'room'});
+ roomSvg[a.id]=cell; s('title',{},cell).textContent=a.id+' · '+a.name;cell.onclick=()=>inspect(a.id,true);
+}
+const backdrop=s('g',{'pointer-events':'none'});
+for(const a of data.equipment)rect(a,'#c9d4ce',backdrop);
+for(const a of data.walls)rect(a,'#3f5356',backdrop);
+const doorSvg=new Map();
+for(const door of data.openings){
+ const {codigo,x,y,eixo,tipo,lado,vao_livre:w}=door, h=eixo==='h', half=w/2;
+ const g=s('g',{'data-door':codigo,class:'door-group'},backdrop);
+ doorSvg.set(codigo,g);
+ const pivot=h?[x-half,-y]:[x,-y+half];
+ const local=s('g',{transform:'translate('+pivot.join(' ')+') rotate('+(h?0:-90)+')'},g);
+ s('path',{d:'M 0 0 H '+w,stroke:'#f7f8f2','stroke-width':.202},local);
+ const style={class:'door-symbol',stroke:'#586f75','stroke-width':.056,fill:'none'};
+ if((tipo==='swing'||tipo==='double')&&lado){
+   const r=tipo==='double'?half:w, dy=(h?-lado:lado)*r, sweep=dy>0?1:0;
+   s('path',{...style,d:'M '+r+' 0 A '+r+' '+r+' 0 0 '+sweep+' 0 '+dy+' L 0 0'},local);
+   if(tipo==='double')s('path',{...style,d:'M '+r+' 0 A '+r+' '+r+' 0 0 '+(1-sweep)+' '+w+' '+dy+' L '+w+' 0'},local);
+ }else{
+   s('path',{...style,d:'M 0 -.07 H '+w+' M '+half+' .07 H '+w},local);
+ }
+ s('text',{x:x+(h?.72:.25),y:-y+(h?-.22:.42),class:'spot door-label'},g).textContent=codigo;
+}
+for(const a of data.rooms){const t=s('text',{x:a.label[0],y:-a.label[1],class:'spot','text-anchor':'middle'},backdrop);t.textContent=a.id}
+const draw=s('g',{'pointer-events':'none'}), conflictSvg=s('g',{'pointer-events':'none'}), active=s('g',{'pointer-events':'none'});
+let route,walk,path,dot,guide,count=0,raf=0,previous=0,selectedRoom=null,box=[-6,-39,47,47];
+function view(b){box=b;svg.setAttribute('viewBox',b.join(' '))}
+function fit(){const xs=route.pontos.map(p=>p[0]),ys=route.pontos.map(p=>-p[1]);let x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y;const ww=Math.max(7,w+3),hh=Math.max(7,h+3);view([x+(w-ww)/2,y+(h-hh)/2,ww,hh])}
+function zoom(k){let [x,y,w,h]=box;view([x+w*(1-k)/2,y+h*(1-k)/2,w*k,h*k])}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=0;previous=0;$('play').textContent='Percorrer'}
+function where(v){return rooms.get(v)?.name||({'EXTERIOR':'Área externa'})[v]||(v.startsWith('EXT-')?'Exterior junto a '+v.slice(4):v)}
+function progress(v){const n=Math.min(count,Math.max(0,v));const p=path.getPointAtLength(n);dot.setAttribute('cx',p.x);dot.setAttribute('cy',p.y);guide.setAttribute('cx',p.x);guide.setAttribute('cy',p.y);
+ $('progress').value=Math.round(1000*n/count);$('position').value=n.toLocaleString('pt-BR',{maximumFractionDigits:1})+' m';let last=-1;walk.travessias.forEach((t,i)=>{if(t.distancia_m<=n+.01)last=i});
+ $('passage').textContent=last>=0?walk.travessias[last].codigo+' · '+where(walk.travessias[last].para):'Origem · '+route.origem;
+ Array.from($('sequence').querySelectorAll('button')).forEach((b,i)=>b.classList.toggle('selected',i===last));}
+function choose(id){stop();route=data.routes.find(r=>r.codigo===id);walk=walks.get(id);$('route').value=id;
+ $('title').textContent=route.nome;$('ends').textContent=route.origem+' → '+route.destino;
+ $('kind').textContent=route.codigo+' · '+route.categoria_aula+' · '+route.comprimento_eixo_m.toLocaleString('pt-BR')+' m';$('control').textContent=route.controle;
+ $('sequence').replaceChildren();for(const t of walk.travessias){const li=document.createElement('li'), b=document.createElement('button');b.textContent=t.codigo+' · '+where(t.para);b.onclick=()=>{stop();progress(t.distancia_m)};li.append(b);$('sequence').append(li)}
+ draw.replaceChildren();active.replaceChildren();const xy=route.pontos.map(([x,y])=>[x,-y]);const pathDef='M'+xy.map(p=>p.join(',')).join(' L');
+ for(const [color,width] of [['#fff',.29],[route.cor,.15]])path=s('path',{d:pathDef,stroke:color,'stroke-width':width,'stroke-linejoin':'round','stroke-linecap':'round',fill:'none'},draw);
+ count=path.getTotalLength();
+ for(let i=1;i<xy.length;i++){const [x,y]=xy[i-1],[X,Y]=xy[i],l=Math.hypot(X-x,Y-y);if(l<.8)continue;const n=Math.ceil(l/2.8);for(let j=0;j<n;j++){const k=(j+.58)/n,xx=x+(X-x)*k,yy=y+(Y-y)*k;s('path',{d:'M-.21,-.22 L.27,0 L-.21,.22 Z',fill:route.cor,transform:'translate('+xx+' '+yy+') rotate('+Math.atan2(Y-y,X-x)*180/Math.PI+')'},draw)}}
+ const start=xy[0],end=xy[xy.length-1];s('circle',{cx:start[0],cy:start[1],r:.29,fill:'#fff',stroke:route.cor,'stroke-width':.13},draw);
+ s('rect',{x:end[0]-.23,y:end[1]-.23,width:.46,height:.46,fill:route.cor,stroke:'#fff','stroke-width':.06},draw);
+ guide=s('circle',{r:.39,fill:'none',stroke:'#fff','stroke-width':.12},active);dot=s('circle',{r:.18,fill:'#183f42',stroke:'#fff','stroke-width':.06},active);
+ const pair=$('pair');pair.replaceChildren();option(pair,'','Mostrar apenas o percurso principal');
+ const related=data.conflicts.map((feature,i)=>[feature.properties,i]).filter(([p])=>[p.fluxo_a,p.fluxo_b].includes(id));
+ related.sort(([a],[b])=>Number(a.risco==='circulação compatível')-Number(b.risco==='circulação compatível'));
+ for(const [p,i] of related){const other=p.fluxo_a===id?p.fluxo_b:p.fluxo_a;option(pair,String(i),other+' · '+data.routes.find(r=>r.codigo===other).nome)}
+ clearConflict();fit();progress(0)}
+function clearConflict(){conflictSvg.replaceChildren();$('risk').textContent='Selecione outro percurso para localizar onde as duas operações se encontram.'}
+function showConflict(){clearConflict();if($('pair').value==='')return;const f=data.conflicts[Number($('pair').value)],p=f.properties,other=data.routes.find(r=>r.codigo===(p.fluxo_a===route.codigo?p.fluxo_b:p.fluxo_a));
+ const coords=arr=>arr.map(a=>a[0]+','+(-a[1])).join(' ');
+ s('polyline',{points:coords(other.pontos),fill:'none',stroke:'#70416d','stroke-width':.15,'stroke-dasharray':'.42 .21'},conflictSvg);
+ function plot(g){const a=g.coordinates,style={stroke:'#a33012','stroke-width':.32,'stroke-linecap':'round',fill:'none'};
+   if(g.type==='GeometryCollection'){g.geometries.forEach(plot);return}
+   if(g.type==='Point')s('circle',{cx:a[0],cy:-a[1],r:.38,fill:'#fff',stroke:'#a33012','stroke-width':.19},conflictSvg);
+   if(g.type==='MultiPoint')a.forEach(x=>plot({type:'Point',coordinates:x}));
+   if(g.type==='LineString')s('polyline',{...style,points:coords(a)},conflictSvg);
+   if(g.type==='MultiLineString')a.forEach(x=>plot({type:'LineString',coordinates:x}));
+   if(g.type==='Polygon')s('polygon',{...style,points:coords(a[0]),fill:'#f3ad7b','fill-opacity':.7,'stroke-width':.10},conflictSvg);
+   if(g.type==='MultiPolygon')a.forEach(x=>plot({type:'Polygon',coordinates:x}));}
+ plot(f.geometry);
+ $('risk').textContent=p.tipo+' · '+p.risco+'. '+p.controle+' Tracejado roxo: '+other.codigo+'. Em vermelho: encontro dos percursos.';
+ const pts=route.pontos.concat(other.pontos),xs=pts.map(p=>p[0]),ys=pts.map(p=>-p[1]);view([Math.min(...xs)-2,Math.min(...ys)-2,Math.max(...xs)-Math.min(...xs)+4,Math.max(...ys)-Math.min(...ys)+4])}
+$('pair').onchange=showConflict;
+function filter(target){const list=data.routes.filter(r=>$('profile').value==='*'||r.perfil===$('profile').value);
+ $('route').replaceChildren();list.forEach(r=>option($('route'),r.codigo,r.codigo+' · '+r.nome));choose(target||list[0].codigo)}
+function inspect(id,open){if(!id)return; if(selectedRoom){roomSvg[selectedRoom].removeAttribute('stroke');roomSvg[selectedRoom].removeAttribute('stroke-width')}selectedRoom=id;roomSvg[id].setAttribute('stroke','#008870');roomSvg[id].setAttribute('stroke-width','.18');$('room').value=id;if(open)$('room-panel').open=true;
+ const related=node=>node===id||node.startsWith(id+'-')||node.startsWith(id+':');const edges=data.doors.filter(e=>e.lados.some(related));$('room-info').textContent=rooms.get(id).name+' · '+edges.map(e=>e.codigo).join(', ');
+ const doorIds=new Set(edges.map(e=>e.codigo));for(const [code,shape] of doorSvg)shape.classList.toggle('inspected',doorIds.has(code));
+ const points=rooms.get(id).poly,xs=points.map(p=>p[0]),ys=points.map(p=>-p[1]);
+ view([Math.min(...xs)-2,Math.min(...ys)-2,Math.max(...xs)-Math.min(...xs)+4,Math.max(...ys)-Math.min(...ys)+4]);
+ const list=$('room-routes');list.replaceChildren();const links=data.walks.filter(w=>w.sequencia.some(related));if(!links.length)list.textContent='Ambiente mapeado sem eixo principal selecionado.';
+ for(const w of links){const b=document.createElement('button');b.textContent=w.codigo;b.title=w.nome;b.onclick=()=>{$('profile').value='*';filter(w.codigo)};list.append(b)}}
+option($('profile'),'*','Todos os perfis');for(const [k,n] of Object.entries(profileNames)){if(data.routes.some(r=>r.perfil===k))option($('profile'),k,n)}
+option($('room'),'','Selecionar ambiente');data.rooms.forEach(a=>option($('room'),a.id,a.id+' · '+a.name));
+$('room').onchange=()=>inspect($('room').value,false);$('profile').onchange=()=>filter();$('route').onchange=()=>choose($('route').value);
+$('fit').onclick=fit;$('all').onclick=()=>view([-6,-39,47,45]);$('minus').onclick=()=>zoom(1.25);$('plus').onclick=()=>zoom(.8);
+$('progress').oninput=()=>{stop();progress($('progress').value*count/1000)};
+$('play').onclick=()=>{if(raf){stop();return}let d=Number($('progress').value)*count/1000;if(d>=count-.01)d=0;$('play').textContent='Pausar';function tick(time){if(previous)d+=Math.min(100,time-previous)*Math.max(1.7,count/22)/1000;previous=time;progress(d);if(d>=count){stop();return}raf=requestAnimationFrame(tick)}raf=requestAnimationFrame(tick)};
+filter();
+</script></html>

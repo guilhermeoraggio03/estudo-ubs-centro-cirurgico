@@ -1,0 +1,114 @@
+{
+  "versao": "V08",
+  "sha256": {
+    "UBS_CC_V08_2017.skp": "d3659609d40c9056d560b93577db23f86f71e6372c4678bb2414bbedf84438d0",
+    "CADASTRO_INSTALACOES_V08.xlsx": "acba3d6c3c96dfedc11643e57c2743663d70c549920602ee6c1a6e53cb12e70d",
+    "MAPA_DOS_FLUXOS.html": "d29dd1cf3b1c514ca1b46ea40c7780413e51562367d160687af8f0ea878c38cf",
+    "pranchas/CADERNO_PRANCHAS_V08.pdf": "c25fb239ed761ded5b9c4941f29e07ba101c1363ea83f1c5ac63c9e7b93ec2a4"
+  },
+  "sketchup": "17.2.2555",
+  "cenas_reabertas": 43,
+  "portas": 62,
+  "grupos_de_ambientes": 53,
+  "rotas_validas": 27,
+  "folha_D77": {
+    "dobradica_xy": [
+      33.0,
+      20.3
+    ],
+    "abre_para": "CL",
+    "lado": -1,
+    "alcance_xy": [
+      33.0,
+      19.1
+    ],
+    "mobiliarios_em_conflito": [],
+    "intersecao_parede_m2": 0.0,
+    "varredura_dentro_de_cl": true,
+    "valida": true
+  },
+  "mapa_navegador": "Chrome, HTML local; perfil Equipe, F04 e F04D; iniciar, pausar, controle de posição e retomada até 100%; sem erro JS. Ambos chegam por D71 a C10.",
+  "rotas_equipe": {
+    "F04": {
+      "portas": [
+        "D61",
+        "D63",
+        "D60N",
+        "D73",
+        "D72",
+        "D70",
+        "D71"
+      ],
+      "sequencia": [
+        "EXT-D61",
+        "CB",
+        "CR",
+        "CE",
+        "CL",
+        "CE5",
+        "CE9",
+        "C10"
+      ],
+      "comprimento_eixo_m": 36.7,
+      "parede_m": 0.0
+    },
+    "F04D": {
+      "portas": [
+        "D74",
+        "D77",
+        "D72",
+        "D70",
+        "D71"
+      ],
+      "sequencia": [
+        "EXT-D74",
+        "C14",
+        "CL",
+        "CE5",
+        "CE9",
+        "C10"
+      ],
+      "comprimento_eixo_m": 24.11,
+      "parede_m": 0.0
+    }
+  },
+  "xlsx": {
+    "abas": [
+      "Pontos",
+      "Circuitos",
+      "Inventário",
+      "Fontes tabela grupo",
+      "Cargas CC",
+      "Quadro cargas",
+      "Aula 8",
+      "Quadro B1",
+      "Quadro B2",
+      "Fontes Aula 8",
+      "Gases V08",
+      "Resumo gases",
+      "Rede e reservas"
+    ],
+    "formulas": 613,
+    "erros_em_cache": 0,
+    "VA_parcial_C10": 1630,
+    "circuitos_pendentes_em_VA": 116,
+    "W_max_referencia_anestesia": 400,
+    "W_tipicos_bombas": 15.6,
+    "ambientes_aula8": 53
+  },
+  "gases": {
+    "V07_cadastrados": 11,
+    "V08_conferidos_em_SKP_XLSX_folha_12B": 12,
+    "servicos": {
+      "O2": 5,
+      "AM": 4,
+      "VAC": 3
+    },
+    "comparacao": "IDs, ambientes e xyz cruzados entre cadastro e grupos do SKP. IDs verificados na página 45 do caderno."
+  },
+  "PDFs_abertos": 47,
+  "PNGs_decodificados": 58,
+  "caderno_paginas": 46,
+  "atlas_paginas": 34,
+  "limite": "Verificação de geometria e consistência documental do estudo. Uso controlado da rota direita, áreas para trabalho elétrico, modelos de equipamentos, fonte e rede de gases dependem de validação técnica e clínica."
+}

@@ -1,0 +1,2177 @@
+[
+  {
+    "codigo": "D01",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D01",
+      "U02"
+    ],
+    "de_para": [
+      "U02",
+      "EXT-D01"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "U02": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      6.9,
+      0.1
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso público APS"
+  },
+  {
+    "codigo": "D02",
+    "tipo": "porta",
+    "lados": [
+      "U01",
+      "UC"
+    ],
+    "de_para": [
+      "U01",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U01": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      6.9,
+      5.3
+    ],
+    "vao_m": 2.0,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D03",
+    "tipo": "porta",
+    "lados": [
+      "U03",
+      "U01"
+    ],
+    "de_para": [
+      "U03",
+      "U01"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U03": 1.0
+      },
+      {
+        "U01": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      1.65,
+      2.9
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D04",
+    "tipo": "porta",
+    "lados": [
+      "U04",
+      "U01"
+    ],
+    "de_para": [
+      "U04",
+      "U01"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U04": 1.0
+      },
+      {
+        "U01": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      4.35,
+      2.9
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D05",
+    "tipo": "porta",
+    "lados": [
+      "U02",
+      "U01"
+    ],
+    "de_para": [
+      "U01",
+      "U02"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U02": 1.0
+      },
+      {
+        "U01": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      6.9,
+      2.9
+    ],
+    "vao_m": 2.4,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D06",
+    "tipo": "porta",
+    "lados": [
+      "U01",
+      "U19"
+    ],
+    "de_para": [
+      "U01",
+      "U19"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U01": 1.0
+      },
+      {
+        "U19": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      4.1
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D10",
+    "tipo": "porta",
+    "lados": [
+      "U14",
+      "UC"
+    ],
+    "de_para": [
+      "U14",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U14": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      7
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps",
+      "instrumental_usado_aps",
+      "residuos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D11",
+    "tipo": "porta",
+    "lados": [
+      "U15",
+      "UC"
+    ],
+    "de_para": [
+      "U15",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U15": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      10.5
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D12",
+    "tipo": "porta",
+    "lados": [
+      "U08",
+      "UC"
+    ],
+    "de_para": [
+      "U08",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U08": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      14
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps",
+      "instrumental_usado_aps",
+      "residuos_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D13",
+    "tipo": "porta",
+    "lados": [
+      "U09",
+      "UC"
+    ],
+    "de_para": [
+      "U09",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U09": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      17
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D14",
+    "tipo": "porta",
+    "lados": [
+      "U10",
+      "UC"
+    ],
+    "de_para": [
+      "U10",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U10": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      20.6
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D15",
+    "tipo": "porta",
+    "lados": [
+      "U11",
+      "UC"
+    ],
+    "de_para": [
+      "U11",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U11": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      25
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D17",
+    "tipo": "porta",
+    "lados": [
+      "U15",
+      "U07"
+    ],
+    "de_para": [
+      "U15",
+      "U07"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U15": 1.0
+      },
+      {
+        "U07": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      1.55,
+      12.7
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D20",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U13"
+    ],
+    "de_para": [
+      "U13",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U13": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      6.95
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D21",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U12"
+    ],
+    "de_para": [
+      "U12",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U12": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      10.5
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D22",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U05"
+    ],
+    "de_para": [
+      "U05",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U05": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      15
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D23",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U06"
+    ],
+    "de_para": [
+      "U06",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U06": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      17.6
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "publico_aps",
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D24",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U16"
+    ],
+    "de_para": [
+      "U16",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U16": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      21.4
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D25",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U17"
+    ],
+    "de_para": [
+      "U17",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U17": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      24.7
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D26",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "U18"
+    ],
+    "de_para": [
+      "U18",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {
+        "U18": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      8.2,
+      27.5
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D28",
+    "tipo": "porta",
+    "lados": [
+      "UC",
+      "EXT-D28"
+    ],
+    "de_para": [
+      "UC",
+      "EXT-D28"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "UC": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      6.9,
+      28.9
+    ],
+    "vao_m": 1.4,
+    "perfis": [
+      "equipe_aps",
+      "instrumental_usado_aps",
+      "residuos_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "serviço APS com material acondicionado e agenda"
+  },
+  {
+    "codigo": "D29",
+    "tipo": "porta",
+    "lados": [
+      "U20",
+      "UC"
+    ],
+    "de_para": [
+      "U20",
+      "UC"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U20": 1.0
+      },
+      {
+        "UC": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      5.6,
+      27.6
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D-ALM",
+    "tipo": "porta",
+    "lados": [
+      "U21",
+      "EXT-D-ALM"
+    ],
+    "de_para": [
+      "U21",
+      "EXT-D-ALM"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U21": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      1.6,
+      28.9
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "limpo_aps",
+      "equipe_aps",
+      "insumos_aps"
+    ],
+    "direcoes": {},
+    "controle": "recebimento no almoxarifado"
+  },
+  {
+    "codigo": "D30",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D30",
+      "C01"
+    ],
+    "de_para": [
+      "C01",
+      "EXT-D30"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "C01": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      19.7,
+      0.1
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "acompanhante",
+      "paciente_cirurgico"
+    ],
+    "direcoes": {},
+    "controle": "acesso público cirúrgico"
+  },
+  {
+    "codigo": "D31",
+    "tipo": "porta",
+    "lados": [
+      "C01",
+      "CP"
+    ],
+    "de_para": [
+      "C01",
+      "CP"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C01": 1.0
+      },
+      {
+        "CP": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      20,
+      4.9
+    ],
+    "vao_m": 1.4,
+    "perfis": [
+      "paciente_cirurgico"
+    ],
+    "direcoes": {},
+    "controle": "admissão supervisionada"
+  },
+  {
+    "codigo": "D32",
+    "tipo": "porta",
+    "lados": [
+      "C02",
+      "CP"
+    ],
+    "de_para": [
+      "C02",
+      "CP"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C02": 1.0
+      },
+      {
+        "CP": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      26.5,
+      4.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "paciente_cirurgico"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D33",
+    "tipo": "porta",
+    "lados": [
+      "C03",
+      "CP"
+    ],
+    "de_para": [
+      "C03",
+      "CP"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C03": 1.0
+      },
+      {
+        "CP": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      30.5,
+      4.9
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "paciente_cirurgico"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D34",
+    "tipo": "porta",
+    "lados": [
+      "C04",
+      "CP"
+    ],
+    "de_para": [
+      "C04",
+      "CP"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C04": 1.0
+      },
+      {
+        "CP": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      33.3,
+      4.9
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D35",
+    "tipo": "porta",
+    "lados": [
+      "CP",
+      "EXT-D35"
+    ],
+    "de_para": [
+      "CP",
+      "EXT-D35"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CP": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      34.7,
+      6.2
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "paciente_cirurgico",
+      "remocao",
+      "obito"
+    ],
+    "direcoes": {},
+    "controle": "embarque assistido com reserva do percurso"
+  },
+  {
+    "codigo": "D40",
+    "tipo": "porta",
+    "lados": [
+      "CR",
+      "C05"
+    ],
+    "de_para": [
+      "CR",
+      "C05"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CR": 1.0
+      },
+      {
+        "C05": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      26.5,
+      18.1
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "preparo do paciente com assistência"
+  },
+  {
+    "codigo": "D41",
+    "tipo": "porta",
+    "lados": [
+      "C05",
+      "C09"
+    ],
+    "de_para": [
+      "C05",
+      "C09"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C05": 1.0
+      },
+      {
+        "C09": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      28.12,
+      20.3
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "transferência após preparo"
+  },
+  {
+    "codigo": "D43",
+    "tipo": "porta",
+    "lados": [
+      "C06",
+      "CX"
+    ],
+    "de_para": [
+      "C06",
+      "CX"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C06": 1.0
+      },
+      {
+        "CX": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      23.2,
+      11.7
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D44",
+    "tipo": "porta",
+    "lados": [
+      "C06",
+      "C07"
+    ],
+    "de_para": [
+      "C06",
+      "C07"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C06": 1.0
+      },
+      {
+        "C07": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      21.4,
+      9.3
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D45",
+    "tipo": "porta",
+    "lados": [
+      "CP",
+      "CR"
+    ],
+    "de_para": [
+      "CR",
+      "CP"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CP": 1.0
+      },
+      {
+        "CR": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      25.2,
+      7.5
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica",
+      "remocao",
+      "obito"
+    ],
+    "direcoes": {},
+    "controle": "limite entre admissão e circulação restrita"
+  },
+  {
+    "codigo": "D46",
+    "tipo": "porta",
+    "lados": [
+      "CX",
+      "CR"
+    ],
+    "de_para": [
+      "CX",
+      "CR"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CX": 1.0
+      },
+      {
+        "CR": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      23.9,
+      12.8
+    ],
+    "vao_m": 2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D48",
+    "tipo": "porta",
+    "lados": [
+      "CR",
+      "C09"
+    ],
+    "de_para": [
+      "CR",
+      "C09"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CR": 1.0
+      },
+      {
+        "C09": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      26.5,
+      21.45
+    ],
+    "vao_m": 1.4,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica",
+      "limpo_cc"
+    ],
+    "direcoes": {
+      "paciente_cirurgico": [
+        "C09",
+        "CR"
+      ],
+      "limpo_cc": [
+        "CR",
+        "C09"
+      ]
+    },
+    "controle": "transferência assistida e abastecimento com controle"
+  },
+  {
+    "codigo": "D50",
+    "tipo": "porta",
+    "lados": [
+      "C11",
+      "CR"
+    ],
+    "de_para": [
+      "CR",
+      "C11"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C11": 1.0
+      },
+      {
+        "CR": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      23.9,
+      16.0
+    ],
+    "vao_m": 1.4,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica",
+      "remocao",
+      "obito"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D54",
+    "tipo": "porta",
+    "lados": [
+      "C12",
+      "CS"
+    ],
+    "de_para": [
+      "CS",
+      "C12"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C12": 1.0
+      },
+      {
+        "CS": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      32.5,
+      9.3
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "residuos_cc"
+    ],
+    "direcoes": {},
+    "controle": "coleta no expurgo"
+  },
+  {
+    "codigo": "D55",
+    "tipo": "porta",
+    "lados": [
+      "C13",
+      "CS"
+    ],
+    "de_para": [
+      "CS",
+      "C13"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C13": 1.0
+      },
+      {
+        "CS": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      32.5,
+      12.4
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "residuos_cc"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D56",
+    "tipo": "porta",
+    "lados": [
+      "M01",
+      "CR"
+    ],
+    "de_para": [
+      "CR",
+      "M01"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "M01": 1.0
+      },
+      {
+        "CR": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      23.9,
+      21.8
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "limpo_cc",
+      "equipe_cme"
+    ],
+    "direcoes": {},
+    "controle": "entrega de material estéril"
+  },
+  {
+    "codigo": "D58",
+    "tipo": "porta",
+    "lados": [
+      "M03",
+      "EXT-D58"
+    ],
+    "de_para": [
+      "M03",
+      "EXT-D58"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "M03": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      19,
+      28.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "instrumental_usado_cc",
+      "instrumental_usado_aps",
+      "equipe_cme"
+    ],
+    "direcoes": {},
+    "controle": "recepção CME suja com acesso externo"
+  },
+  {
+    "codigo": "D59",
+    "tipo": "porta",
+    "lados": [
+      "CS",
+      "EXT-D59"
+    ],
+    "de_para": [
+      "CS",
+      "EXT-D59"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CS": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      34.7,
+      10
+    ],
+    "vao_m": 1.4,
+    "perfis": [
+      "residuos_cc"
+    ],
+    "direcoes": {},
+    "controle": "saída de coleta pelo serviço sul"
+  },
+  {
+    "codigo": "D61",
+    "tipo": "porta",
+    "lados": [
+      "CB",
+      "EXT-D61"
+    ],
+    "de_para": [
+      "CB",
+      "EXT-D61"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CB": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      25.2,
+      28.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "entrada de equipe pelo vestiário"
+  },
+  {
+    "codigo": "D-T01",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D-T01",
+      "T01"
+    ],
+    "de_para": [
+      "T01",
+      "EXT-D-T01"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "T01": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      -1.5,
+      18.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "manutencao"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D-T02",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D-T02",
+      "T02"
+    ],
+    "de_para": [
+      "T02",
+      "EXT-D-T02"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "T02": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      32.0,
+      31.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "residuos_cc",
+      "residuos_aps"
+    ],
+    "direcoes": {},
+    "controle": "interface do abrigo de resíduos"
+  },
+  {
+    "codigo": "D-T03",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D-T03",
+      "T03"
+    ],
+    "de_para": [
+      "T03",
+      "EXT-D-T03"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "T03": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      38.25,
+      25.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "gases",
+      "manutencao"
+    ],
+    "direcoes": {},
+    "controle": "acesso à reserva conceitual de gases"
+  },
+  {
+    "codigo": "D-U17S",
+    "tipo": "porta",
+    "lados": [
+      "U17",
+      "U17-S"
+    ],
+    "de_para": [
+      "U17",
+      "U17"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "U17": 1.0
+      },
+      {
+        "U17-S": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      10.8,
+      24.5
+    ],
+    "vao_m": 1,
+    "perfis": [
+      "equipe_aps"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D49N",
+    "tipo": "porta",
+    "lados": [
+      "C09",
+      "C10"
+    ],
+    "de_para": [
+      "C09",
+      "C10"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C09": 1.0
+      },
+      {
+        "C10": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      28.12,
+      22.7
+    ],
+    "vao_m": 1.6,
+    "perfis": [
+      "paciente_cirurgico",
+      "equipe_cirurgica",
+      "limpo_cc"
+    ],
+    "direcoes": {},
+    "controle": "acesso cirúrgico por antecâmara"
+  },
+  {
+    "codigo": "D60N",
+    "tipo": "porta",
+    "lados": [
+      "CR",
+      "CE"
+    ],
+    "de_para": [
+      "CR",
+      "CE"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CR": 1.0
+      },
+      {
+        "CE": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      26.5,
+      15
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D63",
+    "tipo": "porta",
+    "lados": [
+      "CR",
+      "CB"
+    ],
+    "de_para": [
+      "CB",
+      "CR"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CR": 1.0
+      },
+      {
+        "CB": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      25.2,
+      23.3
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "saída do vestiário de barreira"
+  },
+  {
+    "codigo": "D64",
+    "tipo": "porta",
+    "lados": [
+      "C08",
+      "CX"
+    ],
+    "de_para": [
+      "CX",
+      "C08"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C08": 1.0
+      },
+      {
+        "CX": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      18.1,
+      11.7
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D65",
+    "tipo": "porta",
+    "lados": [
+      "M01",
+      "ML"
+    ],
+    "de_para": [
+      "M01",
+      "ML"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "M01": 1.0
+      },
+      {
+        "ML": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      16.9,
+      23.3
+    ],
+    "vao_m": 1.1,
+    "perfis": [
+      "limpo_aps",
+      "equipe_cme"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D66",
+    "tipo": "porta",
+    "lados": [
+      "ML",
+      "EXT-D66"
+    ],
+    "de_para": [
+      "ML",
+      "EXT-D66"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "ML": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      16.9,
+      28.9
+    ],
+    "vao_m": 1.1,
+    "perfis": [
+      "limpo_aps",
+      "equipe_cme"
+    ],
+    "direcoes": {},
+    "controle": "expedição limpa externa"
+  },
+  {
+    "codigo": "D67",
+    "tipo": "porta",
+    "lados": [
+      "M01",
+      "M02"
+    ],
+    "de_para": [
+      "M01",
+      "M02"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "M01": 1.0
+      },
+      {
+        "M02": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      22.7,
+      23.3
+    ],
+    "vao_m": 1.0,
+    "perfis": [
+      "equipe_cme"
+    ],
+    "direcoes": {},
+    "controle": "acesso de pessoal autorizado à CME limpa"
+  },
+  {
+    "codigo": "D70",
+    "tipo": "porta",
+    "lados": [
+      "CE5",
+      "CE9"
+    ],
+    "de_para": [
+      "CE5",
+      "CE9"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CE5": 1.0
+      },
+      {
+        "CE9": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      31.35,
+      20.3
+    ],
+    "vao_m": 1.15,
+    "perfis": [
+      "equipe_cirurgica",
+      "equipe_cirurgica_previamente_trocada"
+    ],
+    "direcoes": {},
+    "controle": "paramentação para escovação"
+  },
+  {
+    "codigo": "D71",
+    "tipo": "porta",
+    "lados": [
+      "CE9",
+      "C10"
+    ],
+    "de_para": [
+      "CE9",
+      "C10"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CE9": 1.0
+      },
+      {
+        "C10": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      31.35,
+      22.7
+    ],
+    "vao_m": 1.15,
+    "perfis": [
+      "equipe_cirurgica",
+      "equipe_cirurgica_previamente_trocada"
+    ],
+    "direcoes": {},
+    "controle": "entrada cirúrgica após escovação"
+  },
+  {
+    "codigo": "D72",
+    "tipo": "porta",
+    "lados": [
+      "CE5",
+      "CL"
+    ],
+    "de_para": [
+      "CL",
+      "CE5"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CE5": 1.0
+      },
+      {
+        "CL": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      32.5,
+      17.9
+    ],
+    "vao_m": 1.15,
+    "perfis": [
+      "equipe_cirurgica",
+      "equipe_cirurgica_previamente_trocada"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D73",
+    "tipo": "porta",
+    "lados": [
+      "CE",
+      "CL"
+    ],
+    "de_para": [
+      "CE",
+      "CL"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CE": 1.0
+      },
+      {
+        "CL": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      32.5,
+      15
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica"
+    ],
+    "direcoes": {},
+    "controle": "acesso conforme perfil e função do ambiente"
+  },
+  {
+    "codigo": "D74",
+    "tipo": "porta",
+    "lados": [
+      "C14",
+      "EXT-D74"
+    ],
+    "de_para": [
+      "C14",
+      "EXT-D74"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C14": 1.0
+      },
+      {}
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      33.6,
+      28.9
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "manutencao",
+      "equipe_cirurgica_previamente_trocada"
+    ],
+    "direcoes": {
+      "equipe_cirurgica_previamente_trocada": [
+        "EXT-D74",
+        "C14"
+      ]
+    },
+    "controle": "manutenção ou equipe previamente trocada com controle de barreira anterior à entrada"
+  },
+  {
+    "codigo": "D75",
+    "tipo": "porta",
+    "lados": [
+      "C10",
+      "CT"
+    ],
+    "de_para": [
+      "C10",
+      "CT"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "C10": 1.0
+      },
+      {
+        "CT": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      28.12,
+      28.9
+    ],
+    "vao_m": 1.25,
+    "perfis": [
+      "instrumental_usado_cc"
+    ],
+    "direcoes": {
+      "instrumental_usado_cc": [
+        "C10",
+        "CT"
+      ]
+    },
+    "controle": "interface interna da transferência de instrumental usado"
+  },
+  {
+    "codigo": "D76",
+    "tipo": "porta",
+    "lados": [
+      "EXT-D76",
+      "CT"
+    ],
+    "de_para": [
+      "CT",
+      "EXT-D76"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {},
+      {
+        "CT": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      26.5,
+      30
+    ],
+    "vao_m": 1.25,
+    "perfis": [
+      "instrumental_usado_cc"
+    ],
+    "direcoes": {
+      "instrumental_usado_cc": [
+        "CT",
+        "EXT-D76"
+      ]
+    },
+    "controle": "coleta externa com controle de abertura e higienização entre ciclos"
+  },
+  {
+    "codigo": "D77",
+    "tipo": "porta",
+    "lados": [
+      "CL",
+      "C14"
+    ],
+    "de_para": [
+      "C14",
+      "CL"
+    ],
+    "confere_de_para": true,
+    "cobertura_sondagem": [
+      {
+        "CL": 1.0
+      },
+      {
+        "C14": 1.0
+      }
+    ],
+    "obstrucao_parede_m2": 0.0,
+    "geometria_valida": true,
+    "xy": [
+      33.6,
+      20.3
+    ],
+    "vao_m": 1.2,
+    "perfis": [
+      "equipe_cirurgica_previamente_trocada"
+    ],
+    "direcoes": {
+      "equipe_cirurgica_previamente_trocada": [
+        "C14",
+        "CL"
+      ]
+    },
+    "controle": "acesso condicionado de C14 ao CL, fechado durante manutenção",
+    "folha": {
+      "dobradica_xy": [
+        33.0,
+        20.3
+      ],
+      "abre_para": "CL",
+      "lado": -1,
+      "alcance_xy": [
+        33.0,
+        19.1
+      ],
+      "mobiliarios_em_conflito": [],
+      "intersecao_parede_m2": 0.0,
+      "varredura_dentro_de_cl": true,
+      "valida": true
+    }
+  },
+  {
+    "codigo": "M03-LAV",
+    "tipo": "equipamento_barreira",
+    "lados": [
+      "M03",
+      "M02"
+    ],
+    "cobertura_equipamento_m2": {
+      "M03": 0.2999999999999998,
+      "M02": 0.2999999999999998
+    },
+    "geometria_valida": true,
+    "piso_bloqueado_m2": 0.24,
+    "xy": [
+      20.200000000000003,
+      26.1
+    ],
+    "vao_m": null,
+    "perfis": [
+      "processo_cme"
+    ],
+    "direcoes": {
+      "processo_cme": [
+        "M03",
+        "M02"
+      ]
+    },
+    "controle": "transferência de material por ciclo; especificação do equipamento a validar"
+  },
+  {
+    "codigo": "M02-AUT",
+    "tipo": "equipamento_barreira",
+    "lados": [
+      "M02",
+      "M01"
+    ],
+    "cobertura_equipamento_m2": {
+      "M02": 0.34999999999999964,
+      "M01": 0.34999999999999964
+    },
+    "geometria_valida": true,
+    "piso_bloqueado_m2": 0.28,
+    "xy": [
+      20.2,
+      23.3
+    ],
+    "vao_m": null,
+    "perfis": [
+      "processo_cme"
+    ],
+    "direcoes": {
+      "processo_cme": [
+        "M02",
+        "M01"
+      ]
+    },
+    "controle": "transferência de material por ciclo; especificação do equipamento a validar"
+  }
+]

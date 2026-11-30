@@ -1,0 +1,1280 @@
+{
+  "base_programa": "V08/dados.json",
+  "sha256_base": "7ff076aea292b95d84f133102f10c7b91ac3487df4e692d1657f30d01f78a5cd",
+  "data_verificacao": "2026-11-30",
+  "ambientes": [
+    {
+      "codigo": "U01",
+      "nome": "Espera e recepção APS",
+      "uso_previsto": "Espera e recepção APS",
+      "equipamentos": "U01-A1 Assento espera; U01-A2 Assento espera; U01-A3 Assento espera; U01-BAL Balcão recepção com trecho acessível; U01-M01 Cadeira equipe recepção",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vestíbulo de acesso APS",
+      "uso_previsto": "Vestíbulo de acesso APS",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Sanitário público acessível 1",
+      "uso_previsto": "Sanitário público acessível 1",
+      "equipamentos": "U03-B Bacia e barras reserva; U03-L Lavatório acessível; U03-G Giro reservado Ø1,50m; não comprova transferência; U03-BL Barra de apoio lateral; U03-BT Barra de apoio de fundo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U04",
+      "nome": "Sanitário público acessível 2",
+      "uso_previsto": "Sanitário público acessível 2",
+      "equipamentos": "U04-B Bacia e barras reserva; U04-L Lavatório acessível; U04-G Giro reservado Ø1,50m; não comprova transferência; U04-BL Barra de apoio lateral; U04-BT Barra de apoio de fundo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U05",
+      "nome": "Consultório clínico 1",
+      "uso_previsto": "Consultório clínico 1",
+      "equipamentos": "U05-M Maca de exame; U05-D Mesa atendimento; U05-S0 Cadeira; U05-S1 Cadeira; U05-L Lavatório; U05-M01 Armário de apoio clínico; U05-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U06",
+      "nome": "Consultório clínico 2",
+      "uso_previsto": "Consultório clínico 2",
+      "equipamentos": "U06-M Maca de exame; U06-D Mesa atendimento; U06-S0 Cadeira; U06-S1 Cadeira; U06-L Lavatório; U06-M01 Armário de apoio clínico; U06-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U07",
+      "nome": "Guarda de insumos de medicação",
+      "uso_previsto": "Guarda de insumos de medicação",
+      "equipamentos": "U07-EST Armário de insumos",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U08",
+      "nome": "Utilidades APS",
+      "uso_previsto": "Utilidades APS",
+      "equipamentos": "U08-BC Bancada / apoio conforme programa; U08-DS Pia de despejo e lavatório separados",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U09",
+      "nome": "Consultório multiprofissional Lilás",
+      "uso_previsto": "Consultório multiprofissional Lilás",
+      "equipamentos": "U09-M Maca de exame; U09-D Mesa atendimento; U09-S0 Cadeira; U09-S1 Cadeira; U09-L Lavatório; U09-M01 Armário de apoio clínico; U09-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U10",
+      "nome": "Consultório clínico 3",
+      "uso_previsto": "Consultório clínico 3",
+      "equipamentos": "U10-M Maca de exame; U10-D Mesa atendimento; U10-S0 Cadeira; U10-S1 Cadeira; U10-L Lavatório; U10-M01 Armário de apoio clínico; U10-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U11",
+      "nome": "Atividades coletivas",
+      "uso_previsto": "Atividades coletivas",
+      "equipamentos": "U11-T Mesa coletiva; U11-M01 Cadeira para atividade coletiva; U11-M02 Cadeira para atividade coletiva; U11-M03 Cadeira para atividade coletiva; U11-M04 Cadeira para atividade coletiva",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U12",
+      "nome": "Acolhimento e escuta",
+      "uso_previsto": "Acolhimento e escuta",
+      "equipamentos": "U12-M Maca de exame; U12-D Mesa atendimento; U12-S0 Cadeira; U12-S1 Cadeira; U12-L Lavatório; U12-M01 Armário de apoio clínico; U12-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U13",
+      "nome": "Vacinação e rede de frio",
+      "uso_previsto": "Vacinação e rede de frio",
+      "equipamentos": "U13-BC Bancada / apoio conforme programa; U13-F Câmara rede de frio; fabricante pendente; U13-LV Lavatório de mãos; U13-MES Mesa de vacinação; U13-(P) Cadeira de vacinação; U13-(E) Cadeira profissional",
+      "grupo_proposto": "0 proposto se vacinação sem partes aplicadas elétricas",
+      "classe_funcoes": [
+        {
+          "funcao": "Câmara de conservação U13-F e alarmes",
+          "classe": ">15 como referência para imunobiológicos; continuidade real a validar",
+          "modo": "automático ou manual conforme avaliação; selecionar alimentação de segurança para conservação",
+          "fonte": "RDC 50 7.2.1 Farmácia/imunobiológicos; Aula 8 pp. 20-25"
+        }
+      ],
+      "classe_por_funcao": "Câmara de conservação U13-F e alarmes: >15 como referência para imunobiológicos; continuidade real a validar",
+      "modo": "automático ou manual conforme avaliação; selecionar alimentação de segurança para conservação",
+      "justificativa": "Não confundir agulha manual com parte aplicada de equipamento eletromédico.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Vacina aplicada manualmente; câmara de conservação não toca paciente",
+      "pendencia": "Validar fabricante, faixa térmica, alarmes, autonomia térmica/elétrica e plano de contingência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U14",
+      "nome": "Curativos e procedimentos APS",
+      "uso_previsto": "Curativos e procedimentos APS",
+      "equipamentos": "U14-M Maca de exame; U14-D Mesa atendimento; U14-S0 Cadeira; U14-S1 Cadeira; U14-L Lavatório; U14-M01 Armário de apoio clínico; U14-M02 Cadeira profissional do consultório",
+      "grupo_proposto": "1 proposto, condicionado ao uso",
+      "classe_funcoes": [
+        {
+          "funcao": "Monitoração externa/medicação assistida quando prevista",
+          "classe": "15 proposto; validar funções/equipamentos",
+          "modo": "automático até 15 s",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Monitoração externa/medicação assistida quando prevista: 15 proposto; validar funções/equipamentos",
+      "modo": "automático até 15 s",
+      "justificativa": "Aplicação didática de B.1/B.3; em C05 não se presume indução anestésica.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Procedimento/preparo com eventual monitoração externa, sem intervenção intracardíaca nem suporte vital planejado",
+      "pendencia": "Se indução/sedação ou risco à vida na falha, reavaliar grupo 2 e classes mais restritivas; listar partes aplicadas e equipamentos reais.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U15",
+      "nome": "Medicação e coleta",
+      "uso_previsto": "Medicação e coleta",
+      "equipamentos": "U15-BC Bancada / apoio conforme programa; U15-P1 Poltrona medicação; U15-P2 Poltrona medicação",
+      "grupo_proposto": "1 proposto, condicionado ao uso",
+      "classe_funcoes": [
+        {
+          "funcao": "Monitoração externa/medicação assistida quando prevista",
+          "classe": "15 proposto; validar funções/equipamentos",
+          "modo": "automático até 15 s",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Monitoração externa/medicação assistida quando prevista: 15 proposto; validar funções/equipamentos",
+      "modo": "automático até 15 s",
+      "justificativa": "Aplicação didática de B.1/B.3; em C05 não se presume indução anestésica.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Procedimento/preparo com eventual monitoração externa, sem intervenção intracardíaca nem suporte vital planejado",
+      "pendencia": "Se indução/sedação ou risco à vida na falha, reavaliar grupo 2 e classes mais restritivas; listar partes aplicadas e equipamentos reais.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U16",
+      "nome": "Administração e equipe",
+      "uso_previsto": "Administração e equipe",
+      "equipamentos": "U16-BAL Balcão / mesa administrativa; U16-M01 Cadeira de trabalho administrativo; U16-M02 Cadeira de visita administrativa; U16-M03 Armário administrativo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U17",
+      "nome": "Vestiário e sanitário equipe APS",
+      "uso_previsto": "Vestiário e sanitário equipe APS",
+      "equipamentos": "U17-S Reserva sanitário acessível APS (subárea incluída); U17-B Bacia sanitário equipe; U17-L Lavatório sanitário equipe; U17-G Giro reservado equipe; U17-ARM Armário vestuário; U17-BL Barra de apoio lateral; U17-BT Barra de apoio de fundo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U18",
+      "nome": "Copa de funcionários",
+      "uso_previsto": "Copa de funcionários",
+      "equipamentos": "U18-BC Bancada / apoio conforme programa; U18-M Mesa copa; U18-M01 Cadeira de copa; U18-M02 Cadeira de copa",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U19",
+      "nome": "Farmácia e dispensação",
+      "uso_previsto": "Farmácia e dispensação",
+      "equipamentos": "U19-BC Bancada / apoio conforme programa; U19-ES Estantes farmácia; U19-M01 Estante complementar de dispensação",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U20",
+      "nome": "DML APS",
+      "uso_previsto": "DML APS",
+      "equipamentos": "U20-TQ Tanque DML",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "U21",
+      "nome": "Almoxarifado APS",
+      "uso_previsto": "Almoxarifado APS",
+      "equipamentos": "U21-M01 Estante de almoxarifado; U21-M02 Estante de almoxarifado",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "UC",
+      "nome": "Circulação APS",
+      "uso_previsto": "Circulação APS",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C01",
+      "nome": "Recepção e espera cirúrgica",
+      "uso_previsto": "Recepção e espera cirúrgica",
+      "equipamentos": "C01-A1 Assento espera; C01-A2 Assento espera; C01-A3 Assento espera; C01-A4 Assento espera; C01-A5 Assento espera; C01-A6 Assento espera; C01-A7 Assento espera; C01-A8 Assento espera; C01-BAL Balcão / mesa administrativa; C01-M01 Cadeira de atendimento da recepção cirúrgica",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C02",
+      "nome": "Avaliação pré-anestésica",
+      "uso_previsto": "Avaliação pré-anestésica",
+      "equipamentos": "C02-M Maca de exame; C02-D Mesa atendimento; C02-S0 Cadeira; C02-S1 Cadeira; C02-L Lavatório; C02-M02 Cadeira profissional do consultório; C02-BI Biombo de privacidade",
+      "grupo_proposto": "0 proposto sob premissa; 1 se partes aplicadas externas",
+      "classe_funcoes": [
+        {
+          "funcao": "Informática/iluminação de consulta",
+          "classe": "A definir; sem atribuição universal de 15 s",
+          "modo": "A definir",
+          "fonte": "Aula 8 p10,16; NT03/2021 pp8-9"
+        },
+        {
+          "funcao": "Exame com parte aplicada, caso incorporado",
+          "classe": "15 como referência de estudo para função assistencial; validar enquadramento",
+          "modo": "automático até 15 s, se confirmado",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1 conforme serviço"
+        }
+      ],
+      "classe_por_funcao": "Informática/iluminação de consulta: A definir; sem atribuição universal de 15 s | Exame com parte aplicada, caso incorporado: 15 como referência de estudo para função assistencial; validar enquadramento",
+      "modo": "A definir | automático até 15 s, se confirmado",
+      "justificativa": "Maca, mesa e computador não demonstram uso de parte aplicada; mudança para exame eletromédico exige revisão.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Consulta/escuta sem equipamento com parte aplicada no inventário atual",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C03",
+      "nome": "Sanitário acessível pacientes",
+      "uso_previsto": "Sanitário acessível pacientes",
+      "equipamentos": "C03-B Bacia e barras reserva; C03-L Lavatório acessível; C03-G Giro reservado Ø1,50m; não comprova transferência; C03-BL Barra de apoio lateral; C03-BT Barra de apoio de fundo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C04",
+      "nome": "Registros e coordenação",
+      "uso_previsto": "Registros e coordenação",
+      "equipamentos": "C04-BAL Balcão / mesa administrativa; C04-M01 Cadeira de trabalho para registros; C04-M02 Armário de registros",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CP",
+      "nome": "Circulação de admissão",
+      "uso_previsto": "Circulação de admissão",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C05",
+      "nome": "Preparo do paciente",
+      "uso_previsto": "Preparo do paciente",
+      "equipamentos": "C05-M Maca preparo; C05-L Lavatório preparo; C05-M01 Armário para pertences do paciente",
+      "grupo_proposto": "1 proposto, condicionado ao uso",
+      "classe_funcoes": [
+        {
+          "funcao": "Monitoração externa/medicação assistida quando prevista",
+          "classe": "15 proposto; validar funções/equipamentos",
+          "modo": "automático até 15 s",
+          "fonte": "Aula 8 B.3, pp. 14-15; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Monitoração externa/medicação assistida quando prevista: 15 proposto; validar funções/equipamentos",
+      "modo": "automático até 15 s",
+      "justificativa": "Aplicação didática de B.1/B.3; em C05 não se presume indução anestésica.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Procedimento/preparo com eventual monitoração externa, sem intervenção intracardíaca nem suporte vital planejado",
+      "pendencia": "Se indução/sedação ou risco à vida na falha, reavaliar grupo 2 e classes mais restritivas; listar partes aplicadas e equipamentos reais.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C06",
+      "nome": "Apoio e descanso da equipe",
+      "uso_previsto": "Pausa da equipe após a barreira",
+      "equipamentos": "C06-ARM Lockers barreira; C06-BAN Banco de troca; C07-G2 Giro reservado na entrada barreira; C06-AS Assento de descanso",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C07",
+      "nome": "Sanitário da equipe",
+      "uso_previsto": "Sanitário no setor de apoio",
+      "equipamentos": "C07-B Bacia e barras reserva; C07-L Lavatório acessível; C07-G Giro reservado Ø1,50m; não comprova transferência; C07-BL Barra de apoio lateral; C07-BT Barra de apoio de fundo",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CX",
+      "nome": "Transversal restrita",
+      "uso_previsto": "Transversal restrita",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CR",
+      "nome": "Circulação restrita",
+      "uso_previsto": "Circulação restrita",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C08",
+      "nome": "Apoio anestesia e equipamentos",
+      "uso_previsto": "Apoio anestesia e equipamentos",
+      "equipamentos": "C08-BC Bancada / apoio conforme programa; C08-AN Guarda de carro anestesia; C08-AR Armário de apoio à anestesia",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência. Atenção: B.3 chama lavabo grupo0/>15, mas listagemRDC para demais CC é mais abrangente; resolver por atividade/circuito e autoridade técnica.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C09",
+      "nome": "Antecâmara do paciente",
+      "uso_previsto": "Antecâmara do paciente",
+      "equipamentos": "C09-DP Indicador de diferencial de pressão",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C10",
+      "nome": "Sala cirúrgica 01",
+      "uso_previsto": "Sala cirúrgica 01",
+      "equipamentos": "C10-MESA Mesa cirúrgica; C10-AN Aparelho de anestesia; C10-MON Monitor multiparamétrico; C10-BIS Bisturi elétrico; C10-INST Mesa instrumental; C10-BOM Bombas infusão/seringa em suporte; C10-FOCO Projeção foco cirúrgico",
+      "grupo_proposto": "2 proposto",
+      "classe_funcoes": [
+        {
+          "funcao": "Foco cirúrgico C10-FOCO",
+          "classe": "0,5",
+          "modo": "automático até 0,5 s",
+          "fonte": "Aula 8 B.3, p. 15 nota1; RDC 50 7.2.1 Centro cirúrgico"
+        },
+        {
+          "funcao": "Anestesia, monitoração e demais cargas cirúrgicas selecionadas",
+          "classe": "15; selecionar cargas de classe 0,5 ou ininterruptas quando interrupção tolerável exigir",
+          "modo": "automático; solução UPS/gerador a dimensionar",
+          "fonte": "Aula 8 pp. 12, 15 e 20-25; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Foco cirúrgico C10-FOCO: 0,5 | Anestesia, monitoração e demais cargas cirúrgicas selecionadas: 15; selecionar cargas de classe 0,5 ou ininterruptas quando interrupção tolerável exigir",
+      "modo": "automático até 0,5 s | automático; solução UPS/gerador a dimensionar",
+      "justificativa": "Procedimento cirúrgico e consequência da interrupção justificam a hipótese crítica; não depende de procedimento intracardíaco para estudar grupo 2.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Cirurgia com anestesia e equipamentos eletromédicos previstos",
+      "pendencia": "Validar anestesia, manual, W/VA/FP, partidas, circuitos IT/exceções, proteção, autonomia e coordenação das fontes.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C11",
+      "nome": "RPA e posto de enfermagem",
+      "uso_previsto": "RPA e posto de enfermagem",
+      "equipamentos": "C11-M1 Maca RPA 1; C11-M2 Maca RPA 2; C11-POSTO Posto enfermagem com visão das 2 macas; C11-EM Carro emergência; desfibrilador; C11-L Lavatório RPA; C11-M01 Monitor RPA em suporte móvel; C11-M02 Monitor RPA em suporte móvel; C11-AP Cadeira do posto de enfermagem; C11-PED-1 Pedestal do RPA; C11-REG-1 Régua de cabeceira do RPA; C11-PED-2 Pedestal do RPA; C11-REG-2 Régua de cabeceira do RPA",
+      "grupo_proposto": "1 proposto para recuperação; reavaliar 2 se suporte vital",
+      "classe_funcoes": [
+        {
+          "funcao": "Monitoração e funções de recuperação pós-anestésica",
+          "classe": "15 proposto",
+          "modo": "automático até 15 s",
+          "fonte": "Aula 8 B.3, p. 15, item 17; RDC 50 7.2.1 Centro cirúrgico"
+        },
+        {
+          "funcao": "Equipamentos críticos selecionados da RPA",
+          "classe": "0,5 ou ininterrupta somente após avaliação da função",
+          "modo": "automático; autonomia separada",
+          "fonte": "RDC 50 7.2.1; Aula 8 pp. 18-22"
+        }
+      ],
+      "classe_por_funcao": "Monitoração e funções de recuperação pós-anestésica: 15 proposto | Equipamentos críticos selecionados da RPA: 0,5 ou ininterrupta somente após avaliação da função",
+      "modo": "automático até 15 s | automático; autonomia separada",
+      "justificativa": "RPA não é UTI: B.3, p. 15 e listagem RDC 50 diferenciam recuperação e cirurgia. Equipamento suporte vital/risco da interrupção pode mudar hipótese.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "RPA com 2 posições e monitoração externa; escopo final de suporte ainda não confirmado",
+      "pendencia": "Confirmar se haverá ventilação/suporte vital planejado, parâmetros de monitoração, limites bateria, retaguarda e reavaliar grupo 2 se aplicável.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C12",
+      "nome": "Utilidades e expurgo CC",
+      "uso_previsto": "Utilidades e expurgo CC",
+      "equipamentos": "C12-BC Bancada / apoio conforme programa; C12-DS Pia de despejo e lavatório separados; C12-LM Lavatório de mãos; C12-CR Carro fechado para material usado",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C13",
+      "nome": "DML bloco cirúrgico",
+      "uso_previsto": "DML bloco cirúrgico",
+      "equipamentos": "C13-BC Bancada / apoio conforme programa; C13-TQ Tanque DML; C13-CL Carro de limpeza",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "C14",
+      "nome": "Apoio técnico independente",
+      "uso_previsto": "Apoio técnico independente",
+      "equipamentos": "C14-QN Reserva dos quadros normal e emergência; C14-IT Reserva de sistema IT médico",
+      "grupo_proposto": "0 proposto para sistemas técnicos, sem parte aplicada",
+      "classe_funcoes": [
+        {
+          "funcao": "Alarmes, sistemas essenciais e iluminação técnica selecionada",
+          "classe": "15 como referência para infraestrutura essencial",
+          "modo": "automático até 15 s se confirmado; cadeia funcional a coordenar",
+          "fonte": "RDC 50 7.2.1 Infraestrutura predial; Aula 8 pp. 20-25"
+        }
+      ],
+      "classe_por_funcao": "Alarmes, sistemas essenciais e iluminação técnica selecionada: 15 como referência para infraestrutura essencial",
+      "modo": "automático até 15 s se confirmado; cadeia funcional a coordenar",
+      "justificativa": "Grupo médico da sala não substitui criticidade das funções que alimentam pacientes.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Central/quadros e equipamentos de infraestrutura",
+      "pendencia": "C14 é reserva de quadros/IT; T03 reserva volumétrica: definir central real e funções antes de atribuir classes a todos os circuitos.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CS",
+      "nome": "Circulação de serviço sul",
+      "uso_previsto": "Circulação de serviço sul",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "M01",
+      "nome": "CME armazenamento e distribuição",
+      "uso_previsto": "CME armazenamento e distribuição",
+      "equipamentos": "M01-BC Bancada / apoio conforme programa; M01-EST Estantes esterilizado",
+      "grupo_proposto": "0 proposto para processamento sem paciente",
+      "classe_funcoes": [
+        {
+          "funcao": "Processo/esterilização e conservação de materiais",
+          "classe": ">15 como referência; fabricante pode exigir continuidade mais restritiva",
+          "modo": "automático ou manual, se compatível com processo",
+          "fonte": "Aula 8 B.2p8/B.3, p. 14; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Processo/esterilização e conservação de materiais: >15 como referência; fabricante pode exigir continuidade mais restritiva",
+      "modo": "automático ou manual, se compatível com processo",
+      "justificativa": "Exemplo CME de B.3, p. 14, item 9, sujeito à norma aplicável.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Processamento, não aplicação de equipamentos ao paciente",
+      "pendencia": "Validar esterilizador/lavadora, interrupção de ciclo, segurança térmica, registradores e retomada; não calcular carga por área.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "M02",
+      "nome": "CME preparo e esterilização",
+      "uso_previsto": "CME preparo e esterilização",
+      "equipamentos": "M02-BC Bancada / apoio conforme programa; M02-AUT Autoclave barreira proposta; validar fabricante; M02-PRE Preparo/selagem; M02-SEL Posto de selagem e embalagem",
+      "grupo_proposto": "0 proposto para processamento sem paciente",
+      "classe_funcoes": [
+        {
+          "funcao": "Processo/esterilização e conservação de materiais",
+          "classe": ">15 como referência; fabricante pode exigir continuidade mais restritiva",
+          "modo": "automático ou manual, se compatível com processo",
+          "fonte": "Aula 8 B.2p8/B.3, p. 14; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Processo/esterilização e conservação de materiais: >15 como referência; fabricante pode exigir continuidade mais restritiva",
+      "modo": "automático ou manual, se compatível com processo",
+      "justificativa": "Exemplo CME de B.3, p. 14, item 9, sujeito à norma aplicável.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Processamento, não aplicação de equipamentos ao paciente",
+      "pendencia": "Validar esterilizador/lavadora, interrupção de ciclo, segurança térmica, registradores e retomada; não calcular carga por área.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "M03",
+      "nome": "CME recepção e limpeza",
+      "uso_previsto": "CME recepção e limpeza",
+      "equipamentos": "M03-BC Bancada / apoio conforme programa; M03-LAV Lavadora barreira proposta; validar fabricante; M03-LP Cuba para lavagem de instrumental; M03-LM Lavatório exclusivo para mãos; M03-CR Carro de transporte fechado",
+      "grupo_proposto": "0 proposto para processamento sem paciente",
+      "classe_funcoes": [
+        {
+          "funcao": "Processo/esterilização e conservação de materiais",
+          "classe": ">15 como referência; fabricante pode exigir continuidade mais restritiva",
+          "modo": "automático ou manual, se compatível com processo",
+          "fonte": "Aula 8 B.2p8/B.3, p. 14; RDC 50 7.2.1"
+        }
+      ],
+      "classe_por_funcao": "Processo/esterilização e conservação de materiais: >15 como referência; fabricante pode exigir continuidade mais restritiva",
+      "modo": "automático ou manual, se compatível com processo",
+      "justificativa": "Exemplo CME de B.3, p. 14, item 9, sujeito à norma aplicável.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Processamento, não aplicação de equipamentos ao paciente",
+      "pendencia": "Validar esterilizador/lavadora, interrupção de ciclo, segurança térmica, registradores e retomada; não calcular carga por área.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "T01",
+      "nome": "Apoio de manutenção APS",
+      "uso_previsto": "Apoio de manutenção APS",
+      "equipamentos": "T01-ARM Armário de ferramentas",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "T02",
+      "nome": "Abrigo resíduos segregados",
+      "uso_previsto": "Abrigo resíduos segregados",
+      "equipamentos": "T02-R1 Contêiner com tampa 1 | reserva de segregação; T02-R2 Contêiner com tampa 2 | reserva de segregação; T02-R3 Contêiner com tampa 3 | reserva de segregação",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "T03",
+      "nome": "Reserva central gases medicinais",
+      "uso_previsto": "Reserva central gases medicinais",
+      "equipamentos": "T03-GAS Reserva equipamentos gases; sem distâncias aprovadas",
+      "grupo_proposto": "0 proposto para sistemas técnicos, sem parte aplicada",
+      "classe_funcoes": [
+        {
+          "funcao": "Alarmes, sistemas essenciais e iluminação técnica selecionada",
+          "classe": "15 como referência para infraestrutura essencial",
+          "modo": "automático até 15 s se confirmado; cadeia funcional a coordenar",
+          "fonte": "RDC 50 7.2.1 Infraestrutura predial; Aula 8 pp. 20-25"
+        }
+      ],
+      "classe_por_funcao": "Alarmes, sistemas essenciais e iluminação técnica selecionada: 15 como referência para infraestrutura essencial",
+      "modo": "automático até 15 s se confirmado; cadeia funcional a coordenar",
+      "justificativa": "Grupo médico da sala não substitui criticidade das funções que alimentam pacientes.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Central/quadros e equipamentos de infraestrutura",
+      "pendencia": "C14 é reserva de quadros/IT; T03 reserva volumétrica: definir central real e funções antes de atribuir classes a todos os circuitos.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CB",
+      "nome": "Vestiário de barreira da equipe",
+      "uso_previsto": "Vestiário de barreira da equipe",
+      "equipamentos": "CB-ARM Armários de troca; CB-BAN Banco de troca",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "ML",
+      "nome": "Galeria de distribuição limpa",
+      "uso_previsto": "Galeria de distribuição limpa",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CE5",
+      "nome": "Preparo da equipe",
+      "uso_previsto": "Preparo da equipe",
+      "equipamentos": "CE5-AR Armário de paramentação",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência. Atenção: B.3 chama lavabo grupo0/>15, mas listagemRDC para demais CC é mais abrangente; resolver por atividade/circuito e autoridade técnica.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CE9",
+      "nome": "Escovação da equipe",
+      "uso_previsto": "Escovação da equipe",
+      "equipamentos": "CE9-L1 Cuba de escovação 1; CE9-L2 Cuba de escovação 2",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência. Atenção: B.3 chama lavabo grupo0/>15, mas listagemRDC para demais CC é mais abrangente; resolver por atividade/circuito e autoridade técnica.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CE",
+      "nome": "Ligação interna da equipe",
+      "uso_previsto": "Ligação interna da equipe",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CL",
+      "nome": "Vestíbulo lateral da equipe",
+      "uso_previsto": "Vestíbulo lateral da equipe",
+      "equipamentos": "Nenhum equipamento físico cadastrado nesta função",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    },
+    {
+      "codigo": "CT",
+      "nome": "Transferência de material usado",
+      "uso_previsto": "Transferência de material usado",
+      "equipamentos": "CT-CR Carro fechado em coleta",
+      "grupo_proposto": "Não aplicável ao uso médico direto / avaliar",
+      "classe_funcoes": [
+        {
+          "funcao": "Iluminação, tomadas e serviços gerais",
+          "classe": "A definir por função e exigências aplicáveis",
+          "modo": "A definir",
+          "fonte": "Aula 8 pp. 9, 12 e 22"
+        }
+      ],
+      "classe_por_funcao": "Iluminação, tomadas e serviços gerais: A definir por função e exigências aplicáveis",
+      "modo": "A definir",
+      "justificativa": "Local de apoio/circulação não recebe grupo médico por analogia ao setor.",
+      "fonte": "Aula_8_Seguranca_eletrica_ambientes_saude.pdf pp. 8-16 e 20-25; https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "premissa": "Sem atendimento eletromédico direto nesta função",
+      "pendencia": "Confirmar equipamentos, função e edição normativa; não associar toda carga automaticamente à emergência.",
+      "status": "A validar - hipótese acadêmica, não classificação definitiva"
+    }
+  ],
+  "b1": [
+    {
+      "grupo": "0",
+      "criterio": "Sem parte aplicada de equipamento eletromédico"
+    },
+    {
+      "grupo": "1",
+      "criterio": "Partes aplicadas externas ou em fluidos, excetuadas as condições do grupo 2"
+    },
+    {
+      "grupo": "2",
+      "criterio": "Procedimentos intracardíacos, cirúrgicos ou suporte vital conforme risco da interrupção e uso previsto"
+    }
+  ],
+  "b2": [
+    {
+      "classe": "0,5",
+      "tempo": "até 0,5 s",
+      "modo": "automático"
+    },
+    {
+      "classe": "15",
+      "tempo": "até 15 s",
+      "modo": "automático"
+    },
+    {
+      "classe": ">15",
+      "tempo": "mais de 15 s",
+      "modo": "automático ou manual"
+    }
+  ],
+  "fontes": [
+    {
+      "id": "A8",
+      "titulo": "Aula 8 local",
+      "local": "🏥 Instalações Hospitalares/Aulas/Aula_8_Seguranca_eletrica_ambientes_saude.pdf",
+      "tipo": "didático"
+    },
+    {
+      "id": "R50",
+      "titulo": "RDC 50/2002 - BVSMS",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html",
+      "trecho": "7.2 e 7.2.1",
+      "tipo": "regulamento público; conferir alterações aplicáveis"
+    },
+    {
+      "id": "NT3",
+      "titulo": "Anvisa NT03/2021",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-no-03-2021-gvims-ggtes-anvisa-praticas-seguras-para-a-prevencao-de-lesoes-e-obitos-de-pacientes-associados-a-choque-eletrico-durante-a-assistencia-em-servicos-de-saude",
+      "trecho": "pp. 8-10",
+      "tipo": "orientação oficial complementar"
+    }
+  ],
+  "limites": [
+    "Texto integral/edição vigente ABNT não verificado no catálogo; não afirmar conformidade.",
+    "Classe definida por função não é característica única de todo ambiente.",
+    "B.3 do slide não é lista automática: RDC 50 declara substituição pela listagem 7.2.1.",
+    "Dados de placa/fabricante e uso clínico pendentes; sem potência, bitola, UPS ou autonomia inventadas."
+  ]
+}

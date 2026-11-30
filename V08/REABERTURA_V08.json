@@ -1,0 +1,221 @@
+{
+  "origem_gases_v07": [
+    "PT-C10-AN-AM",
+    "PT-C10-AN-AM-2",
+    "PT-C10-AN-O2",
+    "PT-C10-AN-O2-2",
+    "PT-C10-AN-VAC",
+    "PT-C11-M1-AM",
+    "PT-C11-M1-O2",
+    "PT-C11-M1-VAC",
+    "PT-C11-M2-AM",
+    "PT-C11-M2-O2",
+    "PT-C11-M2-VAC"
+  ],
+  "marcador_avulso_v07": "C10 VAC 84",
+  "QN_v07": [
+    32.78,
+    20.48,
+    1.5,
+    0.5
+  ],
+  "portas": 62,
+  "QN_v08": [
+    32.78,
+    21.8,
+    0.5,
+    1.5
+  ],
+  "IT_v08": [
+    32.78,
+    27.1,
+    0.5,
+    1.35
+  ],
+  "gases_v08": [
+    [
+      "PT-C10-AN-O2",
+      "C10",
+      30.0,
+      23.8,
+      2.35
+    ],
+    [
+      "PT-C10-AN-AM",
+      "C10",
+      30.3,
+      23.8,
+      2.35
+    ],
+    [
+      "PT-C10-AN-VAC",
+      "C10",
+      30.6,
+      23.8,
+      2.35
+    ],
+    [
+      "PT-C11-M1-O2",
+      "C11",
+      17.15,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C11-M1-AM",
+      "C11",
+      17.35,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C11-M1-VAC",
+      "C11",
+      17.55,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C11-M2-O2",
+      "C11",
+      19.35,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C11-M2-AM",
+      "C11",
+      19.55,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C11-M2-VAC",
+      "C11",
+      19.75,
+      18.28,
+      1.3
+    ],
+    [
+      "PT-C10-AN-O2-2",
+      "C10",
+      30.15,
+      23.8,
+      2.35
+    ],
+    [
+      "PT-C10-AN-AM-2",
+      "C10",
+      30.45,
+      23.8,
+      2.35
+    ],
+    [
+      "PT-U14-M-O2",
+      "U14",
+      1.2,
+      8.76,
+      1.3
+    ]
+  ],
+  "sondas_alvenaria": [
+    [
+      33.12,
+      0.5,
+      0
+    ],
+    [
+      33.6,
+      1.0,
+      0
+    ],
+    [
+      34.09,
+      1.95,
+      0
+    ],
+    [
+      33.6,
+      2.3,
+      4
+    ],
+    [
+      32.9,
+      1.0,
+      2
+    ],
+    [
+      34.28,
+      1.0,
+      2
+    ]
+  ],
+  "cenas": [
+    "01 Planta geral",
+    "02 APS",
+    "03 Centro cirurgico",
+    "05 Reservas",
+    "06 Axonometria",
+    "07 Exterior",
+    "08 Sanitarios APS",
+    "09 Uso da sala de vacina",
+    "10 Centro cirurgico interno",
+    "11 Tomadas e circuitos",
+    "12 Terminais de gases",
+    "13 Preparo e escovação",
+    "F01 Vacinação APS pela recepção",
+    "F02 Admissão cirúrgica, troca e entrada em cirurgia",
+    "F03 Retorno assistido da cirurgia à RPA",
+    "F03A Posicionamento da maca junto à cabeceira RPA 1",
+    "F03B Posicionamento da maca junto à cabeceira RPA 2",
+    "F04 Equipe pela esquerda: barreira, preparo e escovação",
+    "F05 Estéril da CME à sala cirúrgica",
+    "F06 Instrumental usado via transferência norte",
+    "F07 Resíduos do expurgo ao abrigo",
+    "F08 Remoção assistida da RPA ao embarque leste",
+    "F09 Processamento unidirecional por barreiras da CME",
+    "F10 Instrumental APS contaminado à CME",
+    "F11 Distribuição estéril para APS pelo norte",
+    "F12 Acompanhante da entrada à espera cirúrgica",
+    "F13 Manutenção do apoio técnico pelo norte",
+    "F14 Resíduos APS via utilidades e pátio norte",
+    "F15 Alta assistida pela troca e recepção",
+    "F16 Consulta APS pela escuta e consultório",
+    "F17 Saída da consulta APS pela recepção",
+    "F18 Saída da vacinação pela recepção",
+    "F19 Remoção eventual após óbito",
+    "F20 Dispensação na farmácia APS",
+    "F21 Curativos e procedimentos APS",
+    "F22 Medicação e coleta APS",
+    "F23 Avaliação pré-anestésica ambulatorial",
+    "F24 Equipe CME à recepção e limpeza",
+    "F04D Equipe pela direita: acesso técnico condicionado",
+    "G01 Gases | Anestesia",
+    "G02 Gases | RPA 1",
+    "G03 Gases | RPA 2",
+    "G04 Gases | Curativos"
+  ],
+  "rotas": {
+    "F04": [
+      "D61",
+      "D63",
+      "D60N",
+      "D73",
+      "D72",
+      "D70",
+      "D71"
+    ],
+    "F13": [
+      "D74"
+    ],
+    "F04D": [
+      "D74",
+      "D77",
+      "D72",
+      "D70",
+      "D71"
+    ]
+  },
+  "sketchup": "17.2.2555",
+  "bytes": 19006932
+}

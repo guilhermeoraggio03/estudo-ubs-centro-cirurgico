@@ -1,0 +1,258 @@
+{
+  "terminais": [
+    {
+      "id": "PT-C10-AN-O2",
+      "ambiente": "C10",
+      "gas": "O2",
+      "x_m": 30.0,
+      "y_m": 23.8,
+      "z_m": 2.35,
+      "local": "Pendente esquemática acima do posto de anestesia",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C10-AN-AM",
+      "ambiente": "C10",
+      "gas": "AM",
+      "x_m": 30.3,
+      "y_m": 23.8,
+      "z_m": 2.35,
+      "local": "Pendente esquemática acima do posto de anestesia",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C10-AN-VAC",
+      "ambiente": "C10",
+      "gas": "VAC",
+      "x_m": 30.6,
+      "y_m": 23.8,
+      "z_m": 2.35,
+      "local": "Pendente esquemática acima do posto de anestesia",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M1-O2",
+      "ambiente": "C11",
+      "gas": "O2",
+      "x_m": 17.15,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 1",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M1-AM",
+      "ambiente": "C11",
+      "gas": "AM",
+      "x_m": 17.35,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 1",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M1-VAC",
+      "ambiente": "C11",
+      "gas": "VAC",
+      "x_m": 17.55,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 1",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M2-O2",
+      "ambiente": "C11",
+      "gas": "O2",
+      "x_m": 19.35,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 2",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M2-AM",
+      "ambiente": "C11",
+      "gas": "AM",
+      "x_m": 19.55,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 2",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C11-M2-VAC",
+      "ambiente": "C11",
+      "gas": "VAC",
+      "x_m": 19.75,
+      "y_m": 18.28,
+      "z_m": 1.3,
+      "local": "Régua esquemática em pedestal atrás da cabeceira RPA 2",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C10-AN-O2-2",
+      "ambiente": "C10",
+      "gas": "O2",
+      "x_m": 30.15,
+      "y_m": 23.8,
+      "z_m": 2.35,
+      "local": "Pendente esquemática acima do posto de anestesia",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-C10-AN-AM-2",
+      "ambiente": "C10",
+      "gas": "AM",
+      "x_m": 30.45,
+      "y_m": 23.8,
+      "z_m": 2.35,
+      "local": "Pendente esquemática acima do posto de anestesia",
+      "origem": "Herdado da V07",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    },
+    {
+      "id": "PT-U14-M-O2",
+      "ambiente": "U14",
+      "gas": "O2",
+      "x_m": 1.2,
+      "y_m": 8.76,
+      "z_m": 1.3,
+      "local": "Parede norte de U14, junto à cabeceira da maca",
+      "origem": "Novo na V08",
+      "estado": "Terminal proposto, representado em planta e SKP",
+      "referencia": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4"
+    }
+  ],
+  "resumo": [
+    {
+      "ambiente": "C10",
+      "nome": "Sala cirúrgica 01",
+      "O2": 2,
+      "AM": 2,
+      "VAC": 1,
+      "local": "Pendente sobre a anestesia; cota de estudo 2,35 m.",
+      "fonte": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4; GASES MEDICINAIS B3:F3",
+      "validacao": "N₂O (1 se disponível na unidade) e CO₂ (1 no exemplo do grupo): técnica anestésica e indicação pendentes."
+    },
+    {
+      "ambiente": "C11",
+      "nome": "RPA e posto de enfermagem",
+      "O2": 2,
+      "AM": 2,
+      "VAC": 2,
+      "local": "Duas réguas atrás das cabeceiras a 1,30 m. Um de cada serviço em cada régua.",
+      "fonte": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4; programa de duas posições",
+      "validacao": "Confirmar equipamentos, altura útil e ergonomia de cada posto."
+    },
+    {
+      "ambiente": "U14",
+      "nome": "Curativos e procedimentos APS",
+      "O2": 1,
+      "AM": 0,
+      "VAC": 0,
+      "local": "Parede norte junto à cabeceira; cota de estudo 1,30 m.",
+      "fonte": "RDC 50/2002, Parte III, 7.3.3, 7.3.4 e quadro de postos em 7.4; uma maca em U14",
+      "validacao": "Hipótese de sistema central e equivalência à sala de curativos. Confirmar atividade e necessidade de AM, inclusive se houver atendimento imediato."
+    },
+    {
+      "ambiente": "U15",
+      "nome": "Medicação e coleta",
+      "O2": 0,
+      "AM": 0,
+      "VAC": 0,
+      "local": "Duas poltronas. Sem terminal desenhado.",
+      "fonte": "Planilha do grupo, GASES MEDICINAIS B12:E12, critérios por leito",
+      "validacao": "Confirmar se as duas poltronas funcionam como leitos de medicação. Se equivalentes, o cenário do grupo prevê 1 O₂ e 2 AM."
+    },
+    {
+      "ambiente": "C05 / C08",
+      "nome": "Preparo de paciente / apoio à anestesia",
+      "O2": 0,
+      "AM": 0,
+      "VAC": 0,
+      "local": "Troca/preparo e guarda de equipamento. Indução prevista em C10.",
+      "fonte": "Programa V07; RDC 50, Parte III, 7.4",
+      "validacao": "Se houver indução anestésica em outro recinto, rever a previsão de gases."
+    },
+    {
+      "ambiente": "M02 / M03",
+      "nome": "Preparo/esterilização e limpeza da CME",
+      "O2": 0,
+      "AM": 0,
+      "VAC": 0,
+      "local": "Secagem de produtos, fora da contagem de terminais clínicos.",
+      "fonte": "GASES MEDICINAIS E4; RDC 15/2012 arts. 53 e 69",
+      "validacao": "Selecionar suprimento de secagem compatível (ar medicinal, gás inerte ou ar filtrado seco isento de óleo) e confrontar com o equipamento."
+    },
+    {
+      "ambiente": "T03",
+      "nome": "Reserva da central de gases",
+      "O2": 0,
+      "AM": 0,
+      "VAC": 0,
+      "local": "Reserva externa de 10 m² e volumes esquemáticos T03-GAS.",
+      "fonte": "Programa V07; RDC 50, Parte III, 7.3.3/7.3.4",
+      "validacao": "Validar tecnologia, capacidade, reserva, implantação, descarga de vácuo e manutenção."
+    }
+  ],
+  "rede": [
+    {
+      "elemento": "Postos de utilização",
+      "estado": "Representados",
+      "representacao": "12 terminais propostos em 3 ambientes; identificação e posição no modelo, plantas e cadastro.",
+      "pendencia": "Confirmar uso, conexão, altura e alcance."
+    },
+    {
+      "elemento": "Alimentação / central",
+      "estado": "Reserva volumétrica",
+      "representacao": "T03 e grupo T03-GAS. Os vínculos GM identificam o serviço de destino.",
+      "pendencia": "Definir produção/armazenamento, fontes de reserva e energia do sistema de vácuo."
+    },
+    {
+      "elemento": "Tubulações e distribuição",
+      "estado": "Pendente",
+      "representacao": "Sem tubulação ou prumada dimensionada no modelo.",
+      "pendencia": "Projetar traçado, vazão, simultaneidade, pressões e materiais por serviço."
+    },
+    {
+      "elemento": "Válvulas de setor",
+      "estado": "Pendente",
+      "representacao": "Sem válvula de setor modelada ou posição aprovada.",
+      "pendencia": "Definir zonas, bloqueios acessíveis, identificação e manutenção."
+    },
+    {
+      "elemento": "Alarmes clínicos e da central",
+      "estado": "Pendente",
+      "representacao": "Sem painel ou sensor de alarme de gases localizado no estudo.",
+      "pendencia": "Projetar supervisão, indicação local/remota e condições de falha."
+    },
+    {
+      "elemento": "CME / U15 / gases adicionais",
+      "estado": "Previsões condicionais",
+      "representacao": "Constam na tabela de ambientes; excluídos do número de terminais desenhados.",
+      "pendencia": "Resolver usos clínicos e equipamentos antes do executivo."
+    }
+  ]
+}

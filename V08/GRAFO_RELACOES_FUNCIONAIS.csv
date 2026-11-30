@@ -1,0 +1,13 @@
+﻿ambiente_a;ambiente_b;peso_aula_4;motivo;evidencia_v07
+C10;C11;3;Transferência e vigilância pós-anestésica;C10 → D49N → C09 → D48 → CR → D50 → C11
+CE9;C10;3;Entrada da equipe após escovação;D71, ligação física direta
+C14;CL;2;Acesso lateral condicionado da equipe;D77, com controle antes de D74 e bloqueio durante manutenção
+M01;C10;3;Abastecimento estéril;D56, D48 e D49N, corredor e antecâmara compartilhados
+M03;M02;3;Transferência do instrumental após limpeza;"Lavadora barreira M03-LAV; transferência material"
+M02;M01;3;Transferência após esterilização;"Autoclave M02-AUT; D67 para pessoal autorizado"
+U01;U05;2;Atendimento ambulatorial com chamada;D02 e D22 pelo corredor APS
+U01;U13;2;Vacinação com chamada;D02 e D20 pelo corredor APS
+T01;C01;1;Sem vínculo exigido entre esses usos;Apoio APS e espera cirúrgica com acessos distintos
+C01;C10;0;Incompatível para público desacompanhado;"D31 e D45 com controle; paciente segue sob assistência"
+C01;M03;0;Separação da espera e instrumental usado;"D30 e D58 independentes; tratamento da logística externa"
+U18;U08;0;Separação de copa e utilidades;"D26 e D12; corredor compartilhado exige acondicionamento e agenda"

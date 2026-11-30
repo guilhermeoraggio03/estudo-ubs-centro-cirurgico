@@ -1,0 +1,65 @@
+﻿codigo;tipo;lado_menos_ou_origem;lado_mais_ou_destino;sentido_operacional;valido;confere_de_para;x_m;y_m;vao_m;perfis_permitidos;controle
+D01;porta;EXT-D01;U02;;True;True;6.9;0.1;1.6;publico_aps, equipe_aps, insumos_aps;acesso público APS
+D02;porta;U01;UC;;True;True;6.9;5.3;2.0;publico_aps, equipe_aps, insumos_aps;acesso conforme perfil e função do ambiente
+D03;porta;U03;U01;;True;True;1.65;2.9;1;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D04;porta;U04;U01;;True;True;4.35;2.9;1;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D05;porta;U02;U01;;True;True;6.9;2.9;2.4;publico_aps, equipe_aps, insumos_aps;acesso conforme perfil e função do ambiente
+D06;porta;U01;U19;;True;True;8.2;4.1;1.2;publico_aps, equipe_aps, insumos_aps;acesso conforme perfil e função do ambiente
+D10;porta;U14;UC;;True;True;5.6;7;1.2;publico_aps, equipe_aps, instrumental_usado_aps, residuos_aps;acesso conforme perfil e função do ambiente
+D11;porta;U15;UC;;True;True;5.6;10.5;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D12;porta;U08;UC;;True;True;5.6;14;1;equipe_aps, instrumental_usado_aps, residuos_aps;acesso conforme perfil e função do ambiente
+D13;porta;U09;UC;;True;True;5.6;17;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D14;porta;U10;UC;;True;True;5.6;20.6;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D15;porta;U11;UC;;True;True;5.6;25;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D17;porta;U15;U07;;True;True;1.55;12.7;1;equipe_aps;acesso conforme perfil e função do ambiente
+D20;porta;UC;U13;;True;True;8.2;6.95;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D21;porta;UC;U12;;True;True;8.2;10.5;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D22;porta;UC;U05;;True;True;8.2;15;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D23;porta;UC;U06;;True;True;8.2;17.6;1.2;publico_aps, equipe_aps;acesso conforme perfil e função do ambiente
+D24;porta;UC;U16;;True;True;8.2;21.4;1;equipe_aps;acesso conforme perfil e função do ambiente
+D25;porta;UC;U17;;True;True;8.2;24.7;1;equipe_aps;acesso conforme perfil e função do ambiente
+D26;porta;UC;U18;;True;True;8.2;27.5;1;equipe_aps;acesso conforme perfil e função do ambiente
+D28;porta;UC;EXT-D28;;True;True;6.9;28.9;1.4;equipe_aps, instrumental_usado_aps, residuos_aps, insumos_aps;serviço APS com material acondicionado e agenda
+D29;porta;U20;UC;;True;True;5.6;27.6;1;equipe_aps;acesso conforme perfil e função do ambiente
+D-ALM;porta;U21;EXT-D-ALM;;True;True;1.6;28.9;1;limpo_aps, equipe_aps, insumos_aps;recebimento no almoxarifado
+D30;porta;EXT-D30;C01;;True;True;19.7;0.1;1.6;acompanhante, paciente_cirurgico;acesso público cirúrgico
+D31;porta;C01;CP;;True;True;20;4.9;1.4;paciente_cirurgico;admissão supervisionada
+D32;porta;C02;CP;;True;True;26.5;4.9;1.2;paciente_cirurgico;acesso conforme perfil e função do ambiente
+D33;porta;C03;CP;;True;True;30.5;4.9;1;paciente_cirurgico;acesso conforme perfil e função do ambiente
+D34;porta;C04;CP;;True;True;33.3;4.9;1;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D35;porta;CP;EXT-D35;;True;True;34.7;6.2;1.6;paciente_cirurgico, remocao, obito;embarque assistido com reserva do percurso
+D40;porta;CR;C05;;True;True;26.5;18.1;1.6;paciente_cirurgico, equipe_cirurgica;preparo do paciente com assistência
+D41;porta;C05;C09;;True;True;28.12;20.3;1.6;paciente_cirurgico, equipe_cirurgica;transferência após preparo
+D43;porta;C06;CX;;True;True;23.2;11.7;1;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D44;porta;C06;C07;;True;True;21.4;9.3;1;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D45;porta;CP;CR;;True;True;25.2;7.5;1.6;paciente_cirurgico, equipe_cirurgica, remocao, obito;limite entre admissão e circulação restrita
+D46;porta;CX;CR;;True;True;23.9;12.8;2;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D48;porta;CR;C09;paciente_cirurgico = C09 → CR | limpo_cc = CR → C09;True;True;26.5;21.45;1.4;paciente_cirurgico, equipe_cirurgica, limpo_cc;transferência assistida e abastecimento com controle
+D50;porta;C11;CR;;True;True;23.9;16.0;1.4;paciente_cirurgico, equipe_cirurgica, remocao, obito;acesso conforme perfil e função do ambiente
+D54;porta;C12;CS;;True;True;32.5;9.3;1.2;residuos_cc;coleta no expurgo
+D55;porta;C13;CS;;True;True;32.5;12.4;1;residuos_cc;acesso conforme perfil e função do ambiente
+D56;porta;M01;CR;;True;True;23.9;21.8;1.2;limpo_cc, equipe_cme;entrega de material estéril
+D58;porta;M03;EXT-D58;;True;True;19;28.9;1.2;instrumental_usado_cc, instrumental_usado_aps, equipe_cme;recepção CME suja com acesso externo
+D59;porta;CS;EXT-D59;;True;True;34.7;10;1.4;residuos_cc;saída de coleta pelo serviço sul
+D61;porta;CB;EXT-D61;;True;True;25.2;28.9;1.2;equipe_cirurgica;entrada de equipe pelo vestiário
+D-T01;porta;EXT-D-T01;T01;;True;True;-1.5;18.9;1.2;manutencao;acesso conforme perfil e função do ambiente
+D-T02;porta;EXT-D-T02;T02;;True;True;32.0;31.9;1.2;residuos_cc, residuos_aps;interface do abrigo de resíduos
+D-T03;porta;EXT-D-T03;T03;;True;True;38.25;25.9;1.2;gases, manutencao;acesso à reserva conceitual de gases
+D-U17S;porta;U17;U17-S;;True;True;10.8;24.5;1;equipe_aps;acesso conforme perfil e função do ambiente
+D49N;porta;C09;C10;;True;True;28.12;22.7;1.6;paciente_cirurgico, equipe_cirurgica, limpo_cc;acesso cirúrgico por antecâmara
+D60N;porta;CR;CE;;True;True;26.5;15;1.2;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D63;porta;CR;CB;;True;True;25.2;23.3;1.2;equipe_cirurgica;saída do vestiário de barreira
+D64;porta;C08;CX;;True;True;18.1;11.7;1.2;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D65;porta;M01;ML;;True;True;16.9;23.3;1.1;limpo_aps, equipe_cme;acesso conforme perfil e função do ambiente
+D66;porta;ML;EXT-D66;;True;True;16.9;28.9;1.1;limpo_aps, equipe_cme;expedição limpa externa
+D67;porta;M01;M02;;True;True;22.7;23.3;1.0;equipe_cme;acesso de pessoal autorizado à CME limpa
+D70;porta;CE5;CE9;;True;True;31.35;20.3;1.15;equipe_cirurgica, equipe_cirurgica_previamente_trocada;paramentação para escovação
+D71;porta;CE9;C10;;True;True;31.35;22.7;1.15;equipe_cirurgica, equipe_cirurgica_previamente_trocada;entrada cirúrgica após escovação
+D72;porta;CE5;CL;;True;True;32.5;17.9;1.15;equipe_cirurgica, equipe_cirurgica_previamente_trocada;acesso conforme perfil e função do ambiente
+D73;porta;CE;CL;;True;True;32.5;15;1.2;equipe_cirurgica;acesso conforme perfil e função do ambiente
+D74;porta;C14;EXT-D74;equipe_cirurgica_previamente_trocada = EXT-D74 → C14;True;True;33.6;28.9;1.2;manutencao, equipe_cirurgica_previamente_trocada;manutenção ou equipe previamente trocada com controle de barreira anterior à entrada
+D75;porta;C10;CT;instrumental_usado_cc = C10 → CT;True;True;28.12;28.9;1.25;instrumental_usado_cc;interface interna da transferência de instrumental usado
+D76;porta;EXT-D76;CT;instrumental_usado_cc = CT → EXT-D76;True;True;26.5;30;1.25;instrumental_usado_cc;coleta externa com controle de abertura e higienização entre ciclos
+D77;porta;CL;C14;equipe_cirurgica_previamente_trocada = C14 → CL;True;True;33.6;20.3;1.2;equipe_cirurgica_previamente_trocada;acesso condicionado de C14 ao CL, fechado durante manutenção
+M03-LAV;equipamento_barreira;M03;M02;processo_cme = M03 → M02;True;;20.200000000000003;26.1;;processo_cme;"transferência de material por ciclo; especificação do equipamento a validar"
+M02-AUT;equipamento_barreira;M02;M01;processo_cme = M02 → M01;True;;20.2;23.3;;processo_cme;"transferência de material por ciclo; especificação do equipamento a validar"

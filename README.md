@@ -1,6 +1,14 @@
 # Estudo arquitetônico — atenção primária e bloco cirúrgico complementar
 
-Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes e revisões das aulas. A versão mais recente é a **V07**, de 25/11/2026.
+Projeto em desenvolvimento, com modelo editável para SketchUp 2017, pranchas, programa de ambientes e revisões das aulas. A versão mais recente é a **V08**, de 30/11/2026.
+
+## V08 · Acessos da equipe, classificação elétrica e gases
+
+A nova D77 liga a sala técnica C14 à circulação lateral. O mapa e o modelo mostram os dois percursos de equipe até a sala cirúrgica. O cadastro reúne as potências rastreadas, a classificação por atividade e função e os 12 terminais de gases representados.
+
+- [Pacote completo V08](ENTREGA_UBS_CC_V08.zip) e [guia de abertura e revisão](V08/LEIA-ME.md)
+- [SketchUp 2017](V08/UBS_CC_V08_2017.skp), [mapa interativo](V08/MAPA_DOS_FLUXOS.html) e [caderno de pranchas](V08/pranchas/CADERNO_PRANCHAS_V08.pdf)
+- [Cadastro de instalações V08](V08/CADASTRO_INSTALACOES_V08.xlsx)
 
 ## V07 · Fluxos por porta, ambiente e perfil de acesso
 
