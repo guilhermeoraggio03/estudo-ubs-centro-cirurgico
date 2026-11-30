@@ -1,0 +1,3 @@
+# Os relatórios e o mapa guardam hashes dos arquivos de geometria.
+*.json -text
+MAPA_DOS_FLUXOS.html -text
