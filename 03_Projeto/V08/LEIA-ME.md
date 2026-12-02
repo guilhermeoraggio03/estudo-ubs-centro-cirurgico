@@ -2,6 +2,10 @@
 
 Abra `UBS_CC_V08_2017.skp` pelo menu **Arquivo → Abrir** do SketchUp 2017. As cenas **F04** e **F04D** mostram os dois acessos da equipe. A cena **06 Axonometria** abre a vista 3D. As cenas **G01 a G04** ampliam a identificação dos gases na anestesia, nas duas cabeceiras de recuperação e nos curativos.
 
+As cenas **01 Planta geral**, **02 APS** e **03 Centro cirúrgico** mostram o código, o nome e a área dos 53 ambientes. A cena **00 Implantação e rua** indica os 7,00 m da fachada à frente do lote. As larguras da rua e do passeio são ilustrativas. **06B Setores em 3D** destaca os principais ambientes e **07B Chegada pela rua** mostra as duas entradas públicas.
+
+O modelo de apresentação foi reaberto no SketchUp 2017. Os registros de reabertura e verificação da revisão técnica V08 documentam o modelo anterior à inclusão da rua e dos rótulos. [Verificação do modelo atualizado](VERIFICACAO_MODELO_APRESENTACAO.json).
+
 Para acompanhar o percurso, abra [o mapa](MAPA_DOS_FLUXOS.html) no navegador após extrair o ZIP. Selecione **Tipo de percurso → Equipe**, escolha a esquerda ou a direita e clique em **Percorrer**. O controle de posição permite voltar a qualquer porta. Ao selecionar C14 no inspetor, aparecem a D74 do pátio e a D77 interna.
 
 | Acesso ao C10 | Sequência | Portas na ordem de travessia | Eixo |

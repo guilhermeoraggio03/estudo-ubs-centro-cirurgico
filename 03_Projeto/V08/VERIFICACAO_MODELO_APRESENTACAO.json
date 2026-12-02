@@ -1,0 +1,283 @@
+{
+  "modelo": "UBS_CC_V08_2017.skp",
+  "versao_sketchup": "17.2.2555",
+  "reaberto": true,
+  "recuo_frontal_m": 7.0,
+  "testada_y_global_m": 0.0,
+  "fachada_y_global_m": 7.0,
+  "passeio_ilustrativo_m": 2.1,
+  "pista_ilustrativa_m": 6.5,
+  "rua_e_acessos_novos_bbox_m": [
+    [
+      -2.0,
+      -10.7,
+      -0.17
+    ],
+    [
+      47.0,
+      6.9,
+      0.007
+    ]
+  ],
+  "rotulos": [
+    [
+      "C01",
+      34.96
+    ],
+    [
+      "C02",
+      23.0
+    ],
+    [
+      "C03",
+      11.96
+    ],
+    [
+      "C04",
+      11.96
+    ],
+    [
+      "C05",
+      11.97
+    ],
+    [
+      "C06",
+      8.64
+    ],
+    [
+      "C07",
+      4.84
+    ],
+    [
+      "C08",
+      15.2
+    ],
+    [
+      "C09",
+      6.93
+    ],
+    [
+      "C10",
+      34.8
+    ],
+    [
+      "C11",
+      47.12
+    ],
+    [
+      "C12",
+      20.88
+    ],
+    [
+      "C13",
+      11.6
+    ],
+    [
+      "C14",
+      16.8
+    ],
+    [
+      "CB",
+      12.96
+    ],
+    [
+      "CE",
+      15.08
+    ],
+    [
+      "CE5",
+      9.31
+    ],
+    [
+      "CE9",
+      5.39
+    ],
+    [
+      "CL",
+      13.2
+    ],
+    [
+      "CP",
+      44.16
+    ],
+    [
+      "CR",
+      37.44
+    ],
+    [
+      "CS",
+      11.6
+    ],
+    [
+      "CT",
+      6.4
+    ],
+    [
+      "CX",
+      15.2
+    ],
+    [
+      "M01",
+      21.28
+    ],
+    [
+      "M02",
+      15.6
+    ],
+    [
+      "M03",
+      15.6
+    ],
+    [
+      "ML",
+      7.56
+    ],
+    [
+      "T01",
+      7.04
+    ],
+    [
+      "T02",
+      12.0
+    ],
+    [
+      "T03",
+      10.0
+    ],
+    [
+      "U01",
+      17.38
+    ],
+    [
+      "U02",
+      6.24
+    ],
+    [
+      "U03",
+      6.63
+    ],
+    [
+      "U04",
+      6.63
+    ],
+    [
+      "U05",
+      18.02
+    ],
+    [
+      "U06",
+      19.08
+    ],
+    [
+      "U07",
+      5.76
+    ],
+    [
+      "U08",
+      6.48
+    ],
+    [
+      "U09",
+      18.02
+    ],
+    [
+      "U10",
+      21.2
+    ],
+    [
+      "U11",
+      15.9
+    ],
+    [
+      "U12",
+      16.96
+    ],
+    [
+      "U13",
+      18.02
+    ],
+    [
+      "U14",
+      18.02
+    ],
+    [
+      "U15",
+      19.08
+    ],
+    [
+      "U16",
+      18.02
+    ],
+    [
+      "U17",
+      13.78
+    ],
+    [
+      "U18",
+      13.78
+    ],
+    [
+      "U19",
+      26.5
+    ],
+    [
+      "U20",
+      5.76
+    ],
+    [
+      "U21",
+      6.48
+    ],
+    [
+      "UC",
+      56.16
+    ]
+  ],
+  "quantidade_cenas": 46,
+  "portas_preexistentes": 62,
+  "fluxos_preexistentes": 27,
+  "postos_gases_preexistentes": 12,
+  "cenas_verificadas": {
+    "00": [
+      "Apresentação | Nomes da APS",
+      "Apresentação | Nomes do bloco",
+      "Implantação | Rua e passeio",
+      "Implantação | Recuo e sinalização"
+    ],
+    "01": [
+      "Apresentação | Nomes e áreas",
+      "Apresentação | Nomes da APS",
+      "Apresentação | Nomes do bloco"
+    ],
+    "02": [
+      "Apresentação | Nomes e áreas",
+      "Apresentação | Nomes da APS"
+    ],
+    "03": [
+      "Apresentação | Nomes e áreas",
+      "Apresentação | Nomes do bloco"
+    ],
+    "06": [
+      "Implantação | Rua e passeio"
+    ],
+    "06B": [
+      "Apresentação | Setores no 3D"
+    ],
+    "07": [
+      "Implantação | Rua e passeio"
+    ],
+    "07B": [
+      "Implantação | Rua e passeio"
+    ],
+    "11": [
+
+    ],
+    "12": [
+
+    ],
+    "F04D": [
+
+    ]
+  },
+  "sha256": "3fccd425304902757e2d14d00df78da3b8c2e4e3622c499dab935a73461b5379"
+}
